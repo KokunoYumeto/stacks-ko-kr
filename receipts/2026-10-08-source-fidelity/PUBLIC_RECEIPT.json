@@ -1,0 +1,111 @@
+{
+  "status": "PUBLIC_BYTE_VERIFIED",
+  "verified_utc": "2026-10-08T08:31:55.928007+00:00",
+  "github": {
+    "repository": "KokunoYumeto/stacks-ko-kr",
+    "commit": "c1f8c18618052cdffaa84837f379c900f8129a63",
+    "tag": "ko-kr-2026.10.08-source-fidelity-r1",
+    "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/tag/ko-kr-2026.10.08-source-fidelity-r1",
+    "files": [
+      {
+        "name": "00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+        "bytes": 39958757,
+        "sha256": "8165E13B77C69F7FE540104742F0B22433DC0DED18DA32ECEE51DE43D7522B84",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+        "anonymous": true
+      },
+      {
+        "name": "01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex",
+        "bytes": 31153897,
+        "sha256": "E5C812BE55E00B6AFF5397B2BDD6360E2BF2C888FC33365D97E0FEF295CDC839",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex",
+        "anonymous": true
+      },
+      {
+        "name": "02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip",
+        "bytes": 7458875,
+        "sha256": "0D231097B462AB592C567F087D8B24535EADD74D5FCA6EB9FF4C588A6DE815E0",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip",
+        "anonymous": true,
+        "archive_entries_verified": 215
+      },
+      {
+        "name": "03_RELEASE_VALIDATION.json",
+        "bytes": 2675,
+        "sha256": "F1BA35B7ABC5A27F16D76F97557A200A14C9AEDA213E62D425869E29EC98F4B4",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/03_RELEASE_VALIDATION.json",
+        "anonymous": true
+      },
+      {
+        "name": "04_SOURCE_PACKAGE_MANIFEST.json",
+        "bytes": 36255,
+        "sha256": "E7BE0C3A165ACAE5EF52A55DE81E80E655D178397A08D1CD964E8AA6674FCC1B",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/04_SOURCE_PACKAGE_MANIFEST.json",
+        "anonymous": true
+      },
+      {
+        "name": "05_RELEASE_NOTES.ko.md",
+        "bytes": 4855,
+        "sha256": "5CBAF3E430F8AE1A0E121F54EE7E0519521826252E4091F4D7A7F057EBFFEF3C",
+        "url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/05_RELEASE_NOTES.ko.md",
+        "anonymous": true
+      }
+    ]
+  },
+  "zenodo": {
+    "record_id": 23233972,
+    "doi": "10.5281/zenodo.23233972",
+    "concept_doi": "10.5281/zenodo.22315474",
+    "url": "https://zenodo.org/records/23233972",
+    "files": [
+      {
+        "name": "00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+        "bytes": 39958757,
+        "sha256": "8165E13B77C69F7FE540104742F0B22433DC0DED18DA32ECEE51DE43D7522B84",
+        "url": "https://zenodo.org/api/records/23233972/files/00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf/content",
+        "anonymous": true
+      },
+      {
+        "name": "01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex",
+        "bytes": 31153897,
+        "sha256": "E5C812BE55E00B6AFF5397B2BDD6360E2BF2C888FC33365D97E0FEF295CDC839",
+        "url": "https://zenodo.org/api/records/23233972/files/01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex/content",
+        "anonymous": true
+      },
+      {
+        "name": "02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip",
+        "bytes": 7458875,
+        "sha256": "0D231097B462AB592C567F087D8B24535EADD74D5FCA6EB9FF4C588A6DE815E0",
+        "url": "https://zenodo.org/api/records/23233972/files/02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip/content",
+        "anonymous": true,
+        "archive_entries_verified": 215
+      },
+      {
+        "name": "03_RELEASE_VALIDATION.json",
+        "bytes": 2675,
+        "sha256": "F1BA35B7ABC5A27F16D76F97557A200A14C9AEDA213E62D425869E29EC98F4B4",
+        "url": "https://zenodo.org/api/records/23233972/files/03_RELEASE_VALIDATION.json/content",
+        "anonymous": true
+      },
+      {
+        "name": "04_SOURCE_PACKAGE_MANIFEST.json",
+        "bytes": 36255,
+        "sha256": "E7BE0C3A165ACAE5EF52A55DE81E80E655D178397A08D1CD964E8AA6674FCC1B",
+        "url": "https://zenodo.org/api/records/23233972/files/04_SOURCE_PACKAGE_MANIFEST.json/content",
+        "anonymous": true
+      },
+      {
+        "name": "05_RELEASE_NOTES.ko.md",
+        "bytes": 4855,
+        "sha256": "5CBAF3E430F8AE1A0E121F54EE7E0519521826252E4091F4D7A7F057EBFFEF3C",
+        "url": "https://zenodo.org/api/records/23233972/files/05_RELEASE_NOTES.ko.md/content",
+        "anonymous": true
+      }
+    ]
+  },
+  "prior_public_record": 22849667,
+  "prior_inventory_unchanged_and_open": true,
+  "current_release_validation_sha256": "F1BA35B7ABC5A27F16D76F97557A200A14C9AEDA213E62D425869E29EC98F4B4",
+  "preview_pdf": "00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+  "qualification_ko": "한정된 수정판이며 새 전면 언어 감사나 인간 전문가 인증이 아니다."
+}

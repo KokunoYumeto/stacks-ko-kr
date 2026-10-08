@@ -13,7 +13,7 @@
 2. [본문 전체가 포함된 누적 LaTeX 직접 다운로드](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex)
 3. [완전한 편집 가능 소스와 빌드 자료](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip)
 
-[한국어판 DOI 계열](https://doi.org/10.5281/zenodo.22315474) · [이번 판의 장별 LaTeX](editions/2026-10-08-source-fidelity/src/)
+[이번 판 DOI](https://doi.org/10.5281/zenodo.23233972) · [한국어판 DOI 계열](https://doi.org/10.5281/zenodo.22315474) · [이번 판의 장별 LaTeX](editions/2026-10-08-source-fidelity/src/)
 
 ## 2026년 10월 8일 수정판
 
@@ -23,6 +23,10 @@
 [수정 근거와 원문·번역 선택 색인](editions/2026-10-08-source-fidelity/review/README.ko.md),
 [빌드·검토 범위와 한계](editions/2026-10-08-source-fidelity/RELEASE.ko.md)를 함께 공개한다.
 전 장의 새 언어 감사나 인간 전문가 인증을 주장하지 않는다.
+
+[공개 다운로드 검증 기록](receipts/2026-10-08-source-fidelity/PUBLIC_RECEIPT.json):
+GitHub와 Zenodo 각각 6개 공개 파일의 크기·SHA-256이 일치하고, 두 소스 ZIP의 215개 항목도
+다시 열어 모두 확인했다. 이전 공개판의 파일과 공개 접근은 그대로 보존한다.
 
 온라인 장별 웹판은 이전 본문을 표시할 수 있다. 이번 수정판의 정확한 내용은 위의
 PDF·LaTeX·소스 ZIP에서 확인할 수 있다. 웹판과 다운로드 판본을 혼동하지 않도록 주의한다.

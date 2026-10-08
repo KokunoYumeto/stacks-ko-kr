@@ -1,0 +1,20 @@
+{
+  "status": "PUBLIC_RENDERED_METADATA_AND_PREVIEW_CHECKED",
+  "observation_date_utc": "2026-10-08",
+  "github_release_url": "https://github.com/KokunoYumeto/stacks-ko-kr/releases/tag/ko-kr-2026.10.08-source-fidelity-r1",
+  "github_title_and_release_notes_korean": true,
+  "zenodo_url": "https://zenodo.org/records/23233972",
+  "zenodo_public_access_badge": "Open",
+  "zenodo_preview_filename": "00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+  "zenodo_preview_frame_present": true,
+  "zenodo_first_three_downloads": [
+    "00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf",
+    "01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex",
+    "02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip"
+  ],
+  "zenodo_description_ordered_download_list": true,
+  "zenodo_keywords_localized": true,
+  "method": "Read-only Codex browser accessibility and DOM observations of the public pages after publication; Zenodo was logged out. Anonymous file downloads are independently verified in PUBLIC_RECEIPT.json.",
+  "reviewer": "OpenAI Codex — GPT-6 Astra, Ultra effort",
+  "human_expert_review": false
+}

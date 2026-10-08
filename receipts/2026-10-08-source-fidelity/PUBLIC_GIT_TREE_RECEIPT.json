@@ -1,0 +1,29 @@
+{
+  "status": "PUBLIC_GIT_TREE_AND_SELECTED_RAW_PASS",
+  "commit": "c1f8c18618052cdffaa84837f379c900f8129a63",
+  "anonymous_tree_blob_identities": 222,
+  "raw_files": [
+    {
+      "path": "README.md",
+      "sha256": "D61B87B8EE7417CD5F90EEA34273D264180327D6BC1EA13FAAC5229CA43C437D"
+    },
+    {
+      "path": "editions/2026-10-08-source-fidelity/src/curves.tex",
+      "sha256": "4325B0BC44B824EA2FCE6D7D063DD2CB0E0803C08D2ECFFE66ABEA03F5D47BCD"
+    },
+    {
+      "path": "editions/2026-10-08-source-fidelity/src/etale-cohomology.tex",
+      "sha256": "33302632C8DEBECFD08E0BBAD9CEED318EFCC33D35DA1B3CF5241D84B5578AF0"
+    },
+    {
+      "path": "editions/2026-10-08-source-fidelity/review/README.ko.md",
+      "sha256": "C8BC9BE1A848AEEFCD51D1AB1C281A0D909CBBE745F5C49C72E64D5E98C6BB5B"
+    },
+    {
+      "path": "editions/2026-10-08-source-fidelity/review/ETALE_REVIEW.ko.md",
+      "sha256": "34D013C8D95E07940F5DF50F9C21D4A9BDCA49B6D3DB2B4537B94E637302064F"
+    }
+  ],
+  "mismatches": 0,
+  "checked_utc": "2026-10-08T08:31:23.365728+00:00"
+}
