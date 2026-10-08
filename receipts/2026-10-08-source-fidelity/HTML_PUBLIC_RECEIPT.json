@@ -1,0 +1,2010 @@
+{
+  "status": "PUBLIC_BYTE_VERIFIED",
+  "commit": "00e219403ad0d07f04fa6563fc39fc761e365c72",
+  "checked_utc": "2026-10-08T09:01:55.470422+00:00",
+  "github_files": 130,
+  "pages_files": 120,
+  "files": [
+    {
+      "surface": "github",
+      "path": ".gitattributes",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/.gitattributes",
+      "bytes": 492,
+      "sha256": "57269ABA46E8B9D06C34327506E672D08697F2C6C1EFA704F548499F0BCA0372",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "editions.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/editions.json",
+      "bytes": 385238,
+      "sha256": "52604B74ADCBDB25E1357535FD41E0D4EF43ACCBDFB5146DD55A9A12B5DA0497",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "editions.json",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/editions.json?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 385238,
+      "sha256": "52604B74ADCBDB25E1357535FD41E0D4EF43ACCBDFB5146DD55A9A12B5DA0497",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/adequate.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/adequate.html",
+      "bytes": 227179,
+      "sha256": "E7CED98FCED42E6BAD103BA3D84C77AD0DBE651E4D726FFB7CB9A00E477E6929",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/adequate.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/adequate.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 227179,
+      "sha256": "E7CED98FCED42E6BAD103BA3D84C77AD0DBE651E4D726FFB7CB9A00E477E6929",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/algebra.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/algebra.html",
+      "bytes": 3788646,
+      "sha256": "000B67D7AE3C87DF4268A3BB84058F702994B6599160B9AB749F43FF1E7FF7E7",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/algebra.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/algebra.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 3788646,
+      "sha256": "000B67D7AE3C87DF4268A3BB84058F702994B6599160B9AB749F43FF1E7FF7E7",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/algebraic.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/algebraic.html",
+      "bytes": 206236,
+      "sha256": "02CBA4EFEDE5995CF9F946E90E5000E62DB4B668266D0A26495DC668D1863B24",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/algebraic.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/algebraic.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 206236,
+      "sha256": "02CBA4EFEDE5995CF9F946E90E5000E62DB4B668266D0A26495DC668D1863B24",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/algebraization.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/algebraization.html",
+      "bytes": 731199,
+      "sha256": "20C377E8B1750695D6F4D46CD6971E20120D48F4D7CC30BE3DD3A4AF05FC58DB",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/algebraization.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/algebraization.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 731199,
+      "sha256": "20C377E8B1750695D6F4D46CD6971E20120D48F4D7CC30BE3DD3A4AF05FC58DB",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/artin.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/artin.html",
+      "bytes": 502260,
+      "sha256": "A83F48DF1017AF3F835C429DA5E6CD88A6215F34F35D766318ED287AE2054F00",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/artin.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/artin.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 502260,
+      "sha256": "A83F48DF1017AF3F835C429DA5E6CD88A6215F34F35D766318ED287AE2054F00",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/bibliography.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/bibliography.html",
+      "bytes": 158653,
+      "sha256": "743D65AC3BB2BF8D7FEE0851884FC7FA16C844CC52F4E381F610220544EF6204",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/bibliography.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/bibliography.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 158653,
+      "sha256": "743D65AC3BB2BF8D7FEE0851884FC7FA16C844CC52F4E381F610220544EF6204",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/bootstrap.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/bootstrap.html",
+      "bytes": 185828,
+      "sha256": "C7C6F1E2954958646C9D8BDEE58B1919A560286C860321D750D50F52C95DB37C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/bootstrap.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/bootstrap.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 185828,
+      "sha256": "C7C6F1E2954958646C9D8BDEE58B1919A560286C860321D750D50F52C95DB37C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/brauer.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/brauer.html",
+      "bytes": 84093,
+      "sha256": "30B91626F554260A93B8E5ABEDCBA6E65526F06C4C01568DBF30C354A4D048DC",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/brauer.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/brauer.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 84093,
+      "sha256": "30B91626F554260A93B8E5ABEDCBA6E65526F06C4C01568DBF30C354A4D048DC",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/categories.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/categories.html",
+      "bytes": 709239,
+      "sha256": "A5D55B53FB36CC6E0798DA4B755FA678E049306EC62F915967D012F5E24561B3",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/categories.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/categories.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 709239,
+      "sha256": "A5D55B53FB36CC6E0798DA4B755FA678E049306EC62F915967D012F5E24561B3",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/chow.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/chow.html",
+      "bytes": 1330563,
+      "sha256": "E26A0BB589379872B6E8FCCC17B0F9DC5DB82CACA220ED39755691F73DEDBDEE",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/chow.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/chow.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1330563,
+      "sha256": "E26A0BB589379872B6E8FCCC17B0F9DC5DB82CACA220ED39755691F73DEDBDEE",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/coding.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/coding.html",
+      "bytes": 25754,
+      "sha256": "CF534C2E13A0B7C50C0109B82010F80ECAFB59004276792C60F697B002E03410",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/coding.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/coding.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 25754,
+      "sha256": "CF534C2E13A0B7C50C0109B82010F80ECAFB59004276792C60F697B002E03410",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/coherent.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/coherent.html",
+      "bytes": 608671,
+      "sha256": "307C6CEA9A372671407B8843B48A4411E25C163C8EF4367559BE076AB3164D8A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/coherent.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/coherent.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 608671,
+      "sha256": "307C6CEA9A372671407B8843B48A4411E25C163C8EF4367559BE076AB3164D8A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/cohomology.html",
+      "bytes": 969439,
+      "sha256": "540AA748DBECA94F99BFDB64F99DC06563BA8BA1CE77BBBFCA186209E364C3BF",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 969439,
+      "sha256": "540AA748DBECA94F99BFDB64F99DC06563BA8BA1CE77BBBFCA186209E364C3BF",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/constructions.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/constructions.html",
+      "bytes": 385963,
+      "sha256": "72C0DBAF08ACE5262C10A6C1E4105A49BC3DA83CCBA5D55D40BFDC714C8D39C9",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/constructions.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/constructions.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 385963,
+      "sha256": "72C0DBAF08ACE5262C10A6C1E4105A49BC3DA83CCBA5D55D40BFDC714C8D39C9",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/conventions.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/conventions.html",
+      "bytes": 21508,
+      "sha256": "43F9D9AAEAEAD4089E202557AEC4ED766A633E8502777A9AD8683E34FDEC3DE0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/conventions.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/conventions.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 21508,
+      "sha256": "43F9D9AAEAEAD4089E202557AEC4ED766A633E8502777A9AD8683E34FDEC3DE0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/cotangent.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/cotangent.html",
+      "bytes": 347947,
+      "sha256": "4DC763DD234FF19821B323940392EF046C04AD6B23F4EA46B9E26C5F77D6A9A5",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/cotangent.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/cotangent.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 347947,
+      "sha256": "4DC763DD234FF19821B323940392EF046C04AD6B23F4EA46B9E26C5F77D6A9A5",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/criteria.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/criteria.html",
+      "bytes": 269171,
+      "sha256": "03BADCB3DDB41C674F20989E468F2B31E404AE8A6B6A4F53A07C3A7F0C1F525B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/criteria.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/criteria.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 269171,
+      "sha256": "03BADCB3DDB41C674F20989E468F2B31E404AE8A6B6A4F53A07C3A7F0C1F525B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/crystalline.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/crystalline.html",
+      "bytes": 428225,
+      "sha256": "AE4C1016EF8EB191C679CBF5A6A55F8B7683CDC1F4ECD207BB7F75448747F007",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/crystalline.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/crystalline.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 428225,
+      "sha256": "AE4C1016EF8EB191C679CBF5A6A55F8B7683CDC1F4ECD207BB7F75448747F007",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/curves.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/curves.html",
+      "bytes": 529010,
+      "sha256": "43724ECDD2AC024AACA17AF7808E9AFFB94D5B1D226605AB233B4D547AA4BD80",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/curves.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/curves.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 529010,
+      "sha256": "43724ECDD2AC024AACA17AF7808E9AFFB94D5B1D226605AB233B4D547AA4BD80",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/decent-spaces.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/decent-spaces.html",
+      "bytes": 481056,
+      "sha256": "CD072B6A10368E5B816BDE11E54A51DCE5812421E822A39879E82265DD28A1D6",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/decent-spaces.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/decent-spaces.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 481056,
+      "sha256": "CD072B6A10368E5B816BDE11E54A51DCE5812421E822A39879E82265DD28A1D6",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/defos.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/defos.html",
+      "bytes": 397851,
+      "sha256": "03259AB456A88FF53354699F3E6855832532565E212E24B3B13037A79528DAF0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/defos.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/defos.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 397851,
+      "sha256": "03259AB456A88FF53354699F3E6855832532565E212E24B3B13037A79528DAF0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/derham.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/derham.html",
+      "bytes": 422482,
+      "sha256": "D9C1F05BDBA7B8CB790EFF56301F7E8F3A65454C6C4B46B4C9EA7BDB61DEE6AF",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/derham.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/derham.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 422482,
+      "sha256": "D9C1F05BDBA7B8CB790EFF56301F7E8F3A65454C6C4B46B4C9EA7BDB61DEE6AF",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/derived.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/derived.html",
+      "bytes": 871621,
+      "sha256": "6D0BC386AD3A3CB2182EB99C12EFD9A389131110FE9471FD3979203D16DC6B8B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/derived.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/derived.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 871621,
+      "sha256": "6D0BC386AD3A3CB2182EB99C12EFD9A389131110FE9471FD3979203D16DC6B8B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/descent.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/descent.html",
+      "bytes": 692562,
+      "sha256": "87E3A911D0CCD412353D0B0EEFCA15E2851F736981FE090C9508427050A349C7",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/descent.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/descent.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 692562,
+      "sha256": "87E3A911D0CCD412353D0B0EEFCA15E2851F736981FE090C9508427050A349C7",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/desirables.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/desirables.html",
+      "bytes": 39382,
+      "sha256": "5148D844FACD23900B67ECCE49BA7394D4F9BEF30F3926F72B2582003A9EE7E8",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/desirables.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/desirables.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 39382,
+      "sha256": "5148D844FACD23900B67ECCE49BA7394D4F9BEF30F3926F72B2582003A9EE7E8",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/dga.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/dga.html",
+      "bytes": 492367,
+      "sha256": "CE062FA996F9A327AD5713A228A7BE855B5DD727C5A12DEB77F112DC0C153F85",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/dga.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/dga.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 492367,
+      "sha256": "CE062FA996F9A327AD5713A228A7BE855B5DD727C5A12DEB77F112DC0C153F85",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/discriminant.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/discriminant.html",
+      "bytes": 280616,
+      "sha256": "8EF1ABA0B7C264865E2219DBD3DB3F11425289F231411D1EFAD8B94E8FFB5A01",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/discriminant.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/discriminant.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 280616,
+      "sha256": "8EF1ABA0B7C264865E2219DBD3DB3F11425289F231411D1EFAD8B94E8FFB5A01",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/divisors.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/divisors.html",
+      "bytes": 793544,
+      "sha256": "EBAB1C4037D29E93D24AD17D2EDF554D9EB33B004430B3DE0D96DC017794461B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/divisors.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/divisors.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 793544,
+      "sha256": "EBAB1C4037D29E93D24AD17D2EDF554D9EB33B004430B3DE0D96DC017794461B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/dpa.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/dpa.html",
+      "bytes": 235359,
+      "sha256": "56BA24DA9FB4BD41E01226D57F9BB66971B9277D2A3D064D996085006653C076",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/dpa.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/dpa.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 235359,
+      "sha256": "56BA24DA9FB4BD41E01226D57F9BB66971B9277D2A3D064D996085006653C076",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/duality.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/duality.html",
+      "bytes": 672397,
+      "sha256": "02EEED0E97186D46306D4E75D7A970123F779E29CB0B32B0846B689A69EFC41A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/duality.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/duality.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 672397,
+      "sha256": "02EEED0E97186D46306D4E75D7A970123F779E29CB0B32B0846B689A69EFC41A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/dualizing.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/dualizing.html",
+      "bytes": 445877,
+      "sha256": "AE39378FAC19007731A4E81B0B840549061500BBE7C42570DF6BEEB40E18948E",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/dualizing.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/dualizing.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 445877,
+      "sha256": "AE39378FAC19007731A4E81B0B840549061500BBE7C42570DF6BEEB40E18948E",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/equiv.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/equiv.html",
+      "bytes": 328909,
+      "sha256": "7218912E0C150CFB55C38CA79D697EC014544B1D42E0875E9A3F3A61E4C0EF3A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/equiv.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/equiv.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 328909,
+      "sha256": "7218912E0C150CFB55C38CA79D697EC014544B1D42E0875E9A3F3A61E4C0EF3A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/etale-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/etale-cohomology.html",
+      "bytes": 1731484,
+      "sha256": "18B9A5304C178D5C12A693E925A7CD90BCB8320D64ABA65EF2C40B46F5B38D7D",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/etale-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/etale-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1731484,
+      "sha256": "18B9A5304C178D5C12A693E925A7CD90BCB8320D64ABA65EF2C40B46F5B38D7D",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/etale.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/etale.html",
+      "bytes": 214407,
+      "sha256": "D3F516F1BEB39BFF2D537A5472C9201B5806885A6CE7C4EE30A63F2B6A9FF320",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/etale.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/etale.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 214407,
+      "sha256": "D3F516F1BEB39BFF2D537A5472C9201B5806885A6CE7C4EE30A63F2B6A9FF320",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/examples-defos.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/examples-defos.html",
+      "bytes": 263822,
+      "sha256": "B8D95972441DCD7F13E487F01E3ACAE44EEF87083F75A04361FE473D16D4681A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/examples-defos.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/examples-defos.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 263822,
+      "sha256": "B8D95972441DCD7F13E487F01E3ACAE44EEF87083F75A04361FE473D16D4681A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/examples-stacks.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/examples-stacks.html",
+      "bytes": 146466,
+      "sha256": "D56011CCFBCE34EE246813E3FF4D8EFBC723C67137C8540E339E99CA3A2C5113",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/examples-stacks.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/examples-stacks.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 146466,
+      "sha256": "D56011CCFBCE34EE246813E3FF4D8EFBC723C67137C8540E339E99CA3A2C5113",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/examples.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/examples.html",
+      "bytes": 551664,
+      "sha256": "72EA3FEE0616E032D717179ADA4A2A8BD1719924FAB18FF22901BFDF78A1AB71",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/examples.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/examples.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 551664,
+      "sha256": "72EA3FEE0616E032D717179ADA4A2A8BD1719924FAB18FF22901BFDF78A1AB71",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/exercises.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/exercises.html",
+      "bytes": 567853,
+      "sha256": "228DA999801E651A1FE0CA76D0917312EDC985F774F2C474472CFF7755B1BC1F",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/exercises.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/exercises.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 567853,
+      "sha256": "228DA999801E651A1FE0CA76D0917312EDC985F774F2C474472CFF7755B1BC1F",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/fdl.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/fdl.html",
+      "bytes": 49133,
+      "sha256": "4355B66979E134468495C467A5AFAB15BD37347CDD307000C7668E62126D472C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/fdl.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/fdl.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 49133,
+      "sha256": "4355B66979E134468495C467A5AFAB15BD37347CDD307000C7668E62126D472C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/fields.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/fields.html",
+      "bytes": 324258,
+      "sha256": "9ED54CFD7A2CE626AE4BD343CAE3BC62A90B0A736EF8FAA1A5BE3DFF10B20370",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/fields.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/fields.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 324258,
+      "sha256": "9ED54CFD7A2CE626AE4BD343CAE3BC62A90B0A736EF8FAA1A5BE3DFF10B20370",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/flat.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/flat.html",
+      "bytes": 1132235,
+      "sha256": "FF6160E595136B15E478181DB2C4F3A669DB363DB8B397610DA93E740627974B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/flat.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/flat.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1132235,
+      "sha256": "FF6160E595136B15E478181DB2C4F3A669DB363DB8B397610DA93E740627974B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/formal-defos.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/formal-defos.html",
+      "bytes": 583369,
+      "sha256": "E52AE1F75249D8A0D61531AB5F0989D05F8C387FD75CFDC8F3C07FFE4016D1B1",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/formal-defos.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/formal-defos.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 583369,
+      "sha256": "E52AE1F75249D8A0D61531AB5F0989D05F8C387FD75CFDC8F3C07FFE4016D1B1",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/formal-spaces.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/formal-spaces.html",
+      "bytes": 664880,
+      "sha256": "C43C5F51F20DA026CA7C60750A86A8E733FF1F32C57D8FA18E3329D759DEF677",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/formal-spaces.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/formal-spaces.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 664880,
+      "sha256": "C43C5F51F20DA026CA7C60750A86A8E733FF1F32C57D8FA18E3329D759DEF677",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/functors.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/functors.html",
+      "bytes": 179563,
+      "sha256": "16390D789B70083FC90CE671A22BB66D2A659A579A245D091A60EC18C00AC0F4",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/functors.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/functors.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 179563,
+      "sha256": "16390D789B70083FC90CE671A22BB66D2A659A579A245D091A60EC18C00AC0F4",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/groupoids-quotients.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/groupoids-quotients.html",
+      "bytes": 126836,
+      "sha256": "5D2A5C7CE95E441B49E210A4242460FD51EA27BB5A808A7FBC2D35C9BA40C79A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/groupoids-quotients.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/groupoids-quotients.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 126836,
+      "sha256": "5D2A5C7CE95E441B49E210A4242460FD51EA27BB5A808A7FBC2D35C9BA40C79A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/groupoids.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/groupoids.html",
+      "bytes": 400886,
+      "sha256": "8BF5A93491483B6D98CB70216A3DB0BF7C8A183EE6E3B8EBD1129AA784D080ED",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/groupoids.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/groupoids.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 400886,
+      "sha256": "8BF5A93491483B6D98CB70216A3DB0BF7C8A183EE6E3B8EBD1129AA784D080ED",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/guide.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/guide.html",
+      "bytes": 92276,
+      "sha256": "648B76D4BAC898B9E58331B7655CEDFCA4EFC0DC212D05AF51D66C7816D995FC",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/guide.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/guide.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 92276,
+      "sha256": "648B76D4BAC898B9E58331B7655CEDFCA4EFC0DC212D05AF51D66C7816D995FC",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/homology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/homology.html",
+      "bytes": 539428,
+      "sha256": "1DACCEA6C6890C599FFB6794FDCDDF69431BD13D11D108D64BA67A097EE1DBF1",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/homology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/homology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 539428,
+      "sha256": "1DACCEA6C6890C599FFB6794FDCDDF69431BD13D11D108D64BA67A097EE1DBF1",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/hypercovering.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/hypercovering.html",
+      "bytes": 231219,
+      "sha256": "DB92982DCE0BDC00EF91BD079C4F485887DA8D4E413E1AC0300B42B276091E3F",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/hypercovering.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/hypercovering.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 231219,
+      "sha256": "DB92982DCE0BDC00EF91BD079C4F485887DA8D4E413E1AC0300B42B276091E3F",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/index.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/index.html",
+      "bytes": 27799,
+      "sha256": "AC46769B9996EB061C1C5DB8905439EFAEF800F17A384D65DB57B7809EDAC6B4",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/index.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/index.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 27799,
+      "sha256": "AC46769B9996EB061C1C5DB8905439EFAEF800F17A384D65DB57B7809EDAC6B4",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/injectives.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/injectives.html",
+      "bytes": 216030,
+      "sha256": "397E374693BE433A82BA17BA124EEAF291516F9E8AB5D935927CA0D043664D96",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/injectives.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/injectives.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 216030,
+      "sha256": "397E374693BE433A82BA17BA124EEAF291516F9E8AB5D935927CA0D043664D96",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/intersection.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/intersection.html",
+      "bytes": 263653,
+      "sha256": "89C07991371DF7DCDEFAA74ED473240A136731AA8DCD4114D05DF0CF4902B29A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/intersection.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/intersection.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 263653,
+      "sha256": "89C07991371DF7DCDEFAA74ED473240A136731AA8DCD4114D05DF0CF4902B29A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/introduction.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/introduction.html",
+      "bytes": 26705,
+      "sha256": "67CC77B2DF2BB5B268CB4743952EEF2BB1155E6F462E7F16707E1A10C08F60A5",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/introduction.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/introduction.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 26705,
+      "sha256": "67CC77B2DF2BB5B268CB4743952EEF2BB1155E6F462E7F16707E1A10C08F60A5",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/limits.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/limits.html",
+      "bytes": 464695,
+      "sha256": "BC95EDD011B5610BB1D7BD5BAD3F1994E6868BC6927FDF00B3A0CDE62A6E0DA0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/limits.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/limits.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 464695,
+      "sha256": "BC95EDD011B5610BB1D7BD5BAD3F1994E6868BC6927FDF00B3A0CDE62A6E0DA0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/local-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/local-cohomology.html",
+      "bytes": 436790,
+      "sha256": "3B37F30267155907DAA5E50FC9A74C0C2721343F03DB8586C827D3375BDEB3BD",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/local-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/local-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 436790,
+      "sha256": "3B37F30267155907DAA5E50FC9A74C0C2721343F03DB8586C827D3375BDEB3BD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/models.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/models.html",
+      "bytes": 422463,
+      "sha256": "33CF2D88C19B0BF164AE07245540FF5A8ACCE24F50DF5CA543491EAB825164D1",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/models.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/models.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 422463,
+      "sha256": "33CF2D88C19B0BF164AE07245540FF5A8ACCE24F50DF5CA543491EAB825164D1",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/modules.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/modules.html",
+      "bytes": 407836,
+      "sha256": "29FAEBFC88A9C5BAAB16B609F79F75914FF7AB1DC3D16E1C448E5990AA9795CF",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/modules.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/modules.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 407836,
+      "sha256": "29FAEBFC88A9C5BAAB16B609F79F75914FF7AB1DC3D16E1C448E5990AA9795CF",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/moduli-curves.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/moduli-curves.html",
+      "bytes": 264182,
+      "sha256": "2E77BCF4B30B5F2BD1FA1B24C69983D21A8042BCCAEC8F07BB24DFD1922979AD",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/moduli-curves.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/moduli-curves.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 264182,
+      "sha256": "2E77BCF4B30B5F2BD1FA1B24C69983D21A8042BCCAEC8F07BB24DFD1922979AD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/moduli.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/moduli.html",
+      "bytes": 174885,
+      "sha256": "57D6FF76F171B61232B810E0C113AB6BEB42AF82298005ADAD668FD6237A080C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/moduli.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/moduli.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 174885,
+      "sha256": "57D6FF76F171B61232B810E0C113AB6BEB42AF82298005ADAD668FD6237A080C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/more-algebra.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/more-algebra.html",
+      "bytes": 3138849,
+      "sha256": "E90053B520331B3CD182CF33BDDCC4FF2D5E96C8F41FA74661E44F0F51433B42",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/more-algebra.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/more-algebra.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 3138849,
+      "sha256": "E90053B520331B3CD182CF33BDDCC4FF2D5E96C8F41FA74661E44F0F51433B42",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/more-etale.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/more-etale.html",
+      "bytes": 367862,
+      "sha256": "E86557FDA981B89299062766BD3845B98A0F4E186302935A7EECACD352B706DA",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/more-etale.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/more-etale.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 367862,
+      "sha256": "E86557FDA981B89299062766BD3845B98A0F4E186302935A7EECACD352B706DA",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/more-groupoids.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/more-groupoids.html",
+      "bytes": 263534,
+      "sha256": "A8FC2DFF905A077B6AE2FBDE204C2780E05AD275CF36242AB95FE5D7F0CB15E5",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/more-groupoids.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/more-groupoids.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 263534,
+      "sha256": "A8FC2DFF905A077B6AE2FBDE204C2780E05AD275CF36242AB95FE5D7F0CB15E5",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/more-morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/more-morphisms.html",
+      "bytes": 1903968,
+      "sha256": "E27D01E47EFDE9E8B172D46E8F72074564F0BE01E464B6BDC1AEFD09B56CE5D9",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/more-morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/more-morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1903968,
+      "sha256": "E27D01E47EFDE9E8B172D46E8F72074564F0BE01E464B6BDC1AEFD09B56CE5D9",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/morphisms.html",
+      "bytes": 1238457,
+      "sha256": "352C60CC17943E4C40C7AE737AB22E1F4581C3875A905D93418C327C06AA26C4",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1238457,
+      "sha256": "352C60CC17943E4C40C7AE737AB22E1F4581C3875A905D93418C327C06AA26C4",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/obsolete.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/obsolete.html",
+      "bytes": 354889,
+      "sha256": "FC0E104B9F632DF4B6AD82916971A4655BEC267EF3CF3AAA82E0835775D27B4C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/obsolete.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/obsolete.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 354889,
+      "sha256": "FC0E104B9F632DF4B6AD82916971A4655BEC267EF3CF3AAA82E0835775D27B4C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/perfect.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/perfect.html",
+      "bytes": 804255,
+      "sha256": "61E8250082410A088FA370FFDFFAAEEE37AF854CA9A4BFC8A26BA2775D5DB4F5",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/perfect.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/perfect.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 804255,
+      "sha256": "61E8250082410A088FA370FFDFFAAEEE37AF854CA9A4BFC8A26BA2775D5DB4F5",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/pic.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/pic.html",
+      "bytes": 135073,
+      "sha256": "FAE92207A2939008E8A023D168F6923A44FAC0143FF795DEE90154FE90F71602",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/pic.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/pic.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 135073,
+      "sha256": "FAE92207A2939008E8A023D168F6923A44FAC0143FF795DEE90154FE90F71602",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/pione.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/pione.html",
+      "bytes": 610016,
+      "sha256": "A6BE9E2A58F0EED578A3F5A7105BD9CAF70E1E3857A83E2A3CD6FED050AF7098",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/pione.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/pione.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 610016,
+      "sha256": "A6BE9E2A58F0EED578A3F5A7105BD9CAF70E1E3857A83E2A3CD6FED050AF7098",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/proetale.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/proetale.html",
+      "bytes": 501244,
+      "sha256": "E23A41C3D47E89DAA499B0A31CDD211032070A433FAADD7716679B081FB21455",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/proetale.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/proetale.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 501244,
+      "sha256": "E23A41C3D47E89DAA499B0A31CDD211032070A433FAADD7716679B081FB21455",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/properties.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/properties.html",
+      "bytes": 448591,
+      "sha256": "6DB4DE62AACEB462289A2290432497A09B33FACE21625E784C1E17BBAC903377",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/properties.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/properties.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 448591,
+      "sha256": "6DB4DE62AACEB462289A2290432497A09B33FACE21625E784C1E17BBAC903377",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/quot.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/quot.html",
+      "bytes": 428012,
+      "sha256": "11882E86C24F8B99588F421C7D54E19D6054DB7CC08CF9D50761D68440515B06",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/quot.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/quot.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 428012,
+      "sha256": "11882E86C24F8B99588F421C7D54E19D6054DB7CC08CF9D50761D68440515B06",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/reader-ko-source-20261008.zip",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/reader-ko-source-20261008.zip",
+      "bytes": 31645146,
+      "sha256": "1CB252D4F5590E2F7EAED0F7131A2511D9DBF510EDB9A0AEC27742F233B34A79",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/reader-ko-source-20261008.zip",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/reader-ko-source-20261008.zip?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 31645146,
+      "sha256": "1CB252D4F5590E2F7EAED0F7131A2511D9DBF510EDB9A0AEC27742F233B34A79",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/relative-cycles.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/relative-cycles.html",
+      "bytes": 279405,
+      "sha256": "BCF3F0228D4BCB0DFE6166941DB54A8A9BA1278715460A762711F2C911715C9D",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/relative-cycles.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/relative-cycles.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 279405,
+      "sha256": "BCF3F0228D4BCB0DFE6166941DB54A8A9BA1278715460A762711F2C911715C9D",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/resolve.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/resolve.html",
+      "bytes": 400375,
+      "sha256": "93F1767A04CEE106955D636FA00D06365579C8D4A67642A8BD4A81164DA2FE41",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/resolve.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/resolve.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 400375,
+      "sha256": "93F1767A04CEE106955D636FA00D06365579C8D4A67642A8BD4A81164DA2FE41",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/restricted.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/restricted.html",
+      "bytes": 583087,
+      "sha256": "491889B5C8EDCBB9818177989DEEFCFA5CF0A4AE851A6939D1F502FCE226274E",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/restricted.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/restricted.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 583087,
+      "sha256": "491889B5C8EDCBB9818177989DEEFCFA5CF0A4AE851A6939D1F502FCE226274E",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/schemes.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/schemes.html",
+      "bytes": 359130,
+      "sha256": "703C55FE54277B2CAE365D4F1A180831636323D394419B3E73ACCD8B1D379D9A",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/schemes.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/schemes.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 359130,
+      "sha256": "703C55FE54277B2CAE365D4F1A180831636323D394419B3E73ACCD8B1D379D9A",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sdga.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sdga.html",
+      "bytes": 420465,
+      "sha256": "221A2C31AB430E4545E58D9FADC5BDFC46E269B0BEB6B4A371814263CE5156D9",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sdga.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sdga.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 420465,
+      "sha256": "221A2C31AB430E4545E58D9FADC5BDFC46E269B0BEB6B4A371814263CE5156D9",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sets.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sets.html",
+      "bytes": 106704,
+      "sha256": "42377D849845D39339FF8FDFA96691ACA15EFA36210196318CB51D2790E72B07",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sets.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sets.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 106704,
+      "sha256": "42377D849845D39339FF8FDFA96691ACA15EFA36210196318CB51D2790E72B07",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sheaves.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sheaves.html",
+      "bytes": 370047,
+      "sha256": "37D44A05B3AFE23E2992C5122802A63B111C4D12FF025DE730E4034A1ABCB7EF",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sheaves.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sheaves.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 370047,
+      "sha256": "37D44A05B3AFE23E2992C5122802A63B111C4D12FF025DE730E4034A1ABCB7EF",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/simplicial.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/simplicial.html",
+      "bytes": 482957,
+      "sha256": "5909ACD16DFA087CCAE3DC10A079A0F179B3F87DBFCA2FC855C3996B513CF794",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/simplicial.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/simplicial.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 482957,
+      "sha256": "5909ACD16DFA087CCAE3DC10A079A0F179B3F87DBFCA2FC855C3996B513CF794",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sites-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sites-cohomology.html",
+      "bytes": 1029953,
+      "sha256": "285AC3B80448D4E8FC316AE531C07887E15CEB1A8C710CA66F52A52F23497AC1",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sites-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sites-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1029953,
+      "sha256": "285AC3B80448D4E8FC316AE531C07887E15CEB1A8C710CA66F52A52F23497AC1",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sites-modules.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sites-modules.html",
+      "bytes": 601832,
+      "sha256": "F2E2C157A1CCD73AB8F4A0AB17AA4D4EC07579F679560F0C929C9293D27AA487",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sites-modules.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sites-modules.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 601832,
+      "sha256": "F2E2C157A1CCD73AB8F4A0AB17AA4D4EC07579F679560F0C929C9293D27AA487",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/sites.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/sites.html",
+      "bytes": 811665,
+      "sha256": "3F3BBA130FE9F5EEE70945CCFCAFA0543971DA8A4F06603BFF0E2461962097DD",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/sites.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/sites.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 811665,
+      "sha256": "3F3BBA130FE9F5EEE70945CCFCAFA0543971DA8A4F06603BFF0E2461962097DD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/smoothing.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/smoothing.html",
+      "bytes": 285674,
+      "sha256": "2273BFC893F6544118B724C8BB0FE51C7AA46D0C3C7524F78F988AB43C954DF0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/smoothing.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/smoothing.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 285674,
+      "sha256": "2273BFC893F6544118B724C8BB0FE51C7AA46D0C3C7524F78F988AB43C954DF0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-chow.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-chow.html",
+      "bytes": 376099,
+      "sha256": "C37F9E4EDB92D820B2951BF01898C1B607562AF32EE1682ABD0737AB09C52132",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-chow.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-chow.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 376099,
+      "sha256": "C37F9E4EDB92D820B2951BF01898C1B607562AF32EE1682ABD0737AB09C52132",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-cohomology.html",
+      "bytes": 356014,
+      "sha256": "00FBE96FF53153DC340758A7F9CACDAA8D776C1BA8B9E359659DD1D17E95BFA1",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 356014,
+      "sha256": "00FBE96FF53153DC340758A7F9CACDAA8D776C1BA8B9E359659DD1D17E95BFA1",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-descent.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-descent.html",
+      "bytes": 293309,
+      "sha256": "C725DD439EA265ED336042D2AB71DB8A5DDEC3A706568BACFCF8FB53C338FFDE",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-descent.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-descent.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 293309,
+      "sha256": "C725DD439EA265ED336042D2AB71DB8A5DDEC3A706568BACFCF8FB53C338FFDE",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-divisors.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-divisors.html",
+      "bytes": 366110,
+      "sha256": "6D321DB96C28B868E5CF4B88EFB96C3D1FDCC3D1928A7E11DEAA04D4C8DA4C16",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-divisors.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-divisors.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 366110,
+      "sha256": "6D321DB96C28B868E5CF4B88EFB96C3D1FDCC3D1928A7E11DEAA04D4C8DA4C16",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-duality.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-duality.html",
+      "bytes": 166800,
+      "sha256": "1AE55A1429307B1FBCD42A4491CAC73F70045862A01F5C543D2EBE9F3477ADC4",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-duality.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-duality.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 166800,
+      "sha256": "1AE55A1429307B1FBCD42A4491CAC73F70045862A01F5C543D2EBE9F3477ADC4",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-flat.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-flat.html",
+      "bytes": 235605,
+      "sha256": "45B54840FF1F5DF115975049AB3CD95022A3D0177BE46C7EC8110F47C32872E7",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-flat.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-flat.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 235605,
+      "sha256": "45B54840FF1F5DF115975049AB3CD95022A3D0177BE46C7EC8110F47C32872E7",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-groupoids.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-groupoids.html",
+      "bytes": 275460,
+      "sha256": "0BE3C403B1714B168BEF8131929B65AD0608F8A94E6FAF6E49AF549691BA0902",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-groupoids.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-groupoids.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 275460,
+      "sha256": "0BE3C403B1714B168BEF8131929B65AD0608F8A94E6FAF6E49AF549691BA0902",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-limits.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-limits.html",
+      "bytes": 444007,
+      "sha256": "85C55C69107AE60676917DD31793E89C8EA62244ACB9BF19F0DF9F2412AB41B0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-limits.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-limits.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 444007,
+      "sha256": "85C55C69107AE60676917DD31793E89C8EA62244ACB9BF19F0DF9F2412AB41B0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-more-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-more-cohomology.html",
+      "bytes": 153104,
+      "sha256": "B524B330D974724CF7355AEEDFF58EE1A42EDF2CBA38F4210E1F6CD1E0765C1C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-more-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-more-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 153104,
+      "sha256": "B524B330D974724CF7355AEEDFF58EE1A42EDF2CBA38F4210E1F6CD1E0765C1C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-more-groupoids.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-more-groupoids.html",
+      "bytes": 216385,
+      "sha256": "A2EDD56C5E42752939B6076C6D3FC7C5BAA6E1B73CD2849C6E7C69D165E43E1B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-more-groupoids.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-more-groupoids.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 216385,
+      "sha256": "A2EDD56C5E42752939B6076C6D3FC7C5BAA6E1B73CD2849C6E7C69D165E43E1B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-more-morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-more-morphisms.html",
+      "bytes": 1100488,
+      "sha256": "176139F5175CA5714F5E93A683E8640E6F0F89BCC93724C021D2641B69DDB647",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-more-morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-more-morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 1100488,
+      "sha256": "176139F5175CA5714F5E93A683E8640E6F0F89BCC93724C021D2641B69DDB647",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-morphisms.html",
+      "bytes": 833999,
+      "sha256": "80DDB111B3900ACD1069BEF3FE2B7E668D8BD4033E8262312E6A3A41B83E4077",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 833999,
+      "sha256": "80DDB111B3900ACD1069BEF3FE2B7E668D8BD4033E8262312E6A3A41B83E4077",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-over-fields.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-over-fields.html",
+      "bytes": 285470,
+      "sha256": "9967A29D040A03AF2D9816ACA24E115B2E85354E7D7EDBBBFC1400D43E01F0DE",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-over-fields.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-over-fields.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 285470,
+      "sha256": "9967A29D040A03AF2D9816ACA24E115B2E85354E7D7EDBBBFC1400D43E01F0DE",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-perfect.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-perfect.html",
+      "bytes": 576762,
+      "sha256": "1FB322F44497161F480E2BB8160F14459A43645E95A6C7487A8D04315050F1EA",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-perfect.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-perfect.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 576762,
+      "sha256": "1FB322F44497161F480E2BB8160F14459A43645E95A6C7487A8D04315050F1EA",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-properties.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-properties.html",
+      "bytes": 465709,
+      "sha256": "684BB78698F2BFA2A8B203ACC808356EA0C263A175B505CD0FFBB8ECB9288DB0",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-properties.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-properties.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 465709,
+      "sha256": "684BB78698F2BFA2A8B203ACC808356EA0C263A175B505CD0FFBB8ECB9288DB0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-pushouts.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-pushouts.html",
+      "bytes": 305602,
+      "sha256": "56E588C79ECB76C14FB6801887D2D80D4594D4125C77EFAAB78A36A585127601",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-pushouts.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-pushouts.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 305602,
+      "sha256": "56E588C79ECB76C14FB6801887D2D80D4594D4125C77EFAAB78A36A585127601",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-resolve.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-resolve.html",
+      "bytes": 100928,
+      "sha256": "423F8A6B9D2D1776DD5195C34758D6411FC19F1DFE4B20B5A91B3DBF86577784",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-resolve.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-resolve.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 100928,
+      "sha256": "423F8A6B9D2D1776DD5195C34758D6411FC19F1DFE4B20B5A91B3DBF86577784",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-simplicial.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-simplicial.html",
+      "bytes": 600125,
+      "sha256": "36877F3B38B1799D68FEEC9E3ED5CF4892750C0B0EBF686CA0212000279EDB11",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-simplicial.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-simplicial.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 600125,
+      "sha256": "36877F3B38B1799D68FEEC9E3ED5CF4892750C0B0EBF686CA0212000279EDB11",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces-topologies.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces-topologies.html",
+      "bytes": 118040,
+      "sha256": "286C7194622B3975952DE783C630663625DC1F8DB044BE9033D6F666F18E6B8C",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces-topologies.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces-topologies.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 118040,
+      "sha256": "286C7194622B3975952DE783C630663625DC1F8DB044BE9033D6F666F18E6B8C",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/spaces.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/spaces.html",
+      "bytes": 230269,
+      "sha256": "18A2841ECA9FE192E9DBF0C474326ACF88FE00AD2F30DBC0058A084424669A0F",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/spaces.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/spaces.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 230269,
+      "sha256": "18A2841ECA9FE192E9DBF0C474326ACF88FE00AD2F30DBC0058A084424669A0F",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-cohomology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-cohomology.html",
+      "bytes": 305605,
+      "sha256": "6AFCBAE01D2A52353BE89FAD5C28BA623486BDB97757F535019272F9D6BA8ACD",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-cohomology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-cohomology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 305605,
+      "sha256": "6AFCBAE01D2A52353BE89FAD5C28BA623486BDB97757F535019272F9D6BA8ACD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-geometry.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-geometry.html",
+      "bytes": 187996,
+      "sha256": "D85864603BF5B918F53E94CB5E43C13891F91A67F15695E633EBB80E89B54A0D",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-geometry.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-geometry.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 187996,
+      "sha256": "D85864603BF5B918F53E94CB5E43C13891F91A67F15695E633EBB80E89B54A0D",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-introduction.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-introduction.html",
+      "bytes": 51884,
+      "sha256": "CA0A2815689B1DB88BB674E9CBF75640A90531D7EF2A7670F618447E7B38D52B",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-introduction.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-introduction.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 51884,
+      "sha256": "CA0A2815689B1DB88BB674E9CBF75640A90531D7EF2A7670F618447E7B38D52B",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-limits.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-limits.html",
+      "bytes": 93393,
+      "sha256": "26C60984F98B2DF85F2C8BBE5D8A37E6F408BF62151E079DF127F12EE2FB3241",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-limits.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-limits.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 93393,
+      "sha256": "26C60984F98B2DF85F2C8BBE5D8A37E6F408BF62151E079DF127F12EE2FB3241",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-more-morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-more-morphisms.html",
+      "bytes": 364899,
+      "sha256": "33AFE70C61FCE52B1B7C66EC29B9AA03DCAEED960CBA16FA97D936940C4B40D7",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-more-morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-more-morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 364899,
+      "sha256": "33AFE70C61FCE52B1B7C66EC29B9AA03DCAEED960CBA16FA97D936940C4B40D7",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-morphisms.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-morphisms.html",
+      "bytes": 784633,
+      "sha256": "DEE3152A6660F4A27878926E183BEA3CDE134F5CCFAF1644C9554B28EA10CD1D",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-morphisms.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-morphisms.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 784633,
+      "sha256": "DEE3152A6660F4A27878926E183BEA3CDE134F5CCFAF1644C9554B28EA10CD1D",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-perfect.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-perfect.html",
+      "bytes": 111495,
+      "sha256": "C7758610BF61126D1673FAFC431BA1AA54EC9DFA0CEDBF3C5E2D20F4CF9BFEFD",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-perfect.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-perfect.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 111495,
+      "sha256": "C7758610BF61126D1673FAFC431BA1AA54EC9DFA0CEDBF3C5E2D20F4CF9BFEFD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-properties.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-properties.html",
+      "bytes": 251690,
+      "sha256": "A24C6700D6088FAEE6BFBAC0DEF34015C8AA9675C73B6C11A3F739E5EB016B22",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-properties.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-properties.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 251690,
+      "sha256": "A24C6700D6088FAEE6BFBAC0DEF34015C8AA9675C73B6C11A3F739E5EB016B22",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks-sheaves.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks-sheaves.html",
+      "bytes": 369488,
+      "sha256": "A51F4BB6312F97201B8DAE1EBBD107AEBA53042076E33963575FBA3B973DE0EE",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks-sheaves.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks-sheaves.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 369488,
+      "sha256": "A51F4BB6312F97201B8DAE1EBBD107AEBA53042076E33963575FBA3B973DE0EE",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/stacks.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/stacks.html",
+      "bytes": 280443,
+      "sha256": "5570D2A261EADEE99185D3E7737E336BC97322BEAC607DE1B5431BEFB48273FC",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/stacks.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/stacks.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 280443,
+      "sha256": "5570D2A261EADEE99185D3E7737E336BC97322BEAC607DE1B5431BEFB48273FC",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/topologies.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/topologies.html",
+      "bytes": 338746,
+      "sha256": "7EFAAC852A19BA2EB5CCBF64B8B5897118D1DF1F0FFB6815FBCAAA90888F0202",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/topologies.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/topologies.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 338746,
+      "sha256": "7EFAAC852A19BA2EB5CCBF64B8B5897118D1DF1F0FFB6815FBCAAA90888F0202",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/topology.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/topology.html",
+      "bytes": 538264,
+      "sha256": "3587F8B1A4964B30BBA5B98E564AE880E91C5BAF6404A2BCCBEA981694D0757F",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/topology.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/topology.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 538264,
+      "sha256": "3587F8B1A4964B30BBA5B98E564AE880E91C5BAF6404A2BCCBEA981694D0757F",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/trace.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/trace.html",
+      "bytes": 260850,
+      "sha256": "005DF2977652DA342FDFA5EF973B849340E46EDC6150BAB0FE1E508B3E8FD397",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/trace.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/trace.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 260850,
+      "sha256": "005DF2977652DA342FDFA5EF973B849340E46EDC6150BAB0FE1E508B3E8FD397",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/varieties.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/varieties.html",
+      "bytes": 937791,
+      "sha256": "C4C9E61D98C19203E1D3EDF65E8C3BCED71A81D9D0922B0E0D56E759C7B0ABED",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/varieties.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/varieties.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 937791,
+      "sha256": "C4C9E61D98C19203E1D3EDF65E8C3BCED71A81D9D0922B0E0D56E759C7B0ABED",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "ko/weil.html",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/ko/weil.html",
+      "bytes": 395140,
+      "sha256": "104C75920190E5ADCC6E728299C24F235FB313674029D201E701F40FF143A398",
+      "anonymous": true
+    },
+    {
+      "surface": "pages",
+      "path": "ko/weil.html",
+      "url": "https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/weil.html?v=00e219403ad0d07f04fa6563fc39fc761e365c72",
+      "bytes": 395140,
+      "sha256": "104C75920190E5ADCC6E728299C24F235FB313674029D201E701F40FF143A398",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/inputs/editions.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/inputs/editions.json",
+      "bytes": 418621,
+      "sha256": "34C02518F437DCC9D8CE3058774DC5FDB11B10C5BA75EB1BC3028857890CDFED",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/inputs/ko/curves.tex",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/inputs/ko/curves.tex",
+      "bytes": 287945,
+      "sha256": "4325B0BC44B824EA2FCE6D7D063DD2CB0E0803C08D2ECFFE66ABEA03F5D47BCD",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/inputs/ko/etale-cohomology.tex",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/inputs/ko/etale-cohomology.tex",
+      "bytes": 996868,
+      "sha256": "33302632C8DEBECFD08E0BBAD9CEED318EFCC33D35DA1B3CF5241D84B5578AF0",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/ARCHIVE_REPLAY.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/ARCHIVE_REPLAY.json",
+      "bytes": 18800,
+      "sha256": "DD61780CA4D4AA38041F5B110A6AFD8A8F4125D89DC9F2A38DE4AF6278EA4EB3",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/BROWSER_REVIEW.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/BROWSER_REVIEW.json",
+      "bytes": 941,
+      "sha256": "155BBF4F38FACFBDD17E4AC5774B7EA3A7613241B6BBE6DC2F03619ADF17709E",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/BUILD_VALIDATION.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/BUILD_VALIDATION.json",
+      "bytes": 40030,
+      "sha256": "78C999374C418CBC04222DD8C6DDC21E8E9F6FA3B6C3D7750F4ABA9AA139C1A9",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/README.ko.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/README.ko.md",
+      "bytes": 4175,
+      "sha256": "96B624EABD6C17CC07F87D6559BE17F8525FF7ECD62F90E5585F33A91080FA68",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/SOURCE_PACKAGE_RECEIPT.json",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/SOURCE_PACKAGE_RECEIPT.json",
+      "bytes": 318,
+      "sha256": "72C8540AD32CB743C61843CEA2F84574CA2CECE586210159AA4393B046184B35",
+      "anonymous": true
+    },
+    {
+      "surface": "github",
+      "path": "renderer/korean-20261008/update_ko_reader_20261008.py",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/stacks-zh-hans-cn/00e219403ad0d07f04fa6563fc39fc761e365c72/renderer/korean-20261008/update_ko_reader_20261008.py",
+      "bytes": 12713,
+      "sha256": "D08B0CD2853E36827F78CEEF690FB553A79B9219A52CCEB5FD9C689372C53567",
+      "anonymous": true
+    }
+  ],
+  "other_language_body_changes": 0
+}
