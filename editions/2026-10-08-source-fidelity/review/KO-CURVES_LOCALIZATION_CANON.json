@@ -1,0 +1,53 @@
+{
+  "source": "https://www.math.snu.ac.kr/~ckhan/bookchapter1.pdf",
+  "title_ko": "다변수복소함수론 — 유계대칭영역 및 과결정일계미방 입문",
+  "edition_ko": "2015년 가을학기 서울대 대학원 강의노트, 2015년 12월 1일",
+  "sha256": "0079F9437DA85356655B446360E7343577905450E3275F23BDAA5F84A322916B",
+  "consulted_on": "2026-10-08",
+  "retrospective_consultation": true,
+  "consultation_scope_ko": "PDF 11, 12, 36, 86쪽의 전체 본문과 렌더링을 직접 확인했다. 이번 열람을 최초 번역 당시의 근거로 소급하여 주장하지 않는다.",
+  "rendered_pages": [
+    "canon-consulted/ko-curves/snu-register-p011.png",
+    "canon-consulted/ko-curves/snu-register-p012.png",
+    "canon-consulted/ko-curves/snu-register-p036.png",
+    "canon-consulted/ko-curves/snu-register-p086.png"
+  ],
+  "rules": {
+    "AND": {
+      "canon_pdf_page": 12,
+      "canon_print_page": 8,
+      "passage": "명제 1.1, 그리고 뒤의 두 항목",
+      "short_quote": "그리고",
+      "rationale_ko": "두 식 또는 두 도표를 함께 제시하는 접속사이다. 실제 대학원 수학 문헌에서 그리고로 병렬 진술을 연결하는 용례를 확인했다. 명제의 동시 성립을 보존한다.",
+      "rejected_alternative_ko": "또는은 선택 관계로 바뀌므로 쓰지 않는다. 원문에 없는 인과 관계도 덧붙이지 않는다.",
+      "attestation_scope_ko": "논리적 접속과 성인 수학 문체의 근거이다. 곡선 이론의 전문용어를 검증한 근거는 아니다."
+    },
+    "OR": {
+      "canon_pdf_page": 36,
+      "canon_print_page": 32,
+      "passage": "기약원의 정의",
+      "short_quote": "v 또는 w",
+      "rationale_ko": "두 가지 가능한 완비 국소환 중 해당하는 경우를 제시한다. 또는은 한국어 대수학 문맥에서 실제 사용되는 선택 접속사이며 앞 문장의 2점 또는 1점 구분과 호응한다.",
+      "rejected_alternative_ko": "그리고로 바꾸면 두 동형을 동시에 주장하는 것으로 읽힐 수 있다.",
+      "attestation_scope_ko": "선택 접속사의 용례만 뒷받침한다. 두 완비 국소환의 분류는 공식 원문이 수학적 근거이다."
+    },
+    "FOR": {
+      "canon_pdf_page": 11,
+      "canon_print_page": 7,
+      "passage": "연습문제 1.3의 항목 i)",
+      "short_quote": "모든 … 에 대하여",
+      "rationale_ko": "등식이 i≥1인 각 정수에 대하여 성립한다는 원문의 범위를 모든 i≥1에 대하여로 명시한다. 문장 끝 이다와 자연스럽게 이어지도록 이 범위를 괄호 속 독자용 문구로 표시한다.",
+      "rejected_alternative_ko": "어떤은 존재 양화로 바뀌므로 부적절하다. i=1로 좁히면 바로 다음 문장의 별도 소멸 논증을 진술에 합쳐 버린다.",
+      "attestation_scope_ko": "전칭 범위를 표현하는 한국어 구문만 뒷받침한다. 지표의 범위는 공식 원문의 i≥1을 그대로 보존한다."
+    },
+    "FIXES": {
+      "canon_pdf_page": 86,
+      "canon_print_page": 82,
+      "passage": "명제 1.9, 원점을 고정하는 자기동형사상",
+      "short_quote": "원점을 고정한다고",
+      "rationale_ko": "원문의 fixes every를 모든 … 를 고정한다로 옮긴다. 해당 증명은 D(u)∈(u), D(v)∈(v)를 통해 유도가 두 점의 아이디얼을 보존함을 설명한다. 기존 한국어 증명의 고정한다와도 일치한다. 원문에 없는 D′(x)=x 같은 등식을 추가하지 않는다.",
+      "rejected_alternative_ko": "점을 자기 자신으로 보낸다는 함수식이나 모든 점에서 영이라는 별도 조건으로 다시 쓰지 않는다. 미분 작용과 보통의 점 사상을 혼동할 수 있기 때문이다.",
+      "attestation_scope_ko": "전거는 고정하다라는 수학적 동사의 실제 용례를 뒷받침하지만 자기동형사상에 관한 문장이다. 유도에 이 동사를 적용하는 한국어 전문 용례까지 확인한 것은 아니다. 그 적용은 공식 원문과 이 보조정리의 증명에 근거한 잠정적 판단으로 남긴다."
+    }
+  }
+}

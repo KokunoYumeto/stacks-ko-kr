@@ -1,0 +1,37 @@
+{
+  "consultation_timing": "during this repair; not claimed for the original translation",
+  "source_commit": "a04446e57ec1fbc252a871afcec7752fb2807b14",
+  "source_sha256": "C0F6BEC61AA79A94F45E0EC9F1A85BFA9B85859DCE175D11922EB17D131139F8",
+  "source_passages_read": [
+    {
+      "label": "section-fpqc-descent",
+      "source_start_line": 1132,
+      "sha256": "822466C0E8C07DBC9EC35E99D93B25C33C64E0EF003266B66F7F4F832744CA1D"
+    },
+    {
+      "label": "section-quasi-coherent",
+      "source_start_line": 1325,
+      "sha256": "C0881D6BDB1DE6DC402E1DC8BC4D349916CF5192387E7042E66AF63BFC524216"
+    },
+    {
+      "label": "example-additive-group-sheaf",
+      "source_start_line": 1102,
+      "sha256": "1C563415658BA917D974167846451886525FDB03E407A9D7573CD9EA91F46A77"
+    }
+  ],
+  "kms_readback": "canon-consulted/ko-etale/kms/READBACK_DESCENT.json",
+  "kms_readback_sha256": "0AC7AD7270802EDA8CD0C593943AEE197C8D2F698E3F95AD200D05CDD646029D",
+  "kms_readback_actually_read": true,
+  "lexical_limits_ko": "준군·대각합·쌍대순환 항목을 읽었다. faithfully flat, ringed space, quasi-coherent는 검색 결과가 비어 있다. 이 사실을 전거 부재로 기록하며 영어 또는 AI 번역 요약을 한국어 학술 전거로 둔갑시키지 않는다.",
+  "other_queries_without_adopted_scholarly_evidence": [
+    "site.ac.kr 준연접 층",
+    "site.ac.kr 평탄 하강"
+  ],
+  "reference_chapter_title": {
+    "path": "public-sources/ko/groupoids.tex",
+    "sha256": "B20A3725BE7AE3FEFF5D713A90C4BF4D47A2765E003FCE94FB06FD137D01739D",
+    "exact_tex": "\\chapter{준군 스킴}",
+    "evidence_kind": "same-edition title consistency, not independent scholarship"
+  },
+  "external_scholarly_register_complete": false
+}

@@ -1,0 +1,20 @@
+{
+  "consultation_timing": "during this repair, not claimed retrospectively for original production",
+  "source_context_sha256": "4C762B2034E2FA365FE8A7DCAE5CA20E6C077054772239FB859F3CF0409AB376",
+  "source_url": "https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/etale-cohomology.tex#L2156",
+  "kms_records_actually_read": [
+    "canon-consulted/ko-etale/kms/READBACK_HOMOLOGICAL.json",
+    "KO-ETALE_BATCH11_CONSULTED_CANON.json"
+  ],
+  "new_search_queries": [
+    "준연접 코호몰로지",
+    "단사 분해 층 코호몰로지",
+    "site.ac.kr 에탈 코호몰로지"
+  ],
+  "new_external_specialist_prose_adopted": false,
+  "limits_ko": "검색에 나타난 자동 한국어 논문 요약은 전거로 채택하지 않았다. KAIST 초록은 앞서 읽은 제한된 어휘만 뒷받침한다. KMS의 연접층·완전열 등은 어휘 전거이지 전체 준연접층 증명의 한국어 전거가 아니다. source의 완전한 논증을 기준으로 새 문장을 작성하고 외부 용례의 공백은 남긴다.",
+  "readback_hashes": {
+    "canon-consulted/ko-etale/kms/READBACK_HOMOLOGICAL.json": "FDA9B355F4DD74CD72FBEB15EB301CD7ABE170E754C440757082B1DAF5D02678",
+    "KO-ETALE_BATCH11_CONSULTED_CANON.json": "8C2D1064E716BF56C1A532688FE8A1559854E601DD36E8115F312F743888B076"
+  }
+}

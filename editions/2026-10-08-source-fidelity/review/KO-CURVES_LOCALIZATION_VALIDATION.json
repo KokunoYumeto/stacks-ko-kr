@@ -1,0 +1,42 @@
+{
+  "status": "PASS_TWELVE_READER_TEXT_REPAIRS",
+  "authority_sha256": "115FB62D9803E8DEAA9C40DE4CFE9F953B20B6463F8C67633329D4E7EA0A68C3",
+  "public_baseline_sha256": "B0D550755AC3A6DFE76CC9884C4D53571A8BE1A42A1C6DF0A16B731667AC5DDF",
+  "predecessor_stage_sha256": "B105EDE6BC9CD21E7E9A180B8103BDBBDB62D4E1D3DB3C1025EB89333108856B",
+  "stage_path": "staged/ko/053_curves.localized.tex",
+  "stage_sha256": "4325B0BC44B824EA2FCE6D7D063DD2CB0E0803C08D2ECFFE66ABEA03F5D47BCD",
+  "stage_bytes": 287945,
+  "new_reader_text_repairs": 12,
+  "prior_source_reading_restorations": 2,
+  "prior_translation_repairs": 2,
+  "pending_identified_english_phrases": 0,
+  "exact_inverse_to_predecessor": true,
+  "exact_inverse_to_public_baseline": true,
+  "unchanged_identifiers_and_references": {
+    "label": true,
+    "ref": true,
+    "eqref": true,
+    "pageref": true,
+    "cite": true,
+    "input": true,
+    "include": true,
+    "bibliography": true,
+    "bibliographystyle": true,
+    "url": true
+  },
+  "unchanged_environment_events": 678,
+  "math_regions": 4503,
+  "math_symbols_ordered_equal": true,
+  "only_tex_control_additions": {
+    "\\quad": 1,
+    "\\text": 2
+  },
+  "retained_source_formula_candidate_review": "KO-CURVES_CANDIDATE_RECONCILIATION.json",
+  "formula_candidate_dispositions_preserved_by_exact_inverse": true,
+  "full_prose_audit": false,
+  "human_expert_review": false,
+  "built": false,
+  "published": false,
+  "model": "gpt-6-astra",
+  "effort": "ultra"
+}

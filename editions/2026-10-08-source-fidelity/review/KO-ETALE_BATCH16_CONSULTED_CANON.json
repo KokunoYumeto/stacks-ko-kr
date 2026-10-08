@@ -1,0 +1,14 @@
+{
+  "consultation_timing": "during the repair; no original-producer consultation claimed",
+  "official_reduced_definition": {
+    "path": "<local-user>\\Documents\\interlanguage\\03_projects\\language_management\\cjk\\03_working_translations\\stacks_cjk_20260821\\upstream\\src\\stacks-project-a04446e57ec1fbc252a871afcec7752fb2807b14\\schemes.tex",
+    "sha256": "08475A01CF0DDF69734FD7EBC0D14D3831148C25A2EF82AAAFDB65666F8FCE47",
+    "url": "https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/schemes.tex#L2147",
+    "read_excerpt": "\\begin{definition}\n\\label{definition-reduced}\nLet $X$ be a scheme. We say $X$ is {\\it reduced} if every local ring\n$\\mathcal{O}_{X, x}$ is reduced.\n\\end{definition}\n\n\\begin{lemma}\n\\label{lemma-reduced}\nA scheme $X$ is reduced if and only if $\\mathcal{O}_X(U)$\nis a reduced ring for all $U \\subset X$ open.\n\\end{lemma}",
+    "relevance_ko": "reduced는 기약성과 다른 조건이다. 해당 정의와 보조정리, 이어지는 멱영원에 대한 증명 첫 문단을 읽었다."
+  },
+  "kms_readback": "canon-consulted/ko-etale/kms/READBACK_MORPHISMS.json",
+  "kms_readback_sha256": "5627EDED46BB2E029780128011B2E0EED4AB76BF02328281785E7DBDBD55DB9B",
+  "limits_ko": "KMS의 기약다항식과 최고차항의 계수가 1인 다항식 항목을 읽었다. reduced ring과 unramified 검색은 비어 있다. separable의 여러 분야 용례는 동음이의와 대안을 보여 주며 모든 대수기하학 문장의 표준성을 보증하지 않는다. 브라우저 도구 실패 후 같은 공식 사전의 직접 응답을 제한된 크기로 읽고 기록했다.",
+  "external_register_complete": false
+}

@@ -1,0 +1,13 @@
+{
+  "consultation_timing": "during this repair, no retrospective invention of original canon use",
+  "source_commit": "a04446e57ec1fbc252a871afcec7752fb2807b14",
+  "source_sha256": "C0F6BEC61AA79A94F45E0EC9F1A85BFA9B85859DCE175D11922EB17D131139F8",
+  "complete_sections_read": [
+    "section-cech-cohomology",
+    "section-cech-ss"
+  ],
+  "kms_readback": "canon-consulted/ko-etale/kms/READBACK_CECH.json",
+  "kms_readback_sha256": "6DAE8F0EBE9399ED0F76409719E225097B773C600F1464B5C2F8CE00249D1422",
+  "limits_ko": "단사·단사가군·자유 아벨군·호모토피 항목을 실제 읽었다. forgetful, spectral sequence, effaceable는 결과가 비어 있다. 이 사전은 한국어 증명 전체의 전거가 아니며, 미확보된 고급 용어의 외부 증거를 있다고 주장하지 않는다.",
+  "external_scholarly_register_complete": false
+}

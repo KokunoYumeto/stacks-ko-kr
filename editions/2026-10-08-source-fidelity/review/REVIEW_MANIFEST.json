@@ -1,0 +1,493 @@
+{
+  "status": "HUMAN_READABLE_REVIEW_ASSEMBLED",
+  "etale_contexts": 65,
+  "etale_choice_ids": 382,
+  "curves_localization_choice_ids": 12,
+  "canon_bindings": [
+    {
+      "name": "KO-ETALE_BATCH11_CONSULTED_CANON.json",
+      "original_local_sha256": "8C2D1064E716BF56C1A532688FE8A1559854E601DD36E8115F312F743888B076",
+      "public_copy_sha256": "40F3BF63401DCEB83E8D50997A4553EA82B2FD2EFCB20EF241AE4AE5993EC364"
+    },
+    {
+      "name": "KO-ETALE_BATCH12_CONSULTED_CANON.json",
+      "original_local_sha256": "7FFB869E90E4C914F1BF67413E41403831B5435EC4AE9EB150B685B264D32207",
+      "public_copy_sha256": "471EFBC000C18F962F341A271DB8BBBDBC7C70BA123FE6A237F5A2A319DE1C18"
+    },
+    {
+      "name": "KO-ETALE_BATCH14_CONSULTED_CANON.json",
+      "original_local_sha256": "03AD94939C7E0D1EF91E1F9F34723A2C32631A52EAF91717733E7E48BDFED05B",
+      "public_copy_sha256": "99FF4AC00FDFB7FF15C2979412C0F51192F7097DD3D9BE8B1E668686D4880209"
+    },
+    {
+      "name": "KO-ETALE_BATCH16_CONSULTED_CANON.json",
+      "original_local_sha256": "2EF7544A5FE12B1BD79CBF0BF3D380F14C6259726574D2EB5165049B680BCA04",
+      "public_copy_sha256": "3CBBFA23622E9C3807CA587047BA63E1FE17C967EF4AFEF712C8D0D54A600190"
+    },
+    {
+      "name": "KO-ETALE_BATCH18_CONSULTED_CANON.json",
+      "original_local_sha256": "A153EDCC2A7193A95D12071A6529164737D25F2387AF33A2AC778EA63D3CD035",
+      "public_copy_sha256": "8352105F815BC9E87377FC4CCB102591AB5D5F39DC7DA4C156C949D45FD1DE32"
+    },
+    {
+      "name": "KO-ETALE_BATCH19_CONSULTED_CANON.json",
+      "original_local_sha256": "4CFB70D9A300960AB3F1366670FFFA36C5E159FAC669DA2DEF7228495439B0D7",
+      "public_copy_sha256": "5DB48456B6411E2F50D15332BA595E3F24EC59442F671A1ABF8C33ADAE13FE63"
+    },
+    {
+      "name": "KO-ETALE_BATCH21_CONSULTED_CANON.json",
+      "original_local_sha256": "2E0194EA9D5B4E6E8CBF87E83B1085FBF9AC5A0F355902F56DEB710E3FAC676B",
+      "public_copy_sha256": "674792FDCCADFE79701A528D82BE6745763B0F8039DFD7CD4EC75EBCB5A1A56A"
+    },
+    {
+      "name": "KO-ETALE_BATCH9_CONSULTED_CANON.json",
+      "original_local_sha256": "7A435187758434F69CBD09E0A08352E8157CCF40EEB1B396BBFED582FA58AC50",
+      "public_copy_sha256": "5319BC4EC3F125D590B3BA5F4E05B9E97AFC9C906E199A1C1EBBA453C6D6FA25"
+    },
+    {
+      "name": "KO-ETALE_CONSULTED_CANON.json",
+      "original_local_sha256": "9FF9F6E1404A839B57820875671E756C5F800D32EDCE0CA4F39DB68E786B09FD",
+      "public_copy_sha256": "1C485CBBBB32EE9745C0CB4AF75B5BFC9B4B3BF018F3240C527BFEAC490D4CD1"
+    }
+  ],
+  "files": [
+    {
+      "path": "etale/ko-etale-prose-001.md",
+      "bytes": 19770,
+      "sha256": "820A8C287F6BE49D603DB7DE3CF26F5FC8CA06AFC2ED1D3FEF6408E1E4DD124B"
+    },
+    {
+      "path": "etale/ko-etale-prose-002.md",
+      "bytes": 2404,
+      "sha256": "710CE7B3226D3FD55166725773F364C576AD2C7F6C7356EB34B8732494833331"
+    },
+    {
+      "path": "etale/ko-etale-prose-003.md",
+      "bytes": 9173,
+      "sha256": "E9340CD999181710840223871C212AE7776E075F4840AE39A9F81449BF2B9FB6"
+    },
+    {
+      "path": "etale/ko-etale-prose-004.md",
+      "bytes": 9956,
+      "sha256": "0B7F91CA21B77EF4C0B5A2C7F7BF7E5633B3AC161BCB02B2C4DADEC159C65949"
+    },
+    {
+      "path": "etale/ko-etale-prose-005.md",
+      "bytes": 16950,
+      "sha256": "D476A8407D92F5F2F8D3D02D6E5A87A283C385B048BF19C87466A80858A25F3A"
+    },
+    {
+      "path": "etale/ko-etale-prose-006.md",
+      "bytes": 4467,
+      "sha256": "273F6E060F76A64100CE0AA9271523CFCCAB502E864DCF731F8FBC63381FED14"
+    },
+    {
+      "path": "etale/ko-etale-prose-007.md",
+      "bytes": 7859,
+      "sha256": "CB6AD215500B01672B7305C7BD709950E885F9A4D8ED23FB4F664B9CF9E2D375"
+    },
+    {
+      "path": "etale/ko-etale-prose-008.md",
+      "bytes": 22178,
+      "sha256": "BDFEB5C4B2329120398CD294DFF459E0A0917538A672BB5B935731C99091ABFD"
+    },
+    {
+      "path": "etale/ko-etale-prose-009.md",
+      "bytes": 5308,
+      "sha256": "6A9C58883E0D0C92BD0A4957962993585DA1955D064B08EEC1D760C25FBB5A7B"
+    },
+    {
+      "path": "etale/ko-etale-prose-010.md",
+      "bytes": 7572,
+      "sha256": "DDDF9AC6AA1B132CE34EDE57A0BFD9D0A9E70F74D9D9EC6FD48A3782CD1BB415"
+    },
+    {
+      "path": "etale/ko-etale-prose-011.md",
+      "bytes": 7946,
+      "sha256": "16950FD44B1FB49334C94E641F1EEB97D54D07C0F82782D882521A8450B6BBB9"
+    },
+    {
+      "path": "etale/ko-etale-prose-012.md",
+      "bytes": 8143,
+      "sha256": "2D3063C044C15E4FC5380E03F076997147FF7E9541100CDA1D79C2367CADB396"
+    },
+    {
+      "path": "etale/ko-etale-prose-013.md",
+      "bytes": 28687,
+      "sha256": "CE9ACA3E4E5E73DAB6A8126C1AA7FDD79BF3BA973CDD01A66F3C5B5824F20FDE"
+    },
+    {
+      "path": "etale/ko-etale-prose-014.md",
+      "bytes": 3076,
+      "sha256": "C19EF93479288B16990DD082F61368202C2D83D23D5BE3D4ADA3FB5C46512469"
+    },
+    {
+      "path": "etale/ko-etale-prose-015.md",
+      "bytes": 11504,
+      "sha256": "2C5F6E1D212F02862E7B7C2A90B428B43556A41A568F6B846800A9D2FB8064B0"
+    },
+    {
+      "path": "etale/ko-etale-prose-016.md",
+      "bytes": 2835,
+      "sha256": "C256A1B463FE30C0A7F258028E6D012B4845C9FF5258DE3B22989B4967053978"
+    },
+    {
+      "path": "etale/ko-etale-prose-017.md",
+      "bytes": 3615,
+      "sha256": "DF237521AA59E598D9658A5CE847B4A18A65ED79206E133798191F1B84E82472"
+    },
+    {
+      "path": "etale/ko-etale-prose-018.md",
+      "bytes": 6596,
+      "sha256": "CEF82435313955661B709BA0F48DB6DF6E27310D9E506DD7E292C0291B28C390"
+    },
+    {
+      "path": "etale/ko-etale-prose-019.md",
+      "bytes": 2883,
+      "sha256": "C89037A988DB6EFFCB250C25A6E93A37003D69CD48BE1B6A05355BBE4BFEF6BF"
+    },
+    {
+      "path": "etale/ko-etale-prose-020.md",
+      "bytes": 17098,
+      "sha256": "140007B287CE770CE7849B0D901C47877FB005D1F1DFF12598882CCD093626EF"
+    },
+    {
+      "path": "etale/ko-etale-prose-021.md",
+      "bytes": 11792,
+      "sha256": "AA8D0AD5737A2831A5C950BCDD253121EBC82467059CFB228FA22E548EDD9875"
+    },
+    {
+      "path": "etale/ko-etale-prose-022.md",
+      "bytes": 5246,
+      "sha256": "981DA8AB0C062FCA3ECCBB3F0244938C5B437BFE55AA8327869AFFDEBD77E22A"
+    },
+    {
+      "path": "etale/ko-etale-prose-023.md",
+      "bytes": 2066,
+      "sha256": "22FCB5968B2871116A09A66031C4031CC0586993175947ED4A7BACB4A8CA18C0"
+    },
+    {
+      "path": "etale/ko-etale-prose-024.md",
+      "bytes": 12218,
+      "sha256": "DEE98E43A30377FD3160A9E8DFA1B4BB3F52AF400AAF68D5313838719084F20B"
+    },
+    {
+      "path": "etale/ko-etale-prose-025.md",
+      "bytes": 6602,
+      "sha256": "61CDF4D33F274D78F5A8C9B9C2F18925AB5CA52E7EB5BC2FECD6788D1F3D56E4"
+    },
+    {
+      "path": "etale/ko-etale-prose-026.md",
+      "bytes": 11529,
+      "sha256": "BC9C1ED730E3F71F06300D63FE99CC836A42AF11D2F89117A5323722228C131D"
+    },
+    {
+      "path": "etale/ko-etale-prose-027.md",
+      "bytes": 8103,
+      "sha256": "B062E11541FDFF22AC28291D39B2E788195BC63E28A87DF946198715D755C149"
+    },
+    {
+      "path": "etale/ko-etale-prose-028.md",
+      "bytes": 4041,
+      "sha256": "83B76F2AB3EF983370BA9762198C71435327D0D2DFD41256D26342E1568AE113"
+    },
+    {
+      "path": "etale/ko-etale-prose-029.md",
+      "bytes": 3017,
+      "sha256": "559538B23A07DE879D1A1EBB6599C9AA6FD89E01493DABC4E8076FA6287A48D9"
+    },
+    {
+      "path": "etale/ko-etale-prose-030.md",
+      "bytes": 3075,
+      "sha256": "EE6455224C33D1A9DE6D7C409B5D04AA5239CEC55EB8EFA569D92ED177002527"
+    },
+    {
+      "path": "etale/ko-etale-prose-031.md",
+      "bytes": 2995,
+      "sha256": "022DA063CAA71AAAAE1326CD71729E768AA97948B160912C7D034F64CD01CBFD"
+    },
+    {
+      "path": "etale/ko-etale-prose-032.md",
+      "bytes": 8383,
+      "sha256": "8F477C302271944EBEE47D47FA6434E0ABB8A7C369811746AA4AD53A060D5800"
+    },
+    {
+      "path": "etale/ko-etale-prose-033.md",
+      "bytes": 6336,
+      "sha256": "D9B5099EF612609E71CFE698DEC7F2C8796F2759BB17827D463B89F3F6C558F4"
+    },
+    {
+      "path": "etale/ko-etale-prose-034.md",
+      "bytes": 4256,
+      "sha256": "C59DBB65E1AD680E7139B8D77B45A497DF15430A38C5B97F49A5C00B1415BD91"
+    },
+    {
+      "path": "etale/ko-etale-prose-035.md",
+      "bytes": 6812,
+      "sha256": "1E8CE1D3140297BB9E42FCF100DE9F5A874B5871363D0ED2FCD817C041F17587"
+    },
+    {
+      "path": "etale/ko-etale-prose-036.md",
+      "bytes": 6218,
+      "sha256": "9BD7393448D38B19E6D4DFA8E5F72AECA36D21D1CA09F3D11CBBE9E178F494E7"
+    },
+    {
+      "path": "etale/ko-etale-prose-037.md",
+      "bytes": 15355,
+      "sha256": "899056531B8D3510517A41E147585CF0820E1DF53EF57A897763300B84FD49AA"
+    },
+    {
+      "path": "etale/ko-etale-prose-038.md",
+      "bytes": 4885,
+      "sha256": "18B3D9FF19DF835F8AF1E1901B11B797766AFC68170DF25AE8AC944370A5A469"
+    },
+    {
+      "path": "etale/ko-etale-prose-039.md",
+      "bytes": 3092,
+      "sha256": "EBB4CF53A68CBB8F815BA6F0D2A49CC6382EE26BD088747AFD1F883D6B35B988"
+    },
+    {
+      "path": "etale/ko-etale-prose-040.md",
+      "bytes": 2483,
+      "sha256": "20BF2D2C377015B5D39F5B9F93B8E0B2513957F44B150ED1743FF0BE5497BCD3"
+    },
+    {
+      "path": "etale/ko-etale-prose-041.md",
+      "bytes": 12281,
+      "sha256": "ECF7CB55B7AEB803162A4D8F86237060AB1387DE0790023727856CFD692537A9"
+    },
+    {
+      "path": "etale/ko-etale-prose-042.md",
+      "bytes": 10858,
+      "sha256": "EFAD0695B9293B6008DD6F5CAB0F2003FB316C8CC44E6020F49A04141EEFA3AD"
+    },
+    {
+      "path": "etale/ko-etale-prose-043.md",
+      "bytes": 8410,
+      "sha256": "EFEBDA10208152FE7748D8FBCB669025FFF47FEA75FDBF6DC730D634A993E49A"
+    },
+    {
+      "path": "etale/ko-etale-prose-044.md",
+      "bytes": 12628,
+      "sha256": "47E3F8EAD5DCC558B40DCFEDA9BD4FAA6C1D30D34E2A2A63831BA1B287214D65"
+    },
+    {
+      "path": "etale/ko-etale-prose-045.md",
+      "bytes": 10383,
+      "sha256": "4F39C13DE98EC549205178199AA64511DD2C1F9B8C548FC7A60A2E4F83450FB2"
+    },
+    {
+      "path": "etale/ko-etale-prose-046.md",
+      "bytes": 5746,
+      "sha256": "5F633D899A397EC67FB0B25EC47996BC4F588DA959B6C75E1506B1EFA3EAC7E5"
+    },
+    {
+      "path": "etale/ko-etale-prose-047.md",
+      "bytes": 32441,
+      "sha256": "63C009984F4C603E39759CA7B0B1C5912BA50E4160241988428B5AF4A3EBE8B5"
+    },
+    {
+      "path": "etale/ko-etale-prose-048.md",
+      "bytes": 25922,
+      "sha256": "60AD7FFE1E529ECC3DE7C6506CF925CF26135009321E2D4D2BA13B21749CEF7D"
+    },
+    {
+      "path": "etale/ko-etale-prose-049.md",
+      "bytes": 20520,
+      "sha256": "D34ECAB7F88B2320C367FFFF44E0EDCA7EF0EBE4F840D071DB9DB4794AB7CAC7"
+    },
+    {
+      "path": "etale/ko-etale-prose-050.md",
+      "bytes": 1263,
+      "sha256": "0D99C1AA438EB327AAB64E6BFE10B6B89E52770FD99B9C0B0EA3DA07120A9CBE"
+    },
+    {
+      "path": "etale/ko-etale-prose-051.md",
+      "bytes": 36967,
+      "sha256": "E266E8A25A79E97CAA879F2E21445FB72E0E162FA9F34635118B195E2956D0B0"
+    },
+    {
+      "path": "etale/ko-etale-prose-052.md",
+      "bytes": 13859,
+      "sha256": "2E82BD06235A9B1B8A003B4BC89557EAA65E6D8488BD087E221902D5C752E2B8"
+    },
+    {
+      "path": "etale/ko-etale-prose-053.md",
+      "bytes": 36975,
+      "sha256": "C9C8A569F3B894126DD6E93DBC205C6F5714E44B435F76E919CF5F9486D0582C"
+    },
+    {
+      "path": "etale/ko-etale-prose-054.md",
+      "bytes": 11172,
+      "sha256": "4FB2B0E04BFA7DC36F6E0E5737D667BAAF02A833E2DEDDDA95DE82BDFD04F1E2"
+    },
+    {
+      "path": "etale/ko-etale-prose-055.md",
+      "bytes": 40442,
+      "sha256": "91440B9DA6E5A6BF1C4D7A42A499984567ACDCB125E37F68114F8A987A233139"
+    },
+    {
+      "path": "etale/ko-etale-prose-056.md",
+      "bytes": 15221,
+      "sha256": "36ED2EAC2B3ABA2C408F3995F13DE24218A1BC4081B3A356472F1B171217F618"
+    },
+    {
+      "path": "etale/ko-etale-prose-057.md",
+      "bytes": 5530,
+      "sha256": "C37140EF680144C5B2A17136B87D8E688DD5FA70AF47B9A707628F952C9232F6"
+    },
+    {
+      "path": "etale/ko-etale-prose-058.md",
+      "bytes": 29494,
+      "sha256": "50DF844C7196FE65E78DBAC02FEA801BC50F7CDDCFE3E11326EB1528E1919E53"
+    },
+    {
+      "path": "etale/ko-etale-prose-059.md",
+      "bytes": 14661,
+      "sha256": "F177B1C58CAEE2DEFAF701400E9BEC492E2F43EB766C56186F38042D6247F13A"
+    },
+    {
+      "path": "etale/ko-etale-prose-060.md",
+      "bytes": 52488,
+      "sha256": "05AD3ADD6B029F76D1C9FB79758C5630ED2AD6F613CD691A564263B02BDBB65D"
+    },
+    {
+      "path": "etale/ko-etale-prose-061.md",
+      "bytes": 48930,
+      "sha256": "9B872EEA1F9722BBC3B9839BEFC17C2D8A273AB1654F87066D128DBFE074E857"
+    },
+    {
+      "path": "etale/ko-etale-prose-062.md",
+      "bytes": 61743,
+      "sha256": "4D3226DCAB9D9C90F54612F28E097A7F852DFAAB4EB1D8D03AB92A0152FD43D6"
+    },
+    {
+      "path": "etale/ko-etale-prose-063.md",
+      "bytes": 1429,
+      "sha256": "B1102223CD7B06E7BE22829E8524F398C673E28CBB4E8F25C8A3591EA22CE642"
+    },
+    {
+      "path": "etale/ko-etale-prose-064.md",
+      "bytes": 21099,
+      "sha256": "3D5F429BA4DF0977C301CE0556549152FAE7815C71A1CE2785A29472EBE69657"
+    },
+    {
+      "path": "etale/ko-etale-prose-065.md",
+      "bytes": 25804,
+      "sha256": "8CDFA6C3CC04640416D297DCE886225FD34375998909FB94BC5153F55064FF88"
+    },
+    {
+      "path": "ETALE_CHOICES.json",
+      "bytes": 266805,
+      "sha256": "11262A54195C0E50DE09471EC4942443F56BC50BD239773C070FA7448EB71595"
+    },
+    {
+      "path": "ETALE_REPAIRS.json",
+      "bytes": 897713,
+      "sha256": "A0CDD1C554F869375CB64FE53AD0D1ED575B7C153E16D2EB3AC42C7F31C90538"
+    },
+    {
+      "path": "ETALE_REVIEW.ko.md",
+      "bytes": 21285,
+      "sha256": "34D013C8D95E07940F5DF50F9C21D4A9BDCA49B6D3DB2B4537B94E637302064F"
+    },
+    {
+      "path": "KO-CURVES_CONSULTED_CANON.json",
+      "bytes": 1858,
+      "sha256": "C60CE08A8368B5773E9FA8AD438501339C9396833934E148827DD5631CB1B179"
+    },
+    {
+      "path": "KO-CURVES_CONTEXTUAL_RESTORATIONS.json",
+      "bytes": 53989,
+      "sha256": "A9519952048609781028C46454CF4BCE6D443E1113E4BB646851C65ABB44AAF8"
+    },
+    {
+      "path": "KO-CURVES_LOCALIZATION_CANON.json",
+      "bytes": 4240,
+      "sha256": "334A6C44F7D983ADE63E14AC48D5FB6D8B0C1036A94EE130789F61F71435FEE6"
+    },
+    {
+      "path": "KO-CURVES_LOCALIZATION_CHOICES.json",
+      "bytes": 22883,
+      "sha256": "18F352E834EFD9CB8D2D9EB3E315E41CB81BD91B4B37802B03695935682154C2"
+    },
+    {
+      "path": "KO-CURVES_LOCALIZATION_REVIEW.ko.md",
+      "bytes": 17532,
+      "sha256": "8CA4EF17B78C547A257059AC22DECE9F310F254E4D65270D63AFE72362930B46"
+    },
+    {
+      "path": "KO-CURVES_LOCALIZATION_VALIDATION.json",
+      "bytes": 1512,
+      "sha256": "65CA40600657A63E20908768989D6251982863626035704E213DAF4D60D27939"
+    },
+    {
+      "path": "KO-CURVES_LOCALIZATION_VISUAL_REVIEW.json",
+      "bytes": 7576,
+      "sha256": "B4C9EDBE2CB4E2C1987ABDE21D9D9F148A692FA9EA8E3A462D0EB096FD5A9D93"
+    },
+    {
+      "path": "KO-CURVES_PARTIAL_VALIDATION.json",
+      "bytes": 1066,
+      "sha256": "19BD3E53074C6EC99BFECD4CEBC67A793B05A2EB8E19284256AF0048667AB05B"
+    },
+    {
+      "path": "KO-CURVES_REVIEW.ko.md",
+      "bytes": 5458,
+      "sha256": "4EC2ECA8EE38C62D4151BDEE366F2AF7F4D23D3BB9D628463A1127EDBCE7A67A"
+    },
+    {
+      "path": "KO-ETALE_BATCH11_CONSULTED_CANON.json",
+      "bytes": 1786,
+      "sha256": "40F3BF63401DCEB83E8D50997A4553EA82B2FD2EFCB20EF241AE4AE5993EC364"
+    },
+    {
+      "path": "KO-ETALE_BATCH12_CONSULTED_CANON.json",
+      "bytes": 873,
+      "sha256": "471EFBC000C18F962F341A271DB8BBBDBC7C70BA123FE6A237F5A2A319DE1C18"
+    },
+    {
+      "path": "KO-ETALE_BATCH14_CONSULTED_CANON.json",
+      "bytes": 1357,
+      "sha256": "99FF4AC00FDFB7FF15C2979412C0F51192F7097DD3D9BE8B1E668686D4880209"
+    },
+    {
+      "path": "KO-ETALE_BATCH16_CONSULTED_CANON.json",
+      "bytes": 1719,
+      "sha256": "3CBBFA23622E9C3807CA587047BA63E1FE17C967EF4AFEF712C8D0D54A600190"
+    },
+    {
+      "path": "KO-ETALE_BATCH18_CONSULTED_CANON.json",
+      "bytes": 5141,
+      "sha256": "8352105F815BC9E87377FC4CCB102591AB5D5F39DC7DA4C156C949D45FD1DE32"
+    },
+    {
+      "path": "KO-ETALE_BATCH19_CONSULTED_CANON.json",
+      "bytes": 2065,
+      "sha256": "5DB48456B6411E2F50D15332BA595E3F24EC59442F671A1ABF8C33ADAE13FE63"
+    },
+    {
+      "path": "KO-ETALE_BATCH21_CONSULTED_CANON.json",
+      "bytes": 3774,
+      "sha256": "674792FDCCADFE79701A528D82BE6745763B0F8039DFD7CD4EC75EBCB5A1A56A"
+    },
+    {
+      "path": "KO-ETALE_BATCH9_CONSULTED_CANON.json",
+      "bytes": 1710,
+      "sha256": "5319BC4EC3F125D590B3BA5F4E05B9E97AFC9C906E199A1C1EBBA453C6D6FA25"
+    },
+    {
+      "path": "KO-ETALE_CONSULTED_CANON.json",
+      "bytes": 2211,
+      "sha256": "1C485CBBBB32EE9745C0CB4AF75B5BFC9B4B3BF018F3240C527BFEAC490D4CD1"
+    },
+    {
+      "path": "README.ko.md",
+      "bytes": 1651,
+      "sha256": "C8BC9BE1A848AEEFCD51D1AB1C281A0D909CBBE745F5C49C72E64D5E98C6BB5B"
+    }
+  ],
+  "broken_local_markdown_links": [],
+  "human_expert_review": false,
+  "all_terminology_externally_attested": false
+}

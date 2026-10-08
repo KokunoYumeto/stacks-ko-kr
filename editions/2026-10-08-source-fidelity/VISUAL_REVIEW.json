@@ -1,0 +1,187 @@
+{
+  "status": "BOUNDED_RENDERED_PAGES_REVIEWED",
+  "reviewed_utc": "2026-10-08T08:23:14.940973+00:00",
+  "pdf_sha256": "8165E13B77C69F7FE540104742F0B22433DC0DED18DA32ECEE51DE43D7522B84",
+  "pages": [
+    {
+      "page": 1,
+      "path": "page-1.png",
+      "bytes": 44340,
+      "sha256": "5CD80664B9962DD765899C082F202AB9A179FAFDE99AC5EE2DBF23684CA0EB4C",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 2,
+      "path": "page-2.png",
+      "bytes": 244321,
+      "sha256": "ECD92AE9832190001FEE2E82477DA25F5B217D2C8C2D4D29C22CBA838A1FD5A4",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 115,
+      "path": "page-115.png",
+      "bytes": 349386,
+      "sha256": "65A958E71856FC1A3A8C52E4D43CC45CC03C09FFDCAB0A0E529A01F64F865F6B",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4256,
+      "path": "page-4256.png",
+      "bytes": 330834,
+      "sha256": "EE4A75E6CBDE69751068054157F5D829EBC1FD227F70FEFB94349110BFF42A0C",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4263,
+      "path": "page-4263.png",
+      "bytes": 344541,
+      "sha256": "3A9C9990957300DAF322940C56126D8CA7C61C6ACBD6CF992A37394956BCFCCD",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4285,
+      "path": "page-4285.png",
+      "bytes": 344584,
+      "sha256": "56CBFBFD9DA330CDD188E432C2CAC3B7481F65F5BC23791CD1FF06A2156914BA",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4298,
+      "path": "page-4298.png",
+      "bytes": 362716,
+      "sha256": "D57BFFD6726B43396CA3EB1A4F99A71C8550B58594F402539427BB685C3805ED",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4300,
+      "path": "page-4300.png",
+      "bytes": 338700,
+      "sha256": "D811CA41D3F593F7609E94947153083DCDB363C820F6E250CE3A6BC728797AD6",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4304,
+      "path": "page-4304.png",
+      "bytes": 341305,
+      "sha256": "B33700E1D929604CCF732C12DB2B4618B67DC7CE89BFC9101791E39ED1222F95",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4305,
+      "path": "page-4305.png",
+      "bytes": 358361,
+      "sha256": "0F13481B4CEDF6370D43D1C76A57579F5A74312C425E61783223EE20D826A1F3",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4306,
+      "path": "page-4306.png",
+      "bytes": 392878,
+      "sha256": "713A57C90863A758A34D3B13DFB171A380061C9931AEA04B09AA3680D23BFB4F",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4307,
+      "path": "page-4307.png",
+      "bytes": 349761,
+      "sha256": "DC1F182CF62D2901EC199D95EE8372A4546D88319BDFAFD35B16CA5462500402",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4308,
+      "path": "page-4308.png",
+      "bytes": 348938,
+      "sha256": "6E71B588E24C1D8029A4715C33246DC285CA51689461DAAB968B224714386C0E",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4312,
+      "path": "page-4312.png",
+      "bytes": 489562,
+      "sha256": "1A8AE1120AE443C63FD83D7CE4E928B20C6FCF6894BFD8BD67639861F8EE1B21",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4314,
+      "path": "page-4314.png",
+      "bytes": 435727,
+      "sha256": "A6FF791F39FC9F91E9B0815BBC3123C54B03DED7E9697E67203CBACE99BDB156",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4565,
+      "path": "page-4565.png",
+      "bytes": 270755,
+      "sha256": "81F9FE584DDEDD41A503666A0D2C7846071A7220625136784A3C353C78B45DF4",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4573,
+      "path": "page-4573.png",
+      "bytes": 287385,
+      "sha256": "170DA61CA10EEDA9C17272A0D79771B7E09ECE5F7FD0F2EF81F931BCE1BD8D09",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4593,
+      "path": "page-4593.png",
+      "bytes": 370859,
+      "sha256": "9AB2ED9EF7A3F53614648053BD26DFCB76F0B79002C0B0065B9660DACE968B52",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4594,
+      "path": "page-4594.png",
+      "bytes": 355208,
+      "sha256": "31662C71EC71360A67676ED99438CDAFF11190D20E8C1FCAA96F903DC8E660F1",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4595,
+      "path": "page-4595.png",
+      "bytes": 409508,
+      "sha256": "45398B227F4F1D8DCA7B62BEEBC3BA47D6FC93AF745B283D69ADF6E3AAD3D798",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4646,
+      "path": "page-4646.png",
+      "bytes": 389868,
+      "sha256": "86A9815620D46D6347924DE81AE299B8E2124CE46B766982B7717DCF1EB7A2E1",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    },
+    {
+      "page": 4780,
+      "path": "page-4780.png",
+      "bytes": 411241,
+      "sha256": "8D20E0D2EF07F7A9CF9424C32CE285891DE4563D500FFCA78ABAC414DEA381CA",
+      "visually_reviewed": true,
+      "finding": "확인한 이미지에서 잘림·겹침·누락된 글리프를 발견하지 못함."
+    }
+  ],
+  "blocking_findings": [],
+  "scope_ko": "표지·안내, 수정 수식과 일부 에탈 문맥, 기존 추출 문제의 대표 도식을 확인했다. 전 7211쪽의 새 시각 검토는 아니다.",
+  "reviewer": "OpenAI Codex — GPT-6 Astra, Ultra effort",
+  "human_review": false
+}

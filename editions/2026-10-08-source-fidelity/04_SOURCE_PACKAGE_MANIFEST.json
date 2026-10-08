@@ -1,0 +1,1091 @@
+{
+  "status": "EXACT_SOURCE_ARCHIVE_REOPEN_PASS",
+  "source_zip": {
+    "name": "02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip",
+    "bytes": 7458875,
+    "sha256": "0D231097B462AB592C567F087D8B24535EADD74D5FCA6EB9FF4C588A6DE815E0"
+  },
+  "direct_tex": {
+    "name": "01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex",
+    "bytes": 31153897,
+    "sha256": "E5C812BE55E00B6AFF5397B2BDD6360E2BF2C888FC33365D97E0FEF295CDC839"
+  },
+  "entries": [
+    {
+      "path": "ASSEMBLY.json",
+      "bytes": 31705,
+      "sha256": "496774B2CDC2E1F8B145D5B410104835FD362D7B642BB7624156C62D1D401571"
+    },
+    {
+      "path": "BUILD_README.ko.md",
+      "bytes": 3190,
+      "sha256": "24918C62FE20971CE35A2B37FA0F761CFE98C0E9223FE5D539B177B09FCFC56B"
+    },
+    {
+      "path": "build.ps1",
+      "bytes": 5395,
+      "sha256": "9C0732F01A07ADD77B45A57DB2215805A752E978507B9F2CEC8F18E739796974"
+    },
+    {
+      "path": "review/ETALE_CHOICES.json",
+      "bytes": 266805,
+      "sha256": "11262A54195C0E50DE09471EC4942443F56BC50BD239773C070FA7448EB71595"
+    },
+    {
+      "path": "review/ETALE_REPAIRS.json",
+      "bytes": 897713,
+      "sha256": "A0CDD1C554F869375CB64FE53AD0D1ED575B7C153E16D2EB3AC42C7F31C90538"
+    },
+    {
+      "path": "review/ETALE_REVIEW.ko.md",
+      "bytes": 21285,
+      "sha256": "34D013C8D95E07940F5DF50F9C21D4A9BDCA49B6D3DB2B4537B94E637302064F"
+    },
+    {
+      "path": "review/KO-CURVES_CONSULTED_CANON.json",
+      "bytes": 1858,
+      "sha256": "C60CE08A8368B5773E9FA8AD438501339C9396833934E148827DD5631CB1B179"
+    },
+    {
+      "path": "review/KO-CURVES_CONTEXTUAL_RESTORATIONS.json",
+      "bytes": 53989,
+      "sha256": "A9519952048609781028C46454CF4BCE6D443E1113E4BB646851C65ABB44AAF8"
+    },
+    {
+      "path": "review/KO-CURVES_LOCALIZATION_CANON.json",
+      "bytes": 4240,
+      "sha256": "334A6C44F7D983ADE63E14AC48D5FB6D8B0C1036A94EE130789F61F71435FEE6"
+    },
+    {
+      "path": "review/KO-CURVES_LOCALIZATION_CHOICES.json",
+      "bytes": 22883,
+      "sha256": "18F352E834EFD9CB8D2D9EB3E315E41CB81BD91B4B37802B03695935682154C2"
+    },
+    {
+      "path": "review/KO-CURVES_LOCALIZATION_REVIEW.ko.md",
+      "bytes": 17532,
+      "sha256": "8CA4EF17B78C547A257059AC22DECE9F310F254E4D65270D63AFE72362930B46"
+    },
+    {
+      "path": "review/KO-CURVES_LOCALIZATION_VALIDATION.json",
+      "bytes": 1512,
+      "sha256": "65CA40600657A63E20908768989D6251982863626035704E213DAF4D60D27939"
+    },
+    {
+      "path": "review/KO-CURVES_LOCALIZATION_VISUAL_REVIEW.json",
+      "bytes": 7576,
+      "sha256": "B4C9EDBE2CB4E2C1987ABDE21D9D9F148A692FA9EA8E3A462D0EB096FD5A9D93"
+    },
+    {
+      "path": "review/KO-CURVES_PARTIAL_VALIDATION.json",
+      "bytes": 1066,
+      "sha256": "19BD3E53074C6EC99BFECD4CEBC67A793B05A2EB8E19284256AF0048667AB05B"
+    },
+    {
+      "path": "review/KO-CURVES_REVIEW.ko.md",
+      "bytes": 5458,
+      "sha256": "4EC2ECA8EE38C62D4151BDEE366F2AF7F4D23D3BB9D628463A1127EDBCE7A67A"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH11_CONSULTED_CANON.json",
+      "bytes": 1786,
+      "sha256": "40F3BF63401DCEB83E8D50997A4553EA82B2FD2EFCB20EF241AE4AE5993EC364"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH12_CONSULTED_CANON.json",
+      "bytes": 873,
+      "sha256": "471EFBC000C18F962F341A271DB8BBBDBC7C70BA123FE6A237F5A2A319DE1C18"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH14_CONSULTED_CANON.json",
+      "bytes": 1357,
+      "sha256": "99FF4AC00FDFB7FF15C2979412C0F51192F7097DD3D9BE8B1E668686D4880209"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH16_CONSULTED_CANON.json",
+      "bytes": 1719,
+      "sha256": "3CBBFA23622E9C3807CA587047BA63E1FE17C967EF4AFEF712C8D0D54A600190"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH18_CONSULTED_CANON.json",
+      "bytes": 5141,
+      "sha256": "8352105F815BC9E87377FC4CCB102591AB5D5F39DC7DA4C156C949D45FD1DE32"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH19_CONSULTED_CANON.json",
+      "bytes": 2065,
+      "sha256": "5DB48456B6411E2F50D15332BA595E3F24EC59442F671A1ABF8C33ADAE13FE63"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH21_CONSULTED_CANON.json",
+      "bytes": 3774,
+      "sha256": "674792FDCCADFE79701A528D82BE6745763B0F8039DFD7CD4EC75EBCB5A1A56A"
+    },
+    {
+      "path": "review/KO-ETALE_BATCH9_CONSULTED_CANON.json",
+      "bytes": 1710,
+      "sha256": "5319BC4EC3F125D590B3BA5F4E05B9E97AFC9C906E199A1C1EBBA453C6D6FA25"
+    },
+    {
+      "path": "review/KO-ETALE_CONSULTED_CANON.json",
+      "bytes": 2211,
+      "sha256": "1C485CBBBB32EE9745C0CB4AF75B5BFC9B4B3BF018F3240C527BFEAC490D4CD1"
+    },
+    {
+      "path": "review/README.ko.md",
+      "bytes": 1651,
+      "sha256": "C8BC9BE1A848AEEFCD51D1AB1C281A0D909CBBE745F5C49C72E64D5E98C6BB5B"
+    },
+    {
+      "path": "review/REVIEW_MANIFEST.json",
+      "bytes": 17375,
+      "sha256": "609FC56F0124C4DCC5F8947B79A7A6E784EB73883B00C481C375C4A90F5B6606"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-001.md",
+      "bytes": 19770,
+      "sha256": "820A8C287F6BE49D603DB7DE3CF26F5FC8CA06AFC2ED1D3FEF6408E1E4DD124B"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-002.md",
+      "bytes": 2404,
+      "sha256": "710CE7B3226D3FD55166725773F364C576AD2C7F6C7356EB34B8732494833331"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-003.md",
+      "bytes": 9173,
+      "sha256": "E9340CD999181710840223871C212AE7776E075F4840AE39A9F81449BF2B9FB6"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-004.md",
+      "bytes": 9956,
+      "sha256": "0B7F91CA21B77EF4C0B5A2C7F7BF7E5633B3AC161BCB02B2C4DADEC159C65949"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-005.md",
+      "bytes": 16950,
+      "sha256": "D476A8407D92F5F2F8D3D02D6E5A87A283C385B048BF19C87466A80858A25F3A"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-006.md",
+      "bytes": 4467,
+      "sha256": "273F6E060F76A64100CE0AA9271523CFCCAB502E864DCF731F8FBC63381FED14"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-007.md",
+      "bytes": 7859,
+      "sha256": "CB6AD215500B01672B7305C7BD709950E885F9A4D8ED23FB4F664B9CF9E2D375"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-008.md",
+      "bytes": 22178,
+      "sha256": "BDFEB5C4B2329120398CD294DFF459E0A0917538A672BB5B935731C99091ABFD"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-009.md",
+      "bytes": 5308,
+      "sha256": "6A9C58883E0D0C92BD0A4957962993585DA1955D064B08EEC1D760C25FBB5A7B"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-010.md",
+      "bytes": 7572,
+      "sha256": "DDDF9AC6AA1B132CE34EDE57A0BFD9D0A9E70F74D9D9EC6FD48A3782CD1BB415"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-011.md",
+      "bytes": 7946,
+      "sha256": "16950FD44B1FB49334C94E641F1EEB97D54D07C0F82782D882521A8450B6BBB9"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-012.md",
+      "bytes": 8143,
+      "sha256": "2D3063C044C15E4FC5380E03F076997147FF7E9541100CDA1D79C2367CADB396"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-013.md",
+      "bytes": 28687,
+      "sha256": "CE9ACA3E4E5E73DAB6A8126C1AA7FDD79BF3BA973CDD01A66F3C5B5824F20FDE"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-014.md",
+      "bytes": 3076,
+      "sha256": "C19EF93479288B16990DD082F61368202C2D83D23D5BE3D4ADA3FB5C46512469"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-015.md",
+      "bytes": 11504,
+      "sha256": "2C5F6E1D212F02862E7B7C2A90B428B43556A41A568F6B846800A9D2FB8064B0"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-016.md",
+      "bytes": 2835,
+      "sha256": "C256A1B463FE30C0A7F258028E6D012B4845C9FF5258DE3B22989B4967053978"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-017.md",
+      "bytes": 3615,
+      "sha256": "DF237521AA59E598D9658A5CE847B4A18A65ED79206E133798191F1B84E82472"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-018.md",
+      "bytes": 6596,
+      "sha256": "CEF82435313955661B709BA0F48DB6DF6E27310D9E506DD7E292C0291B28C390"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-019.md",
+      "bytes": 2883,
+      "sha256": "C89037A988DB6EFFCB250C25A6E93A37003D69CD48BE1B6A05355BBE4BFEF6BF"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-020.md",
+      "bytes": 17098,
+      "sha256": "140007B287CE770CE7849B0D901C47877FB005D1F1DFF12598882CCD093626EF"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-021.md",
+      "bytes": 11792,
+      "sha256": "AA8D0AD5737A2831A5C950BCDD253121EBC82467059CFB228FA22E548EDD9875"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-022.md",
+      "bytes": 5246,
+      "sha256": "981DA8AB0C062FCA3ECCBB3F0244938C5B437BFE55AA8327869AFFDEBD77E22A"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-023.md",
+      "bytes": 2066,
+      "sha256": "22FCB5968B2871116A09A66031C4031CC0586993175947ED4A7BACB4A8CA18C0"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-024.md",
+      "bytes": 12218,
+      "sha256": "DEE98E43A30377FD3160A9E8DFA1B4BB3F52AF400AAF68D5313838719084F20B"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-025.md",
+      "bytes": 6602,
+      "sha256": "61CDF4D33F274D78F5A8C9B9C2F18925AB5CA52E7EB5BC2FECD6788D1F3D56E4"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-026.md",
+      "bytes": 11529,
+      "sha256": "BC9C1ED730E3F71F06300D63FE99CC836A42AF11D2F89117A5323722228C131D"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-027.md",
+      "bytes": 8103,
+      "sha256": "B062E11541FDFF22AC28291D39B2E788195BC63E28A87DF946198715D755C149"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-028.md",
+      "bytes": 4041,
+      "sha256": "83B76F2AB3EF983370BA9762198C71435327D0D2DFD41256D26342E1568AE113"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-029.md",
+      "bytes": 3017,
+      "sha256": "559538B23A07DE879D1A1EBB6599C9AA6FD89E01493DABC4E8076FA6287A48D9"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-030.md",
+      "bytes": 3075,
+      "sha256": "EE6455224C33D1A9DE6D7C409B5D04AA5239CEC55EB8EFA569D92ED177002527"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-031.md",
+      "bytes": 2995,
+      "sha256": "022DA063CAA71AAAAE1326CD71729E768AA97948B160912C7D034F64CD01CBFD"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-032.md",
+      "bytes": 8383,
+      "sha256": "8F477C302271944EBEE47D47FA6434E0ABB8A7C369811746AA4AD53A060D5800"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-033.md",
+      "bytes": 6336,
+      "sha256": "D9B5099EF612609E71CFE698DEC7F2C8796F2759BB17827D463B89F3F6C558F4"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-034.md",
+      "bytes": 4256,
+      "sha256": "C59DBB65E1AD680E7139B8D77B45A497DF15430A38C5B97F49A5C00B1415BD91"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-035.md",
+      "bytes": 6812,
+      "sha256": "1E8CE1D3140297BB9E42FCF100DE9F5A874B5871363D0ED2FCD817C041F17587"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-036.md",
+      "bytes": 6218,
+      "sha256": "9BD7393448D38B19E6D4DFA8E5F72AECA36D21D1CA09F3D11CBBE9E178F494E7"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-037.md",
+      "bytes": 15355,
+      "sha256": "899056531B8D3510517A41E147585CF0820E1DF53EF57A897763300B84FD49AA"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-038.md",
+      "bytes": 4885,
+      "sha256": "18B3D9FF19DF835F8AF1E1901B11B797766AFC68170DF25AE8AC944370A5A469"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-039.md",
+      "bytes": 3092,
+      "sha256": "EBB4CF53A68CBB8F815BA6F0D2A49CC6382EE26BD088747AFD1F883D6B35B988"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-040.md",
+      "bytes": 2483,
+      "sha256": "20BF2D2C377015B5D39F5B9F93B8E0B2513957F44B150ED1743FF0BE5497BCD3"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-041.md",
+      "bytes": 12281,
+      "sha256": "ECF7CB55B7AEB803162A4D8F86237060AB1387DE0790023727856CFD692537A9"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-042.md",
+      "bytes": 10858,
+      "sha256": "EFAD0695B9293B6008DD6F5CAB0F2003FB316C8CC44E6020F49A04141EEFA3AD"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-043.md",
+      "bytes": 8410,
+      "sha256": "EFEBDA10208152FE7748D8FBCB669025FFF47FEA75FDBF6DC730D634A993E49A"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-044.md",
+      "bytes": 12628,
+      "sha256": "47E3F8EAD5DCC558B40DCFEDA9BD4FAA6C1D30D34E2A2A63831BA1B287214D65"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-045.md",
+      "bytes": 10383,
+      "sha256": "4F39C13DE98EC549205178199AA64511DD2C1F9B8C548FC7A60A2E4F83450FB2"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-046.md",
+      "bytes": 5746,
+      "sha256": "5F633D899A397EC67FB0B25EC47996BC4F588DA959B6C75E1506B1EFA3EAC7E5"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-047.md",
+      "bytes": 32441,
+      "sha256": "63C009984F4C603E39759CA7B0B1C5912BA50E4160241988428B5AF4A3EBE8B5"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-048.md",
+      "bytes": 25922,
+      "sha256": "60AD7FFE1E529ECC3DE7C6506CF925CF26135009321E2D4D2BA13B21749CEF7D"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-049.md",
+      "bytes": 20520,
+      "sha256": "D34ECAB7F88B2320C367FFFF44E0EDCA7EF0EBE4F840D071DB9DB4794AB7CAC7"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-050.md",
+      "bytes": 1263,
+      "sha256": "0D99C1AA438EB327AAB64E6BFE10B6B89E52770FD99B9C0B0EA3DA07120A9CBE"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-051.md",
+      "bytes": 36967,
+      "sha256": "E266E8A25A79E97CAA879F2E21445FB72E0E162FA9F34635118B195E2956D0B0"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-052.md",
+      "bytes": 13859,
+      "sha256": "2E82BD06235A9B1B8A003B4BC89557EAA65E6D8488BD087E221902D5C752E2B8"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-053.md",
+      "bytes": 36975,
+      "sha256": "C9C8A569F3B894126DD6E93DBC205C6F5714E44B435F76E919CF5F9486D0582C"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-054.md",
+      "bytes": 11172,
+      "sha256": "4FB2B0E04BFA7DC36F6E0E5737D667BAAF02A833E2DEDDDA95DE82BDFD04F1E2"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-055.md",
+      "bytes": 40442,
+      "sha256": "91440B9DA6E5A6BF1C4D7A42A499984567ACDCB125E37F68114F8A987A233139"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-056.md",
+      "bytes": 15221,
+      "sha256": "36ED2EAC2B3ABA2C408F3995F13DE24218A1BC4081B3A356472F1B171217F618"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-057.md",
+      "bytes": 5530,
+      "sha256": "C37140EF680144C5B2A17136B87D8E688DD5FA70AF47B9A707628F952C9232F6"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-058.md",
+      "bytes": 29494,
+      "sha256": "50DF844C7196FE65E78DBAC02FEA801BC50F7CDDCFE3E11326EB1528E1919E53"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-059.md",
+      "bytes": 14661,
+      "sha256": "F177B1C58CAEE2DEFAF701400E9BEC492E2F43EB766C56186F38042D6247F13A"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-060.md",
+      "bytes": 52488,
+      "sha256": "05AD3ADD6B029F76D1C9FB79758C5630ED2AD6F613CD691A564263B02BDBB65D"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-061.md",
+      "bytes": 48930,
+      "sha256": "9B872EEA1F9722BBC3B9839BEFC17C2D8A273AB1654F87066D128DBFE074E857"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-062.md",
+      "bytes": 61743,
+      "sha256": "4D3226DCAB9D9C90F54612F28E097A7F852DFAAB4EB1D8D03AB92A0152FD43D6"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-063.md",
+      "bytes": 1429,
+      "sha256": "B1102223CD7B06E7BE22829E8524F398C673E28CBB4E8F25C8A3591EA22CE642"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-064.md",
+      "bytes": 21099,
+      "sha256": "3D5F429BA4DF0977C301CE0556549152FAE7815C71A1CE2785A29472EBE69657"
+    },
+    {
+      "path": "review/etale/ko-etale-prose-065.md",
+      "bytes": 25804,
+      "sha256": "8CDFA6C3CC04640416D297DCE886225FD34375998909FB94BC5153F55064FF88"
+    },
+    {
+      "path": "src/adequate.tex",
+      "bytes": 118912,
+      "sha256": "7FD1B6379ED39DD032B3F8D3E76A1680A4A3041AF1F83AB268E11180E0A428B5"
+    },
+    {
+      "path": "src/algebra.tex",
+      "bytes": 2015311,
+      "sha256": "3520339A13408168D80884B0A3E74961485FE70B7B16FA0FBE75FA19CB066942"
+    },
+    {
+      "path": "src/algebraic.tex",
+      "bytes": 104778,
+      "sha256": "87EFF2DB3CC62220CA2D0EC2F19B9C3B7E0807A8BE47AFB02D57D29D0BA185C0"
+    },
+    {
+      "path": "src/algebraization.tex",
+      "bytes": 417105,
+      "sha256": "0755F96BFC284F6ED7804CDC9F96ACE5E095AF47B0A27C14B5444673559B93A6"
+    },
+    {
+      "path": "src/artin.tex",
+      "bytes": 283475,
+      "sha256": "4859C7CF2337D8FD9BECF40C47DBEED0DDE89277CDC13C344727E5420E5AA41A"
+    },
+    {
+      "path": "src/bootstrap.tex",
+      "bytes": 100532,
+      "sha256": "0FD452595C50F10F1C06B59048B66AD2EC9728C9111C057EE0D838F25F2EFD48"
+    },
+    {
+      "path": "src/brauer.tex",
+      "bytes": 31854,
+      "sha256": "3A3A3A91A0859C65FC81F445B9FDCBC6BBD72CABA70857048C6C29840F8DCE47"
+    },
+    {
+      "path": "src/categories.tex",
+      "bytes": 377996,
+      "sha256": "3E131ADB74942E829990EC20D766D70C24D0757C31F63B0BFC77AEDAF28C82C6"
+    },
+    {
+      "path": "src/chow.tex",
+      "bytes": 743976,
+      "sha256": "45F3F352B5DFC5099B808089AD93398176CE7DF5F96A81926CDB76FE9A8F655E"
+    },
+    {
+      "path": "src/coding.tex",
+      "bytes": 6675,
+      "sha256": "EC3D853E3E09848A22C7B71201C726CEE27A7FE7D538D9F19CA5FC989E34110C"
+    },
+    {
+      "path": "src/coherent.tex",
+      "bytes": 344129,
+      "sha256": "3E20CF0399FA7499764336575C283185421A6B758FD5A9450D14650833BD6B8B"
+    },
+    {
+      "path": "src/cohomology.tex",
+      "bytes": 560975,
+      "sha256": "3323A0D13C2550592AA65465BC597038BEF2B038E3585417A560342125C84335"
+    },
+    {
+      "path": "src/constructions.tex",
+      "bytes": 205413,
+      "sha256": "87310B3EC817511C3713A06E50E104D6F112C54552B41EEAE7632C3DE7FCD718"
+    },
+    {
+      "path": "src/conventions.tex",
+      "bytes": 2046,
+      "sha256": "A539ADC9D06855848AD6FADCD5D3A51907B4002C52D0FE68BE98C7C9BB51BB9E"
+    },
+    {
+      "path": "src/cotangent.tex",
+      "bytes": 185955,
+      "sha256": "2A2D45F586107AA1957EC48F35A1F473712491232C128D46683B8A51EA2E8E80"
+    },
+    {
+      "path": "src/criteria.tex",
+      "bytes": 141791,
+      "sha256": "9ECC0FC9C850ABF6D81D32CE6D061FDF964BEE707A4B3CD174B5CBE2E1B7582A"
+    },
+    {
+      "path": "src/crystalline.tex",
+      "bytes": 233724,
+      "sha256": "CDC84F0AF789D649B08DB2504472187080ACD036DE98286197683810F13658C5"
+    },
+    {
+      "path": "src/curves.tex",
+      "bytes": 287945,
+      "sha256": "4325B0BC44B824EA2FCE6D7D063DD2CB0E0803C08D2ECFFE66ABEA03F5D47BCD"
+    },
+    {
+      "path": "src/decent-spaces.tex",
+      "bytes": 253982,
+      "sha256": "B24CA705A0A6E6938E6A7EFFA5B8B421B538169613DB0D907C2F45FBAF2137C3"
+    },
+    {
+      "path": "src/defos.tex",
+      "bytes": 229102,
+      "sha256": "A97A1F24437724A97FF7C628002BC20928681391AAC81EF8361791D96687D7B2"
+    },
+    {
+      "path": "src/derham.tex",
+      "bytes": 253772,
+      "sha256": "23CA329C83471E5AC75EDDB97537B44020B2C866E15FCA7DB3854E3AF029A9BF"
+    },
+    {
+      "path": "src/derived.tex",
+      "bytes": 491468,
+      "sha256": "88353C21555BAB6D7DEA2B853388C4E6859B5DC784FDE44CC4D52E3C8D92FB26"
+    },
+    {
+      "path": "src/descent.tex",
+      "bytes": 381910,
+      "sha256": "BC7DE9661FE461BE10F674618FD4B4026BDA19A247F97FAD4F187F062F782835"
+    },
+    {
+      "path": "src/desirables.tex",
+      "bytes": 12605,
+      "sha256": "47DD255B701822465EA15C6BA8A5C66215440123183AE928BDC09D6A8FBCDD22"
+    },
+    {
+      "path": "src/dga.tex",
+      "bytes": 271362,
+      "sha256": "FEC65513366266031A499516A4C5FB763810331C230FF547E550A1F2CECFA85C"
+    },
+    {
+      "path": "src/discriminant.tex",
+      "bytes": 145634,
+      "sha256": "F8ED2267C099F22F509A36BF21B36EC39231897B01B12756212289A31CFCCEEF"
+    },
+    {
+      "path": "src/divisors.tex",
+      "bytes": 414405,
+      "sha256": "BA090C5623F0160480D8BAA41E083292B6FCE381AB957882AF4B6F7D90D1CD4F"
+    },
+    {
+      "path": "src/dpa.tex",
+      "bytes": 123736,
+      "sha256": "351DECF2B0B85635737B6883E774081A1FD4C6AB3A521962522587ABF4BC95BA"
+    },
+    {
+      "path": "src/duality.tex",
+      "bytes": 386725,
+      "sha256": "2DC7ABB3D2A0FEB1D38BD7872A0EB19B04454F5C6BCD4C3DEEE64A8369CE5295"
+    },
+    {
+      "path": "src/dualizing.tex",
+      "bytes": 236641,
+      "sha256": "55B248DC56F83452295CB61CB11F74FE27433146BBCB40CFD28878419A133400"
+    },
+    {
+      "path": "src/equiv.tex",
+      "bytes": 180065,
+      "sha256": "B874ED255C27F3F302E47972A6B434BAF08F1B189AF3352564233EA85A539708"
+    },
+    {
+      "path": "src/etale-cohomology.tex",
+      "bytes": 996868,
+      "sha256": "33302632C8DEBECFD08E0BBAD9CEED318EFCC33D35DA1B3CF5241D84B5578AF0"
+    },
+    {
+      "path": "src/etale.tex",
+      "bytes": 114718,
+      "sha256": "395A7EDAD9835712AFCE6895C61FB0BACB17B44EE22348B967EFFDA86B3FBC5E"
+    },
+    {
+      "path": "src/examples-defos.tex",
+      "bytes": 136415,
+      "sha256": "F950384D65A7771AE26FFCDD4995CF1E36D19E6722275B2C0F9E478FE31F73BB"
+    },
+    {
+      "path": "src/examples-stacks.tex",
+      "bytes": 69354,
+      "sha256": "224D56E8ED088FC3930EFAA4CA77C2AEA0859C2BDC7A10A74568AAACBD13CF7B"
+    },
+    {
+      "path": "src/examples.tex",
+      "bytes": 292648,
+      "sha256": "2E572A46A7A86B651F283A59AFCC289FBC7785F5A7360DED1C3E196E52B1161A"
+    },
+    {
+      "path": "src/exercises.tex",
+      "bytes": 266903,
+      "sha256": "4B23CC693D61296898EA57E7F2B0AC671AE3E939E228733159229D7DCE279EC4"
+    },
+    {
+      "path": "src/fdl-body.tex",
+      "bytes": 21933,
+      "sha256": "356A7AC842866EE1B8E36DD2ACDBED9D2FA0ADB962DF5B178AC998F8C27CEB55"
+    },
+    {
+      "path": "src/fdl.tex",
+      "bytes": 27387,
+      "sha256": "85423DAA23B1882281C2C676ED2B0F406B6687DEC5FE4AEE4A8B14147C0D4FA5"
+    },
+    {
+      "path": "src/fields.tex",
+      "bytes": 158236,
+      "sha256": "E66127C9E6CB3B541DEA63BAF861EF12929663EB6EBE18D1BD618FE1101C9DFA"
+    },
+    {
+      "path": "src/flat.tex",
+      "bytes": 627091,
+      "sha256": "128EDF9265260B541F8329DF5C9BC50DD8489A29C653936E3A0DC89B2D68E258"
+    },
+    {
+      "path": "src/formal-defos.tex",
+      "bytes": 318880,
+      "sha256": "993D506887430E6B28B2A32D699DC394B597801E2E16B60A7E0AC3549DFF24DB"
+    },
+    {
+      "path": "src/formal-spaces.tex",
+      "bytes": 360662,
+      "sha256": "EBEC28114F3CA69AF12E5FC8863E7CFFD7027DA61FB56F0D4E2464A8593C5FE7"
+    },
+    {
+      "path": "src/functors.tex",
+      "bytes": 92400,
+      "sha256": "4364F2561125602BD8BC5046246B50C01AA976DF009C7A2C355478E565DEDAB7"
+    },
+    {
+      "path": "src/groupoids-quotients.tex",
+      "bytes": 56905,
+      "sha256": "696B20CFA0EBF14D62FB87B0EF30279C27543B085CB804174E820820FE8B0F1B"
+    },
+    {
+      "path": "src/groupoids.tex",
+      "bytes": 202782,
+      "sha256": "B20A3725BE7AE3FEFF5D713A90C4BF4D47A2765E003FCE94FB06FD137D01739D"
+    },
+    {
+      "path": "src/guide.tex",
+      "bytes": 49843,
+      "sha256": "AD314F546A9007245066A936E3BE3E8F613F1AFE670698F5DDBC3F873283891E"
+    },
+    {
+      "path": "src/homology.tex",
+      "bytes": 293576,
+      "sha256": "3B0CA2104BF912EC07B0BE727452AC29E95ADB42705405C3DD890388275BB014"
+    },
+    {
+      "path": "src/hypercovering.tex",
+      "bytes": 121589,
+      "sha256": "F3BAB6EA881735C5708BBCC8ADE006EF51107F1EF09448C5A0878B4574084908"
+    },
+    {
+      "path": "src/index.tex",
+      "bytes": 483409,
+      "sha256": "591ACE221DA7FB89FE6A47A4A34A3F534BBE86F487B6A1D76ACE0BB52C25B49A"
+    },
+    {
+      "path": "src/injectives.tex",
+      "bytes": 113845,
+      "sha256": "21F0D12A5C04B3480A5642EA596C7B5ACE8F8F5EAE1608100E8C01F2BAC1C559"
+    },
+    {
+      "path": "src/intersection.tex",
+      "bytes": 138694,
+      "sha256": "2EC837848F8D49C920E9A992773BD3B2755A64F4DB25CAE61874EAC433E13082"
+    },
+    {
+      "path": "src/introduction.tex",
+      "bytes": 7075,
+      "sha256": "D83762E0285C8A704D490D15FF55691C4D416425AB4941C8CED0B86B5AC560D0"
+    },
+    {
+      "path": "src/limits.tex",
+      "bytes": 246178,
+      "sha256": "DC722F4D1CD4CAA2476CE1C873138F161D25291BEA801845B0111611BB0E5268"
+    },
+    {
+      "path": "src/local-cohomology.tex",
+      "bytes": 234675,
+      "sha256": "79CB323E32FB6A796B64CC7EB0680FD3AB533045C3156B5EA05D53D73E362E4A"
+    },
+    {
+      "path": "src/models.tex",
+      "bytes": 218488,
+      "sha256": "D53E60F0C71503476A363A2C1465A560ACE1D98C2E2302548B206DF4765B94CC"
+    },
+    {
+      "path": "src/modules.tex",
+      "bytes": 218601,
+      "sha256": "BE37B4DEDD777854315FA67E9985AF70C0A430D9D93093E0E5D5DEDCE99E15B7"
+    },
+    {
+      "path": "src/moduli-curves.tex",
+      "bytes": 142323,
+      "sha256": "6286E40FAED2878094B0775F6C852519B84AFA34798AF37465BA2D41854088FC"
+    },
+    {
+      "path": "src/moduli.tex",
+      "bytes": 86477,
+      "sha256": "9BE26E5FF6952EF5324BA1BA85EE959CBDEC46FC5B113BF3923BB837381C87F4"
+    },
+    {
+      "path": "src/more-algebra.tex",
+      "bytes": 1738290,
+      "sha256": "47E6355F25EC957D90561BBCEA95E578657C4CEE68AFB5AE227C64F4C00313AF"
+    },
+    {
+      "path": "src/more-etale.tex",
+      "bytes": 209250,
+      "sha256": "D01A4B2EED02CBE075D72D59A5291A14041556BFFA2167D66195885F8DD494AD"
+    },
+    {
+      "path": "src/more-groupoids.tex",
+      "bytes": 129734,
+      "sha256": "4EC8BC1963FBAC4AA224EB902C4431A2C06D6D0A2572DA32C96C920709C340D8"
+    },
+    {
+      "path": "src/more-morphisms.tex",
+      "bytes": 1019935,
+      "sha256": "763A90624286253AAF1ED73CFA155C4D7EDA7EB5A30983279BA8822F474BB3FE"
+    },
+    {
+      "path": "src/morphisms.tex",
+      "bytes": 656873,
+      "sha256": "BFAEB01A979B65995E25F22585E4A1FCFE3D4B9F51443ABB8C95EFA515B926AF"
+    },
+    {
+      "path": "src/my.bib",
+      "bytes": 210197,
+      "sha256": "AE2BA8729BECFD5BAA4FDC9448EB5332ED1EC727BD41CAF0937EBA02E367521E"
+    },
+    {
+      "path": "src/obsolete.tex",
+      "bytes": 186561,
+      "sha256": "7B0D162B9D5E9DB0A3986D6E4C83141F47362664714D92B48EC19C90C7DB4A5D"
+    },
+    {
+      "path": "src/perfect.tex",
+      "bytes": 453718,
+      "sha256": "82A0D10A9D590EF8740B816FDD7A86C03025E7CB6143B1F85837471EC70152F9"
+    },
+    {
+      "path": "src/pic.tex",
+      "bytes": 68102,
+      "sha256": "C8BEA5A10389821E5F0614C62F63C238D1965F3EA30DE45C517CE20E8E2F83C4"
+    },
+    {
+      "path": "src/pione.tex",
+      "bytes": 335451,
+      "sha256": "27E92EB8B56170E3664E3040DB03D0BAC763C65752DACD207BF641B707AFF893"
+    },
+    {
+      "path": "src/preamble.tex",
+      "bytes": 5325,
+      "sha256": "C6B31749CAA26BBE70FD6BCB03AA0A71BD810B132DBB0B397D9D328E57E64D0B"
+    },
+    {
+      "path": "src/proetale.tex",
+      "bytes": 280380,
+      "sha256": "8BB80D3BFAAA65B8DD7527B50A8186125A2F8598D15EFA9CC434C801C2DB856E"
+    },
+    {
+      "path": "src/properties.tex",
+      "bytes": 232504,
+      "sha256": "4B6FAD2AE8BA58987DA486F8F566B7A59371339A5DE42F5F2FBC7F012A94CE0B"
+    },
+    {
+      "path": "src/quot.tex",
+      "bytes": 250699,
+      "sha256": "260142F2FE3F8832A4FFF6402FE431E5FFA8E34425B1154E8E01CD7B2AF1898F"
+    },
+    {
+      "path": "src/reader.tex",
+      "bytes": 4962,
+      "sha256": "2C035C3093738E5DDA2D592070289A6AD410B73B4910B5488FA728B651175F68"
+    },
+    {
+      "path": "src/relative-cycles.tex",
+      "bytes": 135565,
+      "sha256": "6F7578468429253D7B714A3B9F1C0E763D3169D3377CE4827C42772FDAE2BF14"
+    },
+    {
+      "path": "src/resolve.tex",
+      "bytes": 215137,
+      "sha256": "A178573EC8BA0931682BA4BDD76A270D71F26BE0523179E44BF50BF8A13F1FC1"
+    },
+    {
+      "path": "src/restricted.tex",
+      "bytes": 319703,
+      "sha256": "A4B1922980F9DD4CD4AAFD9C2248A43737131F5FCC4A6C2F7CCD0549C7815DCD"
+    },
+    {
+      "path": "src/schemes.tex",
+      "bytes": 192191,
+      "sha256": "A1882A5D921AFE1F7F89816675B72770D372AEF4426382DCCE04A3F1DD8A96FA"
+    },
+    {
+      "path": "src/sdga.tex",
+      "bytes": 252042,
+      "sha256": "70E52F1CAB69BCF699A2755FAE41DA734C8608842C552170BC87866EC0C0A210"
+    },
+    {
+      "path": "src/sets.tex",
+      "bytes": 50794,
+      "sha256": "E0A4532C4119E51E08E26AB59CF4CD4897142404CCCC707E392CAA021B8E39E0"
+    },
+    {
+      "path": "src/sheaves.tex",
+      "bytes": 203588,
+      "sha256": "B9C6CE50A71743BAB681E7A2A06B9F99CB778E71E3C162231628E17F581A8991"
+    },
+    {
+      "path": "src/simplicial.tex",
+      "bytes": 259435,
+      "sha256": "4F23D64EF1BB944ECAE29909C18D31CC323DBE730C48E4FAE33DA3BCDDD56DAA"
+    },
+    {
+      "path": "src/sites-cohomology.tex",
+      "bytes": 582999,
+      "sha256": "4486A5D35BE86B2994AB258A0D46B70F951B68F5708DAC1144DFEAEBA6C9DA55"
+    },
+    {
+      "path": "src/sites-modules.tex",
+      "bytes": 336981,
+      "sha256": "1210C9615E512B817CAEB32C56666D224C2B41D750372679620BC55214F29B47"
+    },
+    {
+      "path": "src/sites.tex",
+      "bytes": 463257,
+      "sha256": "AD1E96DE5D8ACC3ACFC44ABC286CA203A11567A1A2772E3B2408075130E2D6F9"
+    },
+    {
+      "path": "src/smoothing.tex",
+      "bytes": 148982,
+      "sha256": "EE60D4AF135C7F9BAD06614BDAA670EF53868D0C9DCCF88897D8AC9EA756571E"
+    },
+    {
+      "path": "src/spaces-chow.tex",
+      "bytes": 195452,
+      "sha256": "7417034C1FFCCAFD4B03E4FBFD7B7458390DE67332216D31218BB3DF553137D1"
+    },
+    {
+      "path": "src/spaces-cohomology.tex",
+      "bytes": 193979,
+      "sha256": "2CC312ACCE415B272CEB75CBBF48E5DD65458BDD493C4F846DF67F566CA14D52"
+    },
+    {
+      "path": "src/spaces-descent.tex",
+      "bytes": 146515,
+      "sha256": "56AE396EB3A05B8D40FE21555BFC6921EDB349498308B8BAAEB872E451796CFD"
+    },
+    {
+      "path": "src/spaces-divisors.tex",
+      "bytes": 185497,
+      "sha256": "A011BED96938CBCDC8B1F91A6A2B28691E302F6D8EDCF19BDD6D2AFFED3E29FB"
+    },
+    {
+      "path": "src/spaces-duality.tex",
+      "bytes": 89953,
+      "sha256": "666C2325A330E33ED78953625F85467378703D558E50326457D49453831BE074"
+    },
+    {
+      "path": "src/spaces-flat.tex",
+      "bytes": 114708,
+      "sha256": "8B1C8324FB59DC79AE57A24EC522BFF0546EC2A3C704E97FC7D76A4987F7824D"
+    },
+    {
+      "path": "src/spaces-groupoids.tex",
+      "bytes": 135704,
+      "sha256": "6F0082CA5CA93DA56989A08235C946EADEA938B4007593D2CF319C893F41DE43"
+    },
+    {
+      "path": "src/spaces-limits.tex",
+      "bytes": 236790,
+      "sha256": "87B1173878F56EB8956767A633B54CD0D6DD442B2694110E9BEBCC025C5F6374"
+    },
+    {
+      "path": "src/spaces-more-cohomology.tex",
+      "bytes": 79624,
+      "sha256": "97CB283450933842996C29823E994D9F207BFAF7300B98A6D7D072C59E18878F"
+    },
+    {
+      "path": "src/spaces-more-groupoids.tex",
+      "bytes": 106888,
+      "sha256": "CAE335D2D48C649387A12F36D02E31F86966B465DECEEF2FA9304B99CA8F7627"
+    },
+    {
+      "path": "src/spaces-more-morphisms.tex",
+      "bytes": 595992,
+      "sha256": "6E56760050B539144AACEB64181E9C7614D05B4A5A34CD83A117EAAC1A3083A6"
+    },
+    {
+      "path": "src/spaces-morphisms.tex",
+      "bytes": 433014,
+      "sha256": "217BFDAAC87EFBD2F0D7D59418E5B6924C5FED78836EC22BE64F8607CF8950A7"
+    },
+    {
+      "path": "src/spaces-over-fields.tex",
+      "bytes": 144077,
+      "sha256": "64BE722CDC115CA695C79581E799A1786D0DADBF916B1322B1B59218CDE33E32"
+    },
+    {
+      "path": "src/spaces-perfect.tex",
+      "bytes": 317170,
+      "sha256": "C1B584DA893576B1E69EC303273B77EBD27AA1BBCDAC4CE1AED4BA812756E209"
+    },
+    {
+      "path": "src/spaces-properties.tex",
+      "bytes": 245170,
+      "sha256": "E1D4DB8CE8EA860D58497B1200ACF5276A63C6D15350007C827419BA078E7331"
+    },
+    {
+      "path": "src/spaces-pushouts.tex",
+      "bytes": 161434,
+      "sha256": "0E2669E4535A1847C40597F6FD179B9EE8CCF100E76EE23916F616D697FFA713"
+    },
+    {
+      "path": "src/spaces-resolve.tex",
+      "bytes": 46136,
+      "sha256": "8801461E7696DDC16AD59A693A74BAFE02A1354BB25A368907A3615341FD4A46"
+    },
+    {
+      "path": "src/spaces-simplicial.tex",
+      "bytes": 331527,
+      "sha256": "59D7605EA62B95062EBB8B61FFC4B69ECC4B555CC493F4C921DFC558750B257B"
+    },
+    {
+      "path": "src/spaces-topologies.tex",
+      "bytes": 54758,
+      "sha256": "F69F092B0B3A17C4ED75B5B6ADD79D68CD4A90C6DC8DCBD7E7A5AEAFC3AD6BE7"
+    },
+    {
+      "path": "src/spaces.tex",
+      "bytes": 118018,
+      "sha256": "8D25C645FAF801488F49153F4089FB7F67A1A43C1EBD2C7EB6AD1D9810B6582D"
+    },
+    {
+      "path": "src/stacks-cohomology.tex",
+      "bytes": 173691,
+      "sha256": "081AFB41C5F081D5EFA8EAE2B112B6F51BC8856204BCEDCC9F2C854ACD72ACFD"
+    },
+    {
+      "path": "src/stacks-geometry.tex",
+      "bytes": 97963,
+      "sha256": "CEEEACCA31115117634679483CF7B704F7D66E0C45F3CEF93A378B79F1A058A0"
+    },
+    {
+      "path": "src/stacks-introduction.tex",
+      "bytes": 21572,
+      "sha256": "13341AF98A0D5279C5BE10815EF5A3EBDC5ED0B29B146FDCC6873F894B888859"
+    },
+    {
+      "path": "src/stacks-limits.tex",
+      "bytes": 45076,
+      "sha256": "8FE66CF61528DF030F65F83B19C63F90FEF81A18A03BC09F35E2D7960C8201DC"
+    },
+    {
+      "path": "src/stacks-more-morphisms.tex",
+      "bytes": 203859,
+      "sha256": "B87D26D2EFDD6DC5D187466D977576D584FD0B27A2D94F795576D53F8D7641DC"
+    },
+    {
+      "path": "src/stacks-morphisms.tex",
+      "bytes": 436322,
+      "sha256": "067714CC9619830629B71D3CA4EF2081994F5A8B60346028E6FC2F856C6FF154"
+    },
+    {
+      "path": "src/stacks-perfect.tex",
+      "bytes": 58196,
+      "sha256": "7293DCA897B0176B52882C37642B788FFF29FEDA36E71439FADAABA57483EA43"
+    },
+    {
+      "path": "src/stacks-project-book.cls",
+      "bytes": 60088,
+      "sha256": "9856C899655D140EAD9443E4E48CE83D130C5941CE822018CFB40FA3F3ABF934"
+    },
+    {
+      "path": "src/stacks-properties.tex",
+      "bytes": 132672,
+      "sha256": "0AEE5DDD74B927FB08B67FF8ABB3B0A09D5DE1224991742183CC16536048A717"
+    },
+    {
+      "path": "src/stacks-sheaves.tex",
+      "bytes": 206473,
+      "sha256": "3F72AA177D6E94A08A439C391659FFC798823DFAC697F14FF6828D1914CCD8EA"
+    },
+    {
+      "path": "src/stacks.tex",
+      "bytes": 146623,
+      "sha256": "C87E9F43880A7E6ED7FB74592792D65E43AE04A6F194BB966B584418923613D7"
+    },
+    {
+      "path": "src/tagrefs.tex",
+      "bytes": 847,
+      "sha256": "ECB14B966AE1FBDB4C3B11CF0D7473B520DEA1B990EA5D89000A1649301CC825"
+    },
+    {
+      "path": "src/topologies.tex",
+      "bytes": 179171,
+      "sha256": "B3DBFACD16E4F668FE6332519B43C7FEE9886339F6157E523AC308FD372ABBCD"
+    },
+    {
+      "path": "src/topology.tex",
+      "bytes": 272415,
+      "sha256": "2C9AD8523B5C23AD12FDCE52666CFFF1C45B8AB29A257310C2BA50271495F17D"
+    },
+    {
+      "path": "src/trace.tex",
+      "bytes": 143489,
+      "sha256": "B0FF7E82B8A0146D671F826D2F016F47D4D2B163DC19B05A80D2B8F56833F3FB"
+    },
+    {
+      "path": "src/varieties.tex",
+      "bytes": 496343,
+      "sha256": "D85B597DB49D197E90967B0C8A4A1645770948896010CC8761221A2E235FB9FF"
+    },
+    {
+      "path": "src/weil.tex",
+      "bytes": 225367,
+      "sha256": "EB1FA4A4C21665BBDDC40BCC8C7E15E1BE54FE0D489851BD44E91FCC8E002090"
+    },
+    {
+      "path": "tools/CapturedTeXTree.cs",
+      "bytes": 5585,
+      "sha256": "0C762E4009D2D42C75BEFCF6088697AD9A4EF832E26E7619629A6962F6AF555A"
+    }
+  ],
+  "entry_count": 215
+}

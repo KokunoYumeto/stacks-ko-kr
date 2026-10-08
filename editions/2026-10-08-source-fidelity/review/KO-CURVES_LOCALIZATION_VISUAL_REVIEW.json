@@ -1,0 +1,119 @@
+{
+  "status": "TWELVE_LOCALIZATIONS_SOURCE_BUILD_AND_TARGETED_VISUAL_CHECK_PASS",
+  "observed_utc": "2026-10-08T07:42:34.844287+00:00",
+  "source_sha256": "4325B0BC44B824EA2FCE6D7D063DD2CB0E0803C08D2ECFFE66ABEA03F5D47BCD",
+  "source_validation_sha256": "3BA069D877CF7687E71F059C37E17075F76535EE5CD0950C129D42C3D82E183A",
+  "build_execution_sha256": "EBD53B3794104D5AAF39C9E245F3A902C757D9CEDDBDB6D2C2F9DADE0159DC1B",
+  "pdf_sha256": "EE6D2B907201E604CD25601EEC73240A02C70DB54D6E30B6DC892A04AABE8F52",
+  "pdf_bytes": 529610,
+  "pdf_pages": 67,
+  "reviewed_pages": [
+    {
+      "choice_id": "KO-CURVES-L10N-001",
+      "pdf_page": 8,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-8.png",
+      "render_sha256": "41C17B61BC7C3216B39CBDF967F6BE11774132C761386252616926724C3CEF73",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-002",
+      "pdf_page": 15,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-15.png",
+      "render_sha256": "1DBCE8449693E912CB82621FC891C02C3A2607B39DEC575AD07D0146EF11F3DC",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-003",
+      "pdf_page": 36,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-36.png",
+      "render_sha256": "39721B966EECE3500E5B6BF933B720B0A1BDF335A78777AFA152D6C9C389DC7C",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-004",
+      "pdf_page": 49,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-49.png",
+      "render_sha256": "DE169021833B3C656C4DAF746677197CB471CC0A2F805F5BF8F29F2A7B79793B",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-005",
+      "pdf_page": 51,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-51.png",
+      "render_sha256": "342F5412AA793100D4A655491F6C97E1F692FBC9CFC06A538AF56C9CDB38EC02",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-006",
+      "pdf_page": 55,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-55.png",
+      "render_sha256": "F4A68FFF947B46740E652C75E57EB97F0B63B66483D017F05B329863CDC92B20",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-007",
+      "pdf_page": 56,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-56.png",
+      "render_sha256": "2509B0F0890934F4C4DAF460F9DC6CA2A7A328E27B88BAF6E1BF290EBBE459B0",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-008",
+      "pdf_page": 57,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-57.png",
+      "render_sha256": "E4F5F13A5D74814274D2658C20C2A4A298EA8AE7375A59E3B4F74FDF437FEF3A",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-009",
+      "pdf_page": 58,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-58.png",
+      "render_sha256": "87E0391396803786EC2F46BFE03190FD3579311D122C527999B32C8E0D3E4E59",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-010",
+      "pdf_page": 59,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-59.png",
+      "render_sha256": "20B2202D2E665089805495882808EF0B0E4DD20C8461F52B6ECA5B792A57BAA1",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-011",
+      "pdf_page": 63,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-63.png",
+      "render_sha256": "7C8169330DDF0309389127DD511B20DF788FADDACE53D08BDCC93A021710DD4A",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    },
+    {
+      "choice_id": "KO-CURVES-L10N-012",
+      "pdf_page": 65,
+      "render": "assembly/ko-curves-20261008/build/review-pages/page-65.png",
+      "render_sha256": "4B99F53B7240E57D573F6D58B8EEC53828F663D96D20B31D23EF8E88C0CB9349",
+      "review_ko": "수정 문구를 포함한 페이지를 실제로 보았다. 해당 수식의 글자, 간격과 배치는 읽을 수 있으며 잘림이나 겹침이 없다.",
+      "scope": "changed_formula_not_whole_chapter_certification"
+    }
+  ],
+  "all_67_pages_visually_reviewed": false,
+  "human_expert_review": false,
+  "published": false,
+  "limitations_ko": [
+    "이 PDF는 12개 독자용 문구의 배치를 확인하기 위한 단독 장 빌드이다. 누적 공개판을 대체하지 않는다.",
+    "다른 장의 보조파일이 없어 외부 장 참조에는 물음표가 남는다. 이 장 안의 참조는 모두 연결된다.",
+    "로그에는 이번 12개 문구 밖의 긴 줄에 관한 overfull hbox 경고 2개가 남는다. 장 전체의 조판 결함이 없다고 주장하지 않는다.",
+    "제58쪽 머리말과 쪽수의 간격이 좁다. 이번 수식의 현지화와 구별하여 누적판의 배치를 확인할 때 참고한다.",
+    "곡선 장 전체의 산문이나 모든 용어가 새로 검토되었다는 뜻은 아니다."
+  ],
+  "next_action": "Integrate the verified Curves source and existing verified Korean repairs into the cumulative source; build and check the actual successor before public release."
+}

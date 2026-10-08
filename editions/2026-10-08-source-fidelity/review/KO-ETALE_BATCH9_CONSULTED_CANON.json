@@ -1,0 +1,24 @@
+{
+  "consultation_timing": "retrospective, during this repair; no earlier consultation claimed",
+  "source_english": {
+    "commit": "a04446e57ec1fbc252a871afcec7752fb2807b14",
+    "sha256": "C0F6BEC61AA79A94F45E0EC9F1A85BFA9B85859DCE175D11922EB17D131139F8",
+    "actual_read_scope": "introduction through sites, complete paired sections; computation already separately repaired"
+  },
+  "kms_readback": "canon-consulted/ko-etale/kms/READBACK_FOUNDATIONS.json",
+  "kms_readback_sha256": "B681C536D30285268DCAE96E5CAB096DB07421FC2342C0C2CC7159770DD0EFBC",
+  "scholarly_register_read": {
+    "url": "https://library.kaist.ac.kr/search/detail/view.do?bibCtrlNo=569119&flag=t",
+    "title": "Etale cohomology and weil conjecture / Dong-Guen Lee, 2014",
+    "locator": "Korean abstract, first sentence; bibliographic language field",
+    "exact_excerpt": "본 논문에서는, 스킴과 대수다양체 위에서의 에탈 코호몰로지의 기본적인 이론들을 다루고",
+    "relevance_ko": "스킴·대수다양체·에탈 코호몰로지가 한국어 학위논문 초록에서 실제 함께 쓰이는 점만 확인했다.",
+    "limitation_ko": "본문 언어는 영어이다. 한국어 증명 전체나 전층·하강·동등자 등 모든 표현의 학술 전거가 아니다. 한국어 초록 전체를 읽었으나 인용은 짧게 한정한다."
+  },
+  "not_adopted_as_canon": [
+    "MINZKN and AI-wiki search results without established scholarly authority",
+    "SNU course-page opening failed; no claim of reading its complete page",
+    "KMS representable hits in other subjects do not attest representable presheaf"
+  ],
+  "external_scholarly_register_complete": false
+}

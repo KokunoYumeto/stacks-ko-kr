@@ -1,0 +1,120 @@
+{
+  "consultation_timing": "during this repair",
+  "source_url": "https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/etale-cohomology.tex#L3916",
+  "source_context_sha256": "62A361637002AC970BB48BAA3D20023241323E470EEBEDCFBFE004F52F3E3392",
+  "kms_path": "canon-consulted/ko-etale/kms/READBACK_SUPPORTS.json",
+  "kms_sha256": "390C56DFEE4FB5C41296424AA7E7EF93C2C470344F545D80F6D358AB759BDAE7",
+  "passages_actually_read": [
+    {
+      "query": "support",
+      "url": "https://www.kms.or.kr/mathdict/list.html?key=ename&keyword=support",
+      "bytes": 24265,
+      "sha256": "9CE19315E49403F0BAE51C1D26FBCF41B4127378DDCD56FBAB7612344E533E1F",
+      "returned_pairs": [
+        [
+          "compact support",
+          "콤팩트지지집합"
+        ],
+        [
+          "compactly supported function",
+          "콤팩트지지함수, 콤팩트받침함수"
+        ],
+        [
+          "conic support",
+          "원뿔받침"
+        ],
+        [
+          "properly supported",
+          "적절한 받침을 가진"
+        ],
+        [
+          "singular support",
+          "특이대특이받침"
+        ],
+        [
+          "support",
+          "지지집합, 받침"
+        ],
+        [
+          "support function",
+          "지지함수, 받침함수"
+        ],
+        [
+          "support of a distribution",
+          "초함수의 대"
+        ],
+        [
+          "support of a function",
+          "함수의 대"
+        ],
+        [
+          "supporting hyperplane",
+          "지지하는 초평면"
+        ],
+        [
+          "supporting line",
+          "받침선"
+        ],
+        [
+          "supporting set",
+          "받침집합, 버팀집합"
+        ]
+      ],
+      "scope": "Lexical attestation only. No claim that complete mathematical sentences or all specialist usages are established."
+    },
+    {
+      "query": "terminal object",
+      "url": "https://www.kms.or.kr/mathdict/list.html?key=ename&keyword=terminal+object",
+      "bytes": 23342,
+      "sha256": "E33339C9F0CEC374FD5E65D065F7B8D27FF149915733C7C06EC4718D89EE6952",
+      "returned_pairs": [],
+      "scope": "Lexical attestation only. No claim that complete mathematical sentences or all specialist usages are established."
+    },
+    {
+      "query": "union",
+      "url": "https://www.kms.or.kr/mathdict/list.html?key=ename&keyword=union",
+      "bytes": 23910,
+      "sha256": "E219CE406170B1DF95C263B64593EC41D157FC71EBFA212CD48FCA7E4889AE37",
+      "returned_pairs": [
+        [
+          "bold union",
+          "한계합"
+        ],
+        [
+          "countable union",
+          "가산합집합"
+        ],
+        [
+          "direct union",
+          "직합집합"
+        ],
+        [
+          "disjoint union",
+          "분리합집합, 서로소인 합집합"
+        ],
+        [
+          "fuzzy union",
+          "퍼지합집합"
+        ],
+        [
+          "Hamacher union",
+          "해머처 합집합"
+        ],
+        [
+          "union",
+          "합집합"
+        ],
+        [
+          "union of relation",
+          "관계합"
+        ],
+        [
+          "union of sets",
+          "집합의 합"
+        ]
+      ],
+      "scope": "Lexical attestation only. No claim that complete mathematical sentences or all specialist usages are established."
+    }
+  ],
+  "limits_ko": "지지집합과 합집합을 KMS 항목에서 확인했다. 종말 대상은 검색 결과가 없었다. 원문의 세 정의와 전체 증명을 대조했으나 독립적인 한국어 학술 산문의 완전한 정전을 확보했다고 주장하지 않는다."
+}
