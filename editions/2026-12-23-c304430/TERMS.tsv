@@ -1,0 +1,334 @@
+English	word	source	sentences with the English term	places of each word	tag	label
+category	범주	수학회	10284	범주 8347	0014	categories-definition-category
+category fibred in groupoids	준군으로 섬유화된 범주 ; 준군 섬유화 범주	no place found	394	준군으로 섬유화된 범주 220, 준군 섬유화 범주 122	003T	categories-definition-fibred-groupoids
+choice of pullbacks	당김의 선택	no place found	26	당김의 선택 8	02XN	categories-definition-pullback-functor-fibred-category
+cocontinuous	쌍대연속	no place found	324	쌍대연속 262, 여연속 1	00XJ	sites-definition-cocontinuous
+coequalizer	쌍대등화자	위키 쌍대동등자 「쌍대동등자」	142	쌍대등화자 110	002A	categories-definition-coequalizers
+cofiltered	쌍대여과	no place found	120	쌍대여과 78, 여과 16	04AZ	categories-definition-codirected
+cofinal	공종	수학회 「공종의」	127	공종 109	04E6	categories-definition-cofinal
+colimit	여극한	위키 준층 ; 위키 단체 집합 「쌍대 극한」	1912	여극한 1479	002F	categories-definition-colimit
+connected component	연결 성분	수학회	237	연결 성분 204	027I	exercises-definition-connected-component
+constructible	구성가능	노트 평탄사상	646	구성가능 585	005G	topology-definition-constructible
+continuous functor	연속 함자	no place found	95	연속 함자 83	00WV	sites-definition-continuous
+coproduct	쌍대곱	수학회	162	쌍대곱 122, 여곱 1	04AO	categories-definition-coproducts
+covering	덮개	수학회	4187	덮개 3534	00VH	sites-definition-site
+descent datum	강하 데이터	위키 내림 데이터 「내림 데이터」	376	강하 데이터 308	03O7	etale-cohomology-definition-descent-datum
+directed set	유향 집합	수학회	172	유향 집합 141	00D3	categories-definition-directed-set
+direct image	직상 ; 밂（사이클）	수학회	720	직상 329, 밂 194, 밀어내기 2	008C	sheaves-section-presheaves-functorial
+effective descent datum	유효한 강하 데이터	no place found	22	유효 19	023Z	descent-definition-effective
+equalizer	등화자	위키 쌍대동등자 「동등자」	409	등화자 338	0028	categories-definition-equalizers
+equivalence of categories	범주의 동치	위키 범주론	303	범주의 동치 124, 범주 동치 39	001J	categories-definition-equivalence-categories
+essentially surjective	본질적으로 전사	위키 범주론	132	본질적으로 전사 110	001C	categories-definition-faithful
+extension by zero	영에 의한 연장	no place found	29	영에 의한 연장 23	009Z	sheaves-section-open-immersions
+fibred category	섬유화된 범주	위키 올범주 「올범주」	175	섬유화된 범주 126, 섬유 범주 10	02XM	categories-definition-fibred-category
+fibre product	섬유곱	위키 스킴 (수학) 「올곱」	1061	섬유곱 822	001V	categories-definition-fibre-products
+filtered	여과	위키 여과 (수학)	994	여과 804	002V	categories-definition-directed
+full subcategory	충만한 부분범주	위키 충실한 함자와 충만한 함자	411	충만한 부분범주 324	001D	categories-definition-subcategory
+fully faithful	충만충실	위키 내림 데이터 「충실충만」	532	충만충실 449	001C	categories-definition-faithful
+functor	함자	위키 함자 (수학)	7852	함자 6408	001B	categories-definition-functor
+generalization	일반화	수학회	229	일반화 188	027H	exercises-definition-closed
+generic point	일반점	위키 일반점	1170	일반점 962	004X	topology-definition-generic-point
+gerbe	제르브	위키 제르브	174	제르브 157	06QC	stacks-morphisms-definition-gerbe
+groupoid	준군	수학회 「준군, 버금군」	2032	준군 1714	0018	categories-definition-groupoid
+hypercovering	초덮개	no place found	331	초덮개 267	09VU	hypercovering-definition-hypercovering-variant
+inverse image	당김 ; 역상	수학회 「역상」 ; 위키 당김 (범주론)	79	당김 42, 역상 11	008C	sheaves-section-presheaves-functorial
+inverse system	역계	위키 에탈 기본군 「사영계」	671	역계 544	0031	categories-definition-directed-system
+irreducible component	기약 성분	수학회	1263	기약 성분 1094	027G	exercises-definition-irreducible-component
+left adjoint	왼쪽 수반	노트 수반함자	384	왼쪽 수반 304	0037	categories-definition-adjoint
+left exact	왼쪽 완전	노트 아벨 범주	173	왼쪽 완전 133	0034	categories-definition-exact
+limit	극한	위키 극한 (범주론)	2325	극한 1833	002E	categories-definition-limit
+localization of a site	사이트의 국소화	no place found	56	국소화 42	00XZ	sites-section-localize
+locally ringed space	국소 환 달린 공간	위키 정규 스킴 「국소환 달린 공간」	152	국소 환 달린 공간 132	01HB	schemes-definition-locally-ringed-space
+monoidal category	모노이드 범주	위키 모노이드 범주	109	모노이드 범주 88	0FFK	categories-definition-monoidal-category
+morphism of topoi	토포스의 사상	no place found	295	토포스의 사상 200, 토포스 사상 15	00XA	sites-definition-topos
+natural transformation	자연변환	수학회	60	자연변환 46	001I	categories-definition-transformation-functors
+nowhere dense	어디에서도 조밀하지 않은	수학회 「조밀한 곳이 없는」	106	어디에서도 조밀하지 않 61	03HN	topology-definition-nowhere-dense
+opposite category	반대범주	위키 범주 (수학)	15	반대범주 12	001M	categories-definition-opposite
+point of a topos	토포스의 점	no place found	12	점 10	00Y4	sites-definition-point-topos
+presheaf	준층	위키 층 (수학) ; 수학회 「준다발」	1035	준층 823	02X6	categories-definition-presheaf
+profinite	프로유한	위키 에탈 기본군 「사유한」	126	프로유한 99	08ZX	topology-definition-profinite
+pushout	밀어내기	위키 밂 (범주론) 「밂」	344	밀어내기 247, 밂 2	0026	categories-definition-pushouts
+quasi-compact	준콤팩트	위키 스킴 (수학)	4250	준콤팩트 3664	005A	topology-definition-quasi-compact
+refinement	세분	수학회	127	세분 110	00VT	sites-definition-morphism-coverings
+representable	표현 가능	위키 표현 가능 함자	1855	표현 가능 1442	001Q	categories-definition-representable-functor
+ringed space	환 달린 공간	위키 환 달린 공간	765	환 달린 공간 701	0091	sheaves-definition-ringed-space
+ringed topos	환 달린 토포스	위키 에탈 위치	56	환 달린 토포스 51	01D3	sites-modules-definition-ringed-topos
+setoid	세토이드	no place found	111	세토이드 92	02XZ	categories-definition-setoid
+sheaf	층	수학회	5976	층 5003	006T	sheaves-definition-sheaf
+sheafification	층화	위키 층 (수학)	487	층화 370	00WG	sites-definition-associated-sheaf
+sieve	시브	위키 체 (범주론) 「체」	67	시브 57	00YX	sites-definition-sieve
+site	사이트	위키 에탈 위치 「위치」	4758	사이트 3877, 위치 2	03NH	etale-cohomology-definition-site
+skyscraper sheaf	마천루층	위키 SYZ 추측	30	마천루층 24	009A	sheaves-definition-skyscraper-sheaf
+sober	소버	위키 스킴 (수학) 「차분한 공간」	110	소버 90	004X	topology-definition-generic-point
+specialization	특수화	노트 스킴의 위상구조	618	특수화 497	027H	exercises-definition-closed
+spectral space	스펙트럴 공간	no place found	102	스펙트럴 공간 82, 스펙트럼 공간 2	08YG	topology-definition-spectral-space
+stack	스택	위키 스택 (수학)	1748	스택 1411	026F	stacks-definition-stack
+stackification	스택화	no place found	46	스택화 34	02ZM	stacks-section-stackify
+stack in groupoids	준군 스택	위키 스택 (수학)	139	준군 스택 111, 준군들의 스택 4, 준군의 스택 2	02ZI	stacks-definition-stack-in-groupoids
+stalk	줄기	위키 줄기 (수학)	939	줄기 722	040R	etale-cohomology-definition-stalk
+stratification	층화	수학회	149	층화 127	09Y1	topology-definition-stratification
+structure sheaf	구조층	수학회	246	구조층 189	04HS	etale-cohomology-definition-structure-sheaf
+topos	토포스	위키 토포스	1264	토포스 995	00XA	sites-definition-topos
+torsor	토서	no place found	105	토서 87	02FO	cohomology-definition-torsor
+algebraic closure	대수적 폐포	수학회	197	대수적 폐포 167	09GS	fields-definition-algebraic-closure
+annihilator	소멸자	수학회	192	소멸자 159	0H2H	modules-definition-annihilator-sheaf
+Artinian	아르틴	위키 아르틴 환	311	아르틴 226, Artin 6	00J5	algebra-definition-artinian
+associated prime	연관 소 아이디얼	위키 연관 소 아이디얼	232	연관 소 아이디얼 205	00LA	algebra-definition-associated
+base change	밑변환	위키 당김 (범주론)	4141	밑변환 3192	05G4	algebra-definition-base-change
+Brauer group	브라우어 군	위키 브라우어 군	33	브라우어 군 29	074L	brauer-definition-brauer-group
+Cohen-Macaulay	Cohen--Macaulay	위키 코언-매콜리 환 「코언-매콜리」	479	Cohen 423	00N3	algebra-definition-CM
+complete intersection	완전 교차	위키 표준 선다발	509	완전 교차 432	09Q3	dpa-definition-lci
+completion	완비화	위키 완비화 (환론)	1052	완비화 687	00M9	algebra-section-completion
+cotangent complex	코탄젠트 복합체	노트 변형이론과 여접 복합체 「여접 복합체」	84	코탄젠트 복합체 74	08PN	cotangent-definition-cotangent-complex-ring-map
+Dedekind domain	데데킨트 정역	위키 데데킨트 정역	59	데데킨트 정역 51	034W	algebra-definition-dedekind-domain
+depth	깊이	수학회	170	깊이 141	00LI	algebra-definition-depth
+derivation	미분	수학회	126	미분 102, 도함 3	00RN	algebra-definition-derivation
+discrete valuation ring	이산 값매김환	위키 이산 값매김환	549	이산 값매김환 434	00IE	algebra-definition-value-group
+divided power structure	분할멱 구조	위키 분할 거듭제곱 환 「분할 거듭제곱 구조」	119	분할멱 구조 91	07GL	dpa-definition-divided-powers
+domain	정역	위키 정역	914	정역 775	09FE	fields-definition-domain
+embedded associated prime	매장 연관 소 아이디얼	위키 연관 소 아이디얼	41	매장 37	02M5	algebra-definition-embedded-primes
+excellent	우수한	위키 탁월한 가환환 「탁월한」	95	우수 71, 훌륭 4	07QT	more-algebra-definition-excellent
+faithfully flat	충실히 평탄	위키 Fpqc 위상 「충실하게 평탄」	598	충실히 평탄 476	00HB	algebra-definition-flat
+finite locally free	유한 국소 자유	노트 준연접층 「국소 자유」	1122	유한 국소 자유 924	00NW	algebra-definition-locally-free
+finite presentation	유한 표시	노트 스킴 사상의 성질들 ; 수학회 「유한표현」	3328	유한 표시 2787	00F3	algebra-definition-finite-type
+finite ring map	유한 환 사상 ; 유한 환 준동형	no place found	83	유한 환 사상 45, 유한 환 준동형 18	0563	algebra-definition-finite-ring-map
+finite type	유한형	노트 스킴 사상의 성질들	4969	유한형 4271	00F3	algebra-definition-finite-type
+flat	평탄	노트 평탄사상	6868	평탄 5707	00HB	algebra-definition-flat
+fraction field	분수체	위키 분수체	703	분수체 552	09FJ	fields-example-quotient-field
+free module	자유 가군	위키 자유 가군	299	자유 가군 210	01D9	more-algebra-definition-simple-functors
+Galois extension	갈루아 확대	노트 갈루아 확장	85	갈루아 확대 78	09I0	fields-definition-galois
+going down	하강 성질	no place found	102	하강 성질 39, 하강 정리 18	00HV	algebra-definition-going-up-down
+going up	상승 성질	no place found	51	상승 성질 30, 상승 정리 8	00HV	algebra-definition-going-up-down
+Gorenstein	Gorenstein	위키 고런스틴 환 「고런스틴」	280	Gorenstein 241	0AWW	duality-definition-gorenstein
+G-ring	G-환	no place found	151	G-환 126	07GH	more-algebra-definition-G-ring
+height	높이	수학회	120	높이 98	00KF	algebra-definition-height
+henselian	헨젤	위키 헨젤 환	415	헨젤 345	04GF	algebra-definition-henselian
+henselization	헨젤화	위키 헨젤 환	193	헨젤화 145	04GQ	algebra-definition-henselization
+injective module	단사 가군	수학회	49	단사 가군 36	0A5R	more-algebra-section-injective-dimension
+integral closure	정수적 폐포	위키 정수적 원소	373	정수적 폐포 320	00GP	algebra-definition-integral-closure
+integrally closed	정수적으로 닫힌	수학회	68	정수적으로 닫 59	00GP	algebra-definition-integral-closure
+integral ring map	정수적（환 사상）	위키 정수적 원소	642	정수적 531	00GI	algebra-definition-integral-ring-map
+Jacobson	Jacobson	위키 가군의 근기 「제이컵슨」	328	Jacobson 275	01P2	properties-definition-jacobson
+Japanese	Japanese	no place found	53	Japanese 49	032F	algebra-definition-N
+Koszul complex	Koszul 복합체	위키 코쥘 복합체 「코쥘 복합체」	142	Koszul 복합체 106	062K	modules-definition-koszul
+Krull dimension	크룰 차원	위키 크룰 차원	27	크룰 차원 20	00KE	algebra-definition-Krull
+length	길이	수학회	535	길이 444	02LY	algebra-definition-length
+localization	국소화	수학회	1257	국소화 986	00CO	algebra-definition-localization
+local ring	국소환	수학회	2491	국소환 2094	07BI	algebra-definition-local-ring
+Mittag-Leffler	Mittag-Leffler	no place found	221	Mittag 190	0595	algebra-definition-ML-system
+module of differentials	미분 가군	노트 미분	217	미분 114, 미분 가군 71	07BK	algebra-definition-differentials
+multiplicative subset	곱셈적 부분집합	no place found	166	곱셈적 부분집합 114, 곱셈적 집합 13, 곱셈 부분집합 7	00CN	algebra-definition-multiplicative-subset
+Nagata	Nagata	위키 정수적 원소 「나가타」	247	Nagata 224	033S	properties-definition-nagata
+naive cotangent complex	소박한 코탄젠트 복합체	노트 변형이론과 여접 복합체 「여접 복합체」	156	소박한 코탄젠트 복합체 110	07BN	algebra-definition-naive-cotangent-complex
+Noetherian	뇌터	노트 기본 개념들	3805	뇌터 3362, Noether 1	00FM	algebra-section-Noetherian
+normal domain	정규 정역	노트 정수적 확장	170	정규 정역 135	0309	algebra-definition-domain-normal
+perfect field	완전체	수학회	26	완전체 21	030Y	algebra-definition-perfect
+prime ideal	소 아이디얼	수학회	638	소 아이디얼 554	00DY	algebra-section-spectrum-ring
+principal ideal domain	주 아이디얼 정역（PID）	수학회	42	주 아이디얼 정역 23, PID 14	034U	algebra-definition-PID
+projective module	사영 가군	위키 사영 가군	134	사영 가군 104	05CE	algebra-definition-projective
+purely inseparable	순수 비분리	노트 분리가능확대체	292	순수 비분리 244	09HE	fields-definition-purely-inseparable
+quasi-regular sequence	준정칙열	no place found	68	준정칙열 54	061P	algebra-definition-quasi-regular-sequence
+ramification index	분기지수	수학회 「분기, 분지」	58	분기지수 49	09E4	more-algebra-definition-extension-discrete-valuation-rings
+reduced ring	축약환	위키 축소환 「축소환」	38	축약환 33, 축약 5	00GV	algebra-definition-ring-normal
+Rees algebra	Rees 대수	노트 평탄성과 국소화	31	Rees 대수 21	052Q	algebra-definition-blow-up
+regular local ring	정칙 국소환	위키 정칙 국소환	206	정칙 국소환 173	00KU	algebra-definition-regular-local
+regular sequence	정칙열	위키 매개계	356	정칙열 291, 정칙 수열 2	00LF	algebra-definition-regular-sequence
+residue field	잉여체	위키 연접층	870	잉여체 690	07BI	algebra-definition-local-ring
+separable	분리 ; 분리 가능	수학회 「분리가능한」	905	분리 579, 분리 가능 181	09H1	fields-definition-separable
+skew field	나눗셈환	위키 나눗셈환	36	나눗셈환 32	0740	brauer-definition-skew-field
+spectrum	스펙트럼	수학회	770	스펙트럼 595	00DZ	algebra-definition-spectrum-ring
+standard open	표준 열린집합	no place found	196	표준 열린집합 137, 표준 열린 10	00E1	algebra-definition-Zariski-topology
+strict henselization	엄밀 헨젤화	no place found	194	엄밀 헨젤화 142	04GQ	algebra-definition-henselization
+support	지지집합	수학회	816	지지집합 614, 지지 43	00L1	algebra-definition-support-module
+system of parameters	매개변수계	위키 매개계 「매개계」	71	매개변수계 64	00KU	algebra-definition-regular-local
+torsion free	꼬임이 없는	수학회 「꼬임없는」	163	꼬임이 없 102, 꼬임 없 27	0AVR	divisors-definition-torsion
+transcendence degree	초월차수	위키 체의 확대	105	초월차수 83	030G	fields-definition-transcendence-degree
+uniformizer	균등화원	위키 이산 값매김환	110	균등화원 88, 균일화 1	09DZ	algebra-definition-uniformizer
+unique factorization domain	UFD ; 유일 인수분해 정역	수학회 「유일 인수분해 정역」	84	UFD 40, 유일 인수분해 정역 24	034S	algebra-definition-UFD
+universally catenary	보편적으로 카테너리	no place found	164	보편적으로 카테너리 104	00NL	algebra-definition-universally-catenary
+valuation ring	값매김환	위키 값매김환	314	값매김환 242	00I9	algebra-definition-valuation-ring
+weakly associated prime	약연관 소 아이디얼	no place found	37	약연관 소 아이디얼 30	0547	algebra-definition-weakly-associated
+weakly étale	약 에탈	no place found	150	약 에탈 129	092B	more-algebra-definition-weakly-etale
+abelian category	아벨 범주	수학회	650	아벨 범주 580	0109	homology-definition-abelian-category
+acyclic	비순환	노트 층 코호몰로지	392	비순환 335	010Z	homology-definition-quasi-isomorphism
+classical generator	고전적 생성자	no place found	20	고전적 생성자 19	09SJ	derived-definition-generators
+cokernel	여핵	수학회	571	여핵 440	0106	homology-definition-kernel
+compact object	콤팩트 대상	위키 분해계	129	콤팩트 대상 101	07LS	derived-definition-compact-object
+complex	복합체	수학회	7101	복합체 5550	010V	homology-section-complexes
+cone	원뿔	수학회	273	원뿔 195, 뿔 7	014E	derived-definition-cone
+coskeleton	쌍대뼈대	위키 범주의 동치 「뼈대」	20	쌍대뼈대 18	0AMA	simplicial-section-coskeleton
+derived category	유도 범주	위키 유도 범주	2257	유도 범주 1615	05RU	derived-definition-unbounded-derived-category
+derived functor	유도 함자	위키 유도 함자	272	유도 함자 198	0157	derived-definition-derived-functor
+derived tensor product	유도 텐서곱	위키 호몰로지 대수학	105	유도 텐서곱 78	06YH	cohomology-definition-derived-tor
+differential graded algebra	미분 등급 대수	위키 미분 등급 대수	320	미분 등급 대수 270	061V	dga-definition-dga
+differential graded module	미분 등급 가군	no place found	106	미분 등급 가군 79	09JI	dga-definition-dgm
+distinguished triangle	완전 삼각형	no place found	1112	완전 삼각형 797	09K8	dga-definition-distinguished-triangle
+double complex	이중 복합체	위키 순환 호몰로지	237	이중 복합체 160	012Y	homology-definition-double-complex
+dualizing complex	쌍대화 복합체	위키 고런스틴 환	686	쌍대화 복합체 562	0A87	duality-definition-dualizing-scheme
+enough injectives	충분한 단사 대상	위키 호몰로지 대수학	114	충분한 단사 대상 59, 단사 대상 38, 충분히 많은 단사 7	0138	homology-definition-enough-injectives
+exact couple	완전쌍	위키 스펙트럼 열	19	완전쌍 15	011Q	homology-definition-exact-couple
+filtration	여과	위키 여과 (수학)	469	여과 337, 필트레이션 22	0121	homology-definition-filtered
+finite tor dimension	유한 Tor 차원	no place found	153	유한 Tor 차원 115, Tor 차원 9, Tor-차원 2	08CG	cohomology-definition-tor-amplitude
+homotopy colimit	호모토피 여극한	no place found	40	호모토피 여극한 28	090Z	derived-definition-derived-colimit
+homotopy equivalence	호모토피 동치	위키 설리번 대수	100	호모토피 동치 80	010X	homology-definition-homotopy-equivalent
+injective hull	단사 포락	위키 덮개 (대수학) 「단사 껍질」	81	단사 포락 70	08Y2	dualizing-definition-injective-hull
+injective resolution	단사 분해	위키 유도 함자	174	단사 분해 135	013I	derived-definition-injective-resolution
+kernel	핵	수학회	1682	핵 1332	0106	homology-definition-kernel
+K-flat	K-평탄	no place found	328	K-평탄 269, -평탄 1	06Y9	cohomology-definition-K-flat
+K-injective	K-단사	no place found	386	K-단사 309	070H	derived-definition-K-injective
+local cohomology	국소 코호몰로지	위키 사토 초함수	234	국소 코호몰로지 167	0DWP	local-cohomology-section-introduction
+perfect complex	완전 복합체 ; 완전 대상	no place found	711	완전 대상 332, 완전 복합체 243	08CM	cohomology-definition-perfect
+pseudo-coherent	유사연접	no place found	669	유사연접 571	08CB	cohomology-definition-pseudo-coherent
+quasi-isomorphism	유사동형 ; 유사동형사상	위키 유도 범주	907	유사동형 414, 유사동형사상 287, 준동형 1	010Z	homology-definition-quasi-isomorphism
+Serre subcategory	Serre 부분범주	위키 연접층 「세르 부분 범주」	221	Serre 부분범주 182	02MO	homology-definition-serre-subcategory
+shift	이동	수학회	155	이동 119	09MG	homology-definition-graded-shift
+short exact sequence	짧은 완전열	위키 완전열	2008	짧은 완전열 1316	010E	homology-definition-exact
+simplicial object	단체 대상	위키 단체 범주	360	단체 대상 301	016A	simplicial-definition-simplicial-object
+snake lemma	뱀 보조정리	위키 호몰로지 대수학	83	뱀 보조정리 49	010H	homology-lemma-snake
+spectral sequence	스펙트럼 열	위키 스펙트럼 열	809	스펙트럼 열 609	011N	homology-definition-spectral-sequence
+split	분할	수학회	511	분할 339, 분열 2	010F	homology-definition-ses-split
+tor amplitude	Tor 진폭	no place found	294	Tor 진폭 232, 진폭 25	08CG	cohomology-definition-tor-amplitude
+total complex	전체 복합체	위키 순환 호몰로지	88	전체 복합체 61	012Z	homology-definition-associated-simple-complex
+triangulated category	삼각 범주	위키 삼각 분할 범주 「삼각 분할 범주」	400	삼각 범주 332	0145	derived-definition-triangulated-category
+truncation	절단	no place found	122	절단 84	0118	homology-section-truncations
+abelian variety	아벨 다양체	수학회	46	아벨 다양체 36	03RO	groupoids-definition-abelian-variety
+affine morphism	아핀 사상	위키 아핀 사상	317	아핀 사상 152, 아핀 120	01S6	morphisms-definition-affine
+affine scheme	아핀 스킴	위키 환의 스펙트럼	1629	아핀 스킴 1391	01HW	schemes-definition-affine-scheme
+ample	풍부한	노트 선형계	551	풍부 460	01PS	properties-definition-ample
+big site	큰 사이트	no place found	343	큰 300	020T	topologies-definition-big-small-Zariski
+birational	쌍유리	위키 쌍유리 불변량	133	쌍유리 124	01RO	morphisms-definition-birational
+blowing up	블로업	위키 부풀리기 「부풀리기」	1023	블로업 816	01OG	divisors-definition-blow-up
+Chow group	Chow 군	위키 저우 군 「저우 군」	92	Chow 군 79	02RW	chow-definition-rational-equivalence
+closed immersion	닫힌 몰입	위키 닫힌 몰입	1740	닫힌 몰입 1369	0ANP	formal-spaces-definition-closed-immersion
+closed subscheme	닫힌 부분스킴	위키 스킴 (수학)	1641	닫힌 부분스킴 1308	01IO	schemes-definition-immersion
+coherent sheaf	연접층	수학회	540	연접층 282, 연접 가군 148, 연접 18	01BV	modules-definition-coherent
+conormal sheaf	여법선층	위키 연접층 「여법층」	135	여법선층 96	01R2	morphisms-definition-conormal-sheaf
+curve	곡선	수학회	910	곡선 790	0A23	varieties-definition-curve
+cycle	사이클	수학회	467	사이클 368, 순환 3	02QR	chow-definition-cycles
+different	different	no place found	395	different 74, 상이 14	0BW4	discriminant-definition-different
+dominant	우세	위키 유리 사상	201	우세 178, 지배적 2	01RJ	morphisms-definition-dominant
+effective Cartier divisor	유효 Cartier 인자	노트 인자와 선형계 「카르티에 인자」	591	유효 Cartier 인자 442, 유효 36	01WR	divisors-definition-effective-Cartier-divisor
+equivalence relation	동치관계	수학회	285	동치관계 219, 동치 관계 1	022P	groupoids-definition-equivalence-relation
+étale	에탈	위키 에탈 기본군	7617	에탈 6219	00U1	algebra-definition-etale
+étale neighbourhood	에탈 근방	위키 에탈 위치	491	에탈 근방 375	03PO	etale-cohomology-definition-geometric-point
+exceptional divisor	예외 인자	위키 부풀리기	94	예외 인자 63	01OG	divisors-definition-blow-up
+fibre	섬유	수학회 「파이버, 올」	3650	섬유 2947, 올 18, 파이버 2	01K0	schemes-definition-fibre
+first Chern class	제1 천 특성류	위키 저우 군 「천 특성류」	23	제1 천 특성류 19, 천 특성류 4	0FDW	chow-definition-first-chern-class
+flattening stratification	평탄화 층화	no place found	14	평탄화 층화 13	05P7	flat-definition-flattening-stratification
+formally smooth	형식적으로 매끄러운	위키 매끄러운 사상	418	형식적으로 매끄 345	02H0	more-morphisms-definition-formally-smooth
+fppf covering	fppf 덮개	위키 Fpqc 위상	321	fppf 덮개 269, 덮개 2	021M	topologies-definition-fppf-covering
+fpqc covering	fpqc 덮개	위키 Fpqc 위상	358	fpqc 덮개 304, 덮개 4	03NW	etale-cohomology-definition-fpqc-covering
+function field	함수체	위키 대역체	111	함수체 94	01RW	morphisms-definition-function-field
+genus	종수	수학회	328	종수 286	0BY7	curves-definition-genus
+geometrically irreducible	기하적으로 기약	no place found	233	기하적으로 기약 193	0DMU	spaces-over-fields-definition-geometrically-irreducible
+geometric quotient	기하적 몫	no place found	4	기하적 몫 3	04AE	groupoids-quotients-definition-geometric
+groupoid scheme	준군 스킴	no place found	199	준군 스킴 165	0231	groupoids-definition-groupoid
+group scheme	군 스킴	위키 군 스킴	255	군 스킴 202	022S	groupoids-definition-group-scheme
+Hilbert polynomial	힐베르트 다항식 ; Hilbert 다항식	위키 힐베르트 다항식	60	Hilbert 다항식 48	09CA	algebra-definition-hilbert-polynomial
+immersion	몰입	수학회	3268	몰입 2624, 매장 3	01IO	schemes-definition-immersion
+infinitesimal	무한소	수학회	143	무한소 114	04EW	more-morphisms-section-thickenings
+integral scheme	정역 스킴	위키 정역	168	정역 스킴 148	01OK	properties-definition-integral
+intersection number	교차수	위키 교차수	25	교차수 17	0EDF	spaces-over-fields-definition-intersection-number
+intersect properly	고유하게 교차	no place found	53	고유하게 교차 46	0AZQ	intersection-definition-proper-intersection
+invertible sheaf	가역층	위키 가역층	674	가역층 343, 가역 가군 199, 가역 4	01CS	modules-definition-invertible
+local complete intersection	국소 완전 교차	노트 완전교차	319	국소 완전 교차 268	09Q3	dpa-definition-lci
+minimal model	극소 모형	위키 극소 모형 프로그램	45	극소 모형 37, 최소 모형 1	0C2V	models-definition-minimal-model
+node	마디점	수학회	65	마디점 37, 마디 13	0C1W	curves-definition-multicross
+normal bundle	법선 다발	수학회 「법다발」	14	법선 다발 11	0636	divisors-definition-normal-cone
+normal cone	법선뿔	수학회 「수직한 원뿔」	12	법선뿔 7	0636	divisors-definition-normal-cone
+normal crossings divisor	정규 교차 인자	no place found	36	정규 교차 인자 31	0BSF	etale-definition-normal-crossings
+normalization	정규화	수학회	411	정규화 337	035N	morphisms-definition-normalization
+open immersion	열린 몰입	위키 환 달린 공간	783	열린 몰입 628	01HE	schemes-definition-immersion-locally-ringed-spaces
+open subscheme	열린 부분스킴	위키 스킴 (수학)	830	열린 부분스킴 670	01IO	schemes-definition-immersion
+Picard group	Picard 군	위키 피카르 군 「피카르 군」	105	Picard 군 81	01CX	modules-definition-pic
+principal homogeneous space	주동차 공간	위키 아핀 공간	34	주동차 공간 24	049A	groupoids-definition-principal-homogeneous-space
+projective space	사영공간	수학회	99	사영공간 80	01NF	constructions-definition-projective-space
+proper	고유	위키 고유 사상	2873	고유 2291	0AM6	formal-spaces-definition-proper
+quasi-coherent	준연접	위키 준연접층	3519	준연접 2888	07IS	crystalline-definition-modules
+quasi-finite	준유한	노트 스킴 사상의 성질들	1222	준유한 1035	00PL	algebra-definition-quasi-finite
+quasi-projective	준사영	노트 값매김환	87	준사영 73	01VW	morphisms-definition-quasi-projective
+quasi-separated	준분리	위키 분리 사상	1691	준분리 1450	0AJ7	formal-spaces-definition-separated
+rationally equivalent	유리 동치	노트 저우 군	63	유리 동치 47, 유리적으로 동치 2	02RW	chow-definition-rational-equivalence
+rational map	유리 사상	위키 유리 사상	66	유리 사상 62	01RS	morphisms-definition-rational-map
+regular immersion	정칙 몰입	no place found	140	정칙 몰입 108	063J	divisors-definition-regular-immersion
+relative dimension	상대 차원	위키 매끄러운 사상	509	상대 차원 432	0DRL	stacks-geometry-definition-relative-dimension-for-stacks
+relative dualizing complex	상대 쌍대화 복합체	no place found	100	상대 쌍대화 복합체 85	0E2T	duality-definition-relative-dualizing-complex
+resolution of singularities	특이점 해소	위키 원환 다양체	29	특이점 해소 26	0BGK	resolve-definition-resolution
+scheme	스킴	위키 스킴 (수학)	19289	스킴 16740	01IJ	schemes-definition-scheme
+scheme theoretic image	스킴론적 상	no place found	272	스킴론적 상 208	01R7	morphisms-definition-scheme-theoretic-image
+semistable reduction	반안정 축약	no place found	54	반안정 축약 45	0CDH	models-definition-semistable
+separated	분리	위키 분리 사상	1905	분리 1597	01KK	schemes-definition-separated
+smooth	매끄러운	노트 매끄러운 사상과 에탈 사상	3759	매끄러 2115, 매끄럽 1011, 평활 1	00T2	algebra-definition-smooth
+Stein factorization	Stein 분해	no place found	44	Stein 분해 23	03GX	more-morphisms-section-stein-factorization
+strict transform	엄밀 변환	no place found	251	엄밀 변환 187	080D	divisors-definition-strict-transform
+syntomic	신토믹	위키 스킴 (수학)	484	신토믹 410	00SL	algebra-definition-lci
+thickening	비후화	no place found	838	비후화 698	04EX	more-morphisms-definition-thickening
+trace map	대각합 사상	위키 대수적 K이론	112	대각합 사상 81	0AWG	duality-section-trace
+universal homeomorphism	보편 위상동형사상	no place found	238	보편 위상동형사상 134, 보편 위상동형 61	04DD	morphisms-definition-universal-homeomorphism
+universally closed	보편 닫힌	노트 값매김환	395	보편 닫힌 185, 보편적으로 닫 103, 보편 닫 34	01KB	schemes-definition-universally-closed
+universally injective	보편 단사	위키 대각 사상	365	보편 단사 286	01S3	morphisms-definition-universally-injective
+unramified	비분기	노트 매끄러운 사상과 에탈 사상	939	비분기 811	00UT	algebra-definition-unramified
+valuative criterion	값매김 판정법	no place found	208	값매김 판정법 166	01KA	schemes-section-valuative-criterion-universal-closedness
+variety	다양체	수학회	986	다양체 785	03RE	etale-cohomology-definition-variety
+vector bundle	벡터 다발	위키 안정 벡터 다발 ; 수학회 「벡터속」	97	벡터 다발 73	01M2	constructions-definition-vector-bundle
+very ample	매우 풍부한	위키 풍부한 가역층	57	매우 풍부 49	01VM	morphisms-definition-very-ample
+Weil divisor	Weil 인자	위키 인자 (대수기하학) 「베유 인자」	86	Weil 인자 67	0BE2	divisors-definition-Weil-divisor
+{\v C}ech complex	체흐 복합체	노트 층 코호몰로지	236	체흐 복합체 168	01ED	cohomology-section-cech
+cohomology with compact support	콤팩트 지지 코호몰로지	위키 에탈 코호몰로지	28	콤팩트 지지 코호몰로지 17, 콤팩트 지지 5	0GJZ	more-etale-definition-cohomology-compact-support
+constructible sheaf	구성가능 층	위키 에탈 코호몰로지 「구성 가능한 층」	163	구성 가능 100, 구성가능 층 46	03RW	etale-cohomology-definition-constructible
+crystal	크리스털	위키 결정 코호몰로지	62	크리스털 55	07IS	crystalline-definition-modules
+crystalline site	크리스탈린 사이트	위키 결정 코호몰로지 「결정 위치」	27	크리스탈린 사이트 22	07IG	crystalline-definition-crystalline-site
+cycle class	사이클류	위키 저우 군 「순환류」	39	사이클류 29	0FHA	weil-section-axioms
+de Rham complex	드람 복합체	위키 결정 코호몰로지	82	드람 복합체 57	0FKQ	modules-definition-de-rham-complex-morphism-ringed-spaces
+étale cohomology	에탈 코호몰로지	위키 모티브 (수학)	350	에탈 코호몰로지 264	03N2	etale-cohomology-section-introduction
+finite locally constant	유한 국소 상수	no place found	44	유한 국소 상수 40	03RU	etale-cohomology-definition-finite-locally-constant
+Fourier-Mukai functor	Fourier--Mukai 함자	no place found	36	Fourier 31	0FYQ	equiv-definition-fourier-mukai-functor
+Frobenius	프로베니우스	위키 프로베니우스 사상	110	프로베니우스 82	03SM	varieties-definition-absolute-frobenius
+fundamental group	기본군	수학회	79	기본군 68	0BNC	pione-definition-fundamental-group
+Galois category	갈루아 범주	no place found	17	갈루아 범주 17	0BMY	pione-definition-galois-category
+Galois cohomology	갈루아 코호몰로지	위키 갈루아 코호몰로지	12	갈루아 코호몰로지 10	0A2M	etale-cohomology-section-galois-cohomology
+geometric point	기하점	위키 에탈 기본군	434	기하점 375	03PO	etale-cohomology-definition-geometric-point
+Hodge filtration	Hodge 여과	위키 호지 구조	6	Hodge 여과 4	0FM8	derham-definition-hodge-filtration
+Künneth formula	Künneth 공식	위키 퀴네트 정리 「퀴네트 정리」	38	Künneth 28	0F13	etale-cohomology-section-kunneth
+L-function	L-함수	위키 하세-베유 제타 함수	2	함수 2	03UU	trace-section-L-function
+lisse sheaf	lisse 층	no place found	19	lisse 17	03UM	trace-definition-l-adic-sheaf
+locally acyclic	국소 비순환	no place found	15	국소 비순환 14	0GJP	etale-cohomology-definition-locally-acyclic
+pro-étale	pro-에탈	no place found	161	pro-에탈 126, 프로에탈 9	0966	proetale-section-introduction
+proper base change	고유 밑변환	no place found	64	고유 밑변환 52	095T	etale-cohomology-theorem-proper-base-change
+trace formula	대각합 공식	no place found	43	대각합 공식 32	03SJ	trace-section-trace-formula
+w-contractible	w-수축 가능	no place found	25	w-수축 가능 23	0981	proetale-definition-w-contractible
+Weil cohomology theory	Weil 코호몰로지 이론	no place found	73	Weil 코호몰로지 이론 62	0FI2	weil-definition-weil-cohomology-theory
+adic	adic	no place found	284	adic 245, 진 5	0GBR	formal-spaces-definition-adic-homomorphism
+algebraic space	대수공간	위키 스택 (수학) 「대수적 공간」	6740	대수공간 5998	025Y	spaces-definition-algebraic-space
+algebraic stack	대수 스택	위키 대수 곡선의 모듈라이 공간	1661	대수 스택 1464	072R	stacks-introduction-definition-algebraic-stack
+algebraization	대수화	no place found	125	대수화 95	0EI6	algebraization-section-introduction
+categorical moduli space	범주적 모듈라이 공간	no place found	32	범주적 모듈라이 공간 30	0DUG	stacks-more-morphisms-definition-categorical-quotient
+coarse quotient	거친 몫	위키 모듈라이 공간 「거친 모듈라이 공간」	4	거친 몫 4	04A2	groupoids-quotients-definition-coarse
+decent	양호한	our own	497	양호 429	03I8	decent-spaces-definition-very-reasonable
+deformation	변형	수학회	626	변형 491	08KX	defos-section-introduction
+Deligne-Mumford stack	Deligne--Mumford 스택	위키 스택 (수학) 「들리뉴-멈퍼드 스택」	83	Deligne 65	03YO	algebraic-definition-deligne-mumford
+diagonal	대각사상	위키 대각 사상	643	대각사상 410, 대각 103	01KK	schemes-definition-separated
+formal algebraic space	형식 대수공간	no place found	533	형식 대수공간 483	0AIM	formal-spaces-definition-formal-algebraic-space
+formal modification	형식 수정	no place found	47	형식 수정 30	0GDK	restricted-definition-formal-modification
+formal scheme	형식 스킴	위키 형식적 스킴 「형식적 스킴」	62	형식 스킴 50	0AHY	formal-spaces-section-formal-schemes-EGA
+Hilbert functor	Hilbert 함자	위키 힐베르트 스킴 「힐베르트 스킴」	9	Hilbert 함자 7	0CZY	quot-situation-hilb
+ideal of definition	정의 아이디얼	no place found	272	정의 아이디얼 227	07E8	more-algebra-definition-topological-ring
+inertia	관성	수학회	104	관성 75	04Z2	categories-section-inertia
+limit preserving	극한을 보존하는	no place found	207	극한을 보존 153, 극한 보존 22	07XL	artin-definition-limit-preserving
+moduli stack	모듈라이 스택	위키 대수 곡선의 모듈라이 공간	45	모듈라이 스택 26	0E77	moduli-curves-definition-deligne-mumford
+obstruction	장애	노트 변형이론과 여접 복합체	147	장애 110, 방해 1	07YG	artin-definition-obstruction-theory
+openness of versality	versal성의 열린성	no place found	59	versal성의 열린성 48, 열린성 4	07XQ	artin-definition-openness-versality
+open subspace	열린 부분공간	위키 마이어-피토리스 열	520	열린 부분공간 411	02YU	spaces-definition-immersion
+Picard functor	Picard 함자	위키 피카르 군 「피카르 스킴」	18	Picard 함자 15	0B9L	pic-definition-picard-functor
+presentation	표시	수학회	3977	표시 3252, 제시 2	04TI	algebraic-definition-presentation
+prorepresentable	pro-표현 가능	no place found	82	pro-표현 가능 68, 프로표현 가능 2	06GX	formal-defos-definition-prorepresentable
+Quot functor	Quot 함자	no place found	15	Quot 함자 13	09TR	quot-situation-quot
+quotient stack	몫 스택	no place found	158	몫 스택 113	044Q	spaces-groupoids-definition-quotient-stack
+representable by algebraic spaces	대수공간으로 표현 가능	no place found	598	대수공간으로 표현 461, 대수공간들로 표현 22	02ZW	algebraic-definition-representable-by-algebraic-spaces
+residual gerbe	잔여 제르브	no place found	58	잔여 제르브 50	06MU	stacks-properties-definition-residual-gerbe
+rig-étale	rig-에탈	no place found	100	rig-에탈 87	0AQM	restricted-definition-rig-etale
+stabilizer	안정자	수학회	86	안정자 64	0236	groupoids-definition-stabilizer-groupoid
+stable curve	안정 곡선	위키 안정 곡선	25	안정 곡선 23	0E75	moduli-curves-definition-stable
+tangent space	접공간	수학회	141	접공간 112	06IG	formal-defos-definition-tangent-space
+topologically nilpotent	위상적으로 멱영	no place found	52	위상적으로 멱영 36, 위상적 멱영 4	0AMV	formal-spaces-definition-weakly-admissible
+versal	versal	no place found	216	versal 187	0CXJ	artin-definition-versal-formal-object

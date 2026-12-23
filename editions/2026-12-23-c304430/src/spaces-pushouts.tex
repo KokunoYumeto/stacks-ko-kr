@@ -1,0 +1,3450 @@
+% Generated mechanically from frozen input canon/ko-kr/integration-20260908-r10-p03-register/inputs/p10/ko/spaces-pushouts.tex.
+% Do not edit this generated file; edit the bound locale source instead.
+
+% OK, start here.
+%
+
+\setcounter{chapter}{80}
+\chapter{대수공간의 밀어내기}
+
+
+
+\phantomsection
+\label{spaces-pushouts-section-phantom}
+
+
+\section{서론}
+\label{spaces-pushouts-section-introduction}
+
+\noindent
+이 장의 목적은 대수공간의 범주에서 밀어내기를 논의하는 것이다.
+이는 여러 가지 서로 다른 가정 아래 수행할 수 있다.
+\cite{Temkin-Tyomkin}에는 상당히 일반적인 밀어내기 구성이 주어져 있다.
+한 사상은 아핀이고 다른 사상은 닫힌 몰입인 경우이다.
+절 \ref{spaces-pushouts-section-pushouts}에서는 그중 한 사상은 아핀이고
+다른 사상은 비후화라고 가정하는 특수한 경우를 논의한다.
+이는 변형 이론에서 자주 나타나는 상황이다.
+
+\medskip\noindent
+절 \ref{spaces-pushouts-section-formal-glueing}과
+\ref{spaces-pushouts-section-formal-glueing-spaces}에서는 다음 도식을 논의한다.
+$$
+\xymatrix{
+f^{-1}(X \setminus Z) \ar[r] \ar[d] & Y \ar[d]^f \\
+X \setminus Z \ar[r] & X
+}
+$$
+여기서 $f$는 대수공간의 준콤팩트 준분리 사상이고,
+$Z \to X$는 유한 표시인 닫힌 몰입이며,
+사상 $f^{-1}(Z) \to Z$는 동형이고,
+$f$는 $f^{-1}(Z)$를 따라 평탄하다. 이 상황에서
+절 \ref{spaces-pushouts-section-formal-glueing}에서는 $X \setminus Z$와 $Y$ 위의
+준연접 가군을 접합하여 $X$ 위의 준연접 가군을 얻고,
+절 \ref{spaces-pushouts-section-formal-glueing-spaces}에서는
+$X \setminus Z$와 $Y$ 위의 대수공간을 접합하여
+$X$ 위의 대수공간을 얻는다.
+
+\medskip\noindent
+절 \ref{spaces-pushouts-section-coequalizer-glue}에서는
+뇌터 대수공간의 고유 쌍유리 사상이 어떤 의미에서
+대수공간의 쌍대등화자 도식을 낳는 방식을 논의한다.
+
+\medskip\noindent
+절 \ref{spaces-pushouts-section-compactifications}에서는
+절 \ref{spaces-pushouts-section-elementary-dsitnguished-squares}의
+기본 구별 정사각형 구성을 사용하여, 대수공간의 맥락에서
+Nagata의 콤팩트화 정리를 증명한다.
+
+
+
+
+
+
+\section{관례}
+\label{spaces-pushouts-section-conventions}
+
+\noindent
+모든 스킴은 큰 fppf 사이트 $\Sch_{fppf}$ 안에 들어 있다고 항상 가정한다.
+또한 고려하는 모든 환 $A$는 $\Spec(A)$가 이 큰 사이트의
+한 대상과 동형이라는 성질을 가진다.
+
+\medskip\noindent
+$S$를 스킴이라 하고 $X$를 $S$ 위의 대수공간이라 하자.
+이 장과 다음 장들에서는 $S$ 위 대수공간의 범주에서 취한
+$X$와 자기 자신의 곱을 $X \times X$ 대신 $X \times_S X$로 쓴다.
+
+
+
+
+\section{대수공간의 여극한}
+\label{spaces-pushouts-section-pushouts-generalities}
+
+\noindent
+대수공간의 여극한을 간단히 논의한다. $S$를 스킴이라 하자.
+$\mathcal{I} \to (\Sch/S)_{fppf}$, $i \mapsto X_i$를 하나의
+도식이라 하자(『범주』의 절 \ref{categories-section-limits} 참조).
+각 $i$에 대해 $X_i$ 위의 에탈 스킴을 대상으로 하는 작은 에탈 사이트
+$X_{i, \etale}$를 생각할 수 있다. 『대수공간의 성질』의 절 \ref{spaces-properties-section-etale-site}을 참조하라.
+$\mathcal{I}$의 각 사상 $i \to j$에 대해 사상 $X_i \to X_j$가 있고,
+따라서 당김 함자
+$X_{j, \etale} \to X_{i, \etale}$가 있다.
+그러므로 $\mathcal{I}^{opp}$에서 범주들의 $2$-범주로 가는
+의사 함자를 얻는다. 다음으로 표기하자.
+$$
+\lim_i X_{i, \etale}
+$$
+이는 $2$-극한이다(향후 참조문헌을 여기에 삽입할 것).
+이를 구체적으로 말하면 무엇인가? 이 극한의 한 대상은
+$\mathcal{I}$ 위의 에탈 사상들의 계 $U_i \to X_i$로서,
+$\mathcal{I}$의 각 $i \to j$에 대해 도식
+$$
+\xymatrix{
+U_i \ar[r] \ar[d] & U_j \ar[d] \\
+X_i \ar[r] & X_j
+}
+$$
+이 카르테시안인 것이다. 대상 사이의 사상은 자명한 방식으로 정의한다.
+각 $i \to j$에 대해 합성 $X_i \to X_j \to T$가 $f_i$와 같은
+사상족 $f_i : X_i \to T$가 주어졌다고 하자.
+그러면 함자 $T_\etale \to \lim X_{i, \etale}$를 얻는다.
+이 표기를 사용하여 다음 보조정리를 서술할 수 있다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-colimit-agrees}
+$S$를 스킴이라 하자. 위와 같이
+$\mathcal{I} \to (\Sch/S)_{fppf}$, $i \mapsto X_i$를
+$S$ 위 스킴들의 도식이라 하자. 다음을 가정한다.
+\begin{enumerate}
+\item 스킴의 범주에서 $X = \colim X_i$가 존재한다.
+\item $\coprod X_i \to X$는 전사이다.
+\item $U \to X$가 에탈이고 $U_i = X_i \times_X U$이면,
+스킴의 범주에서 $U = \colim U_i$이다.
+\item $U_i \to X_i$가 분리인
+$\lim X_{i, \etale}$의 모든 대상 $(U_i \to X_i)$는
+함자 $X_\etale \to \lim X_{i, \etale}$의 본질적 상에 속한다.
+\end{enumerate}
+그러면 $S$ 위 대수공간의 범주에서도 $X = \colim X_i$이다.
+\end{lemma}
+
+\begin{proof}
+$Z$를 $S$ 위의 대수공간이라 하자. 각 $i \to j$에 대해
+합성 $X_i \to X_j \to Z$가 $f_i$와 같은
+사상족 $f_i : X_i \to Z$가 주어졌다고 하자.
+$X_i \to X \to Z$의 합성으로 $f_i$를 복원할 수 있는
+대수공간의 사상 $f : X \to Z$를 구성해야 한다.
+스킴에서 $Z$로 가는 전사 에탈 사상을 $W \to Z$라 하자.
+$W$가 아핀들의 서로소 합이라고 가정할 수 있고, 특히
+$W \to Z$가 분리라고 가정할 수 있다.
+각 $i$에 대해 $U_i = W \times_{Z, f_i} X_i$로 놓고
+사영을 $h_i : U_i \to W$로 표기하자.
+그러면 $U_i \to X_i$들은 $\lim X_{i, \etale}$의 한 대상을 이루고
+$U_i \to X_i$는 분리이다. 가정 (4)에 의해 에탈 사상
+$U \to X$와 (함자적인) 동형 $U_i = X_i \times_X U$를 찾을 수 있다.
+가정 (3)에 의해 합성 $U_i \to U \to W$가 $h_i$인 사상
+$h : U \to W$가 존재한다. $g : U \to Z$를 $h$와
+사상 $W \to Z$의 합성이라 하자. 증명을 끝내려면
+$g : U \to Z$가 사상 $X \to Z$로 강하함을 보여야 한다.
+이를 위해 사상
+$(h, h) : U \times_X U \to W \times_S W$를 생각하자.
+$U_i \times_{X_i} U_i \to U \times_X U$와 합성하면
+$W \times_Z W$를 통해 분해되는 $(h_i, h_i)$를 얻는다.
+(3)에 의해 $U \times_X U$가 스킴 $U_i \times_{X_i} U_i$들의
+여극한이므로, $(h, h)$가 $W \times_Z W$를 통해 분해됨을 알 수 있다.
+따라서 두 합성 $U \times_X U \to U \to W \to Z$는 같다.
+각 $U_i \to X_i$가 전사이고 가정 (2)가 성립하므로
+$U \to X$도 전사이다. $Z$는 에탈 위상에 대한 층이므로,
+$g : U \to Z$가 원하는 $f : X \to Z$로 강하한다고 결론내린다.
+\end{proof}
+
+
+
+
+
+\noindent
+쌍대뿔이 여극한인지 여부는 쌍대뿔 위에서 (fpqc) 국소적으로
+확인할 수 있다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-fpqc-local}
+$S$를 스킴이라 하고 $B$를 $S$ 위의 대수공간이라 하자.
+$\mathcal{I} \to (\Sch/S)_{fppf}$, $i \mapsto X_i$를
+$B$ 위 대수공간들의 도식이라 하자.
+$(X, X_i \to X)$를 $B$ 위 대수공간의 범주에서 이 도식의
+쌍대뿔이라 하자(『범주』의 주 \ref{categories-remark-cones-and-cocones}).
+다음을 만족하는 fpqc 덮개 $\{U_a \to X\}_{a \in A}$가 존재한다고 하자.
+\begin{enumerate}
+\item 모든 $a \in A$에 대해 $B$ 위 대수공간의 범주에서
+$U_a = \colim X_i \times_X U_a$이다.
+\item 모든 $a, b \in A$에 대해 $B$ 위 대수공간의 범주에서
+$U_a \times_X U_b = \colim X_i \times_X U_a \times_X U_b$이다.
+\end{enumerate}
+그러면 $B$ 위 대수공간의 범주에서 $X = \colim X_i$이다.
+\end{lemma}
+
+\begin{proof}
+실제로 $B$ 위의 대수공간 $Y$에 대해, $B$ 위의 사상 $X \to Y$를
+주는 것은 모든 $a, b \in A$에 대해 겹침 $U_a \times_X U_b$ 위에서
+서로 일치하는 사상 $U_a \to Y$들의 모음을 주는 것과 같다.
+『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-fpqc-universal-effective-epimorphisms}를
+참조하라.
+\end{proof}
+
+\noindent
+이제 보조정리 \ref{spaces-pushouts-lemma-colimit-agrees}와
+\ref{spaces-pushouts-lemma-pushout-fpqc-local}의 공통 부분 일반화를 찾는다.
+특히 이를 사용하면 여극한 구성을 모든 대수공간의 범주의
+한 부분범주로 환원할 수 있다.
+
+\medskip\noindent
+$S$를 스킴이라 하고 $B$를 $S$ 위의 대수공간이라 하자.
+$\mathcal{I}$를 지표 범주라 하고 $i \mapsto X_i$를
+$B$ 위 대수공간의 범주 안의 도식이라 하자.
+『범주』의 절 \ref{categories-section-limits}를 참조하라.
+각 $i$에 대해 $X_i$ 위의 에탈 대수공간을 대상으로 하는 작은 에탈 사이트
+$X_{i, spaces, \etale}$를 생각할 수 있다.
+『대수공간의 성질』의 절 \ref{spaces-properties-section-etale-site}을 참조하라.
+$\mathcal{I}$의 각 사상 $i \to j$에 대해 사상 $X_i \to X_j$가 있고,
+따라서 당김 함자
+$X_{j, spaces, \etale} \to X_{i, spaces, \etale}$가 있다.
+그러므로 $\mathcal{I}^{opp}$에서 범주들의 $2$-범주로 가는
+의사 함자를 얻는다. 다음으로 표기하자.
+$$
+\lim_i X_{i, spaces, \etale}
+$$
+이는 $2$-극한이다(향후 참조문헌을 여기에 삽입할 것).
+이를 구체적으로 말하면 무엇인가? 이 극한의 한 대상은
+$B$ 위 대수공간의 사상 범주 안의 도식
+$i \mapsto (U_i \to X_i)$로서, $\mathcal{I}$의 각 $i \to j$에 대해
+도식
+$$
+\xymatrix{
+U_i \ar[r] \ar[d] & U_j \ar[d] \\
+X_i \ar[r] & X_j
+}
+$$
+이 카르테시안인 것이다. 대상 사이의 사상은 자명한 방식으로 정의한다.
+각 $i \to j$에 대해 합성 $X_i \to X_j \to Z$가 $f_i$와 같은,
+$B$ 위 대수공간의 사상족 $f_i : X_i \to Z$가 주어졌다고 하자.
+그러면 함자
+$Z_{spaces, \etale} \to \lim X_{i, spaces, \etale}$를 얻는다.
+이 표기를 사용하여 다음 보조정리를 서술할 수 있다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-colimit-check-etale-locally}
+$S$를 스킴이라 하고 $B$를 $S$ 위의 대수공간이라 하자.
+$\mathcal{I} \to (\Sch/S)_{fppf}$, $i \mapsto X_i$를
+$B$ 위 대수공간들의 도식이라 하자.
+$(X, X_i \to X)$를 $B$ 위 대수공간의 범주에서 이 도식의
+쌍대뿔이라 하자(『범주』의 주 \ref{categories-remark-cones-and-cocones}). 다음을 가정한다.
+\begin{enumerate}
+\item $U$를 $U_i = X_i \times_X U$로 보내는 밑변환 함자
+$X_{spaces, \etale} \to \lim X_{i, spaces, \etale}$는 동치이다.
+\item 다음이 주어졌다고 하자.
+\begin{enumerate}
+\item $B'$는 아핀이고 $B$ 위에서 에탈이다.
+\item $Z$는 $B'$ 위의 아핀 스킴이다.
+\item $U \to X \times_B B'$는 대수공간의 에탈 사상이고
+$U$는 아핀이다.
+\item $f_i : U_i \to Z$는
+$i \mapsto U_i = U \times_X X_i$인 도식의 $B'$ 위 쌍대뿔이다.
+\end{enumerate}
+그러면 $f_i$가 합성 $U_i \to U \to Z$와 같게 되는
+$B'$ 위의 유일한 사상 $f : U \to Z$가 존재한다.
+\end{enumerate}
+그러면 모든 $B$ 위 대수공간의 범주에서 $X = \colim X_i$이다.
+\end{lemma}
+
+\begin{proof}
+이 문단에서는 $B$가 아핀 스킴인 경우로 환원한다.
+$B' \to B$를 대수공간의 에탈 사상이라 하자.
+$B$, $X_i$, $X$를 각각
+$B'$, $X_i \times_B B'$, $X \times_B B'$로 바꾸어도
+조건 (1)과 (2)가 보존됨을 관찰하라.
+$B_a$가 아핀인 에탈 덮개
+$\{B_a \to B\}_{a \in A}$를 택하자. 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-cover-by-union-affines}를 참조하라.
+$a \in A$에 대해 $X_a$, $X_{a, i}$로 $X$와 도식을
+$B_a$로 밑변환한 것을 표기하자. $a, b \in A$에 대해
+$X_{a, b}$, $X_{a, b, i}$로 $X$와 도식을
+$B_a \times_B B_b$로 밑변환한 것을 표기하자.
+보조정리 \ref{spaces-pushouts-lemma-pushout-fpqc-local}에 의해
+$X_a = \colim X_{a, i}$와
+$X_{a, b} = \colim X_{a, b, i}$임을 증명하면 충분하다.
+이로써 $B = B_a$인 경우(아핀 스킴) 또는
+$B = B_a \times_B B_b$인 경우(분리 스킴)로 환원된다.
+같은 논증을 한 번 더 반복하면 $B$가 아핀 스킴이라고 가정할 수 있다.
+여기서는 분리 스킴에서 아핀 열린집합들의 교집합이 아핀이라는
+사실을 사용한다.
+
+\medskip\noindent
+$B$가 아핀 스킴이라고 가정하자. $Z$를 $B$ 위의 대수공간이라 하자.
+다음 사상이 전단사임을 보여야 한다.
+$$
+\Mor_B(X, Z) \longrightarrow \lim \Mor_B(X_i, Z)
+$$
+
+\medskip\noindent
+단사성의 증명. $f, g : X \to Z$를 모든 $i$에 대해 합성
+$f_i, g_i : X_i \to Z$가 같은 사상들이라 하자.
+아핀 스킴 $Z'$와 에탈 사상 $Z' \to Z$를 택하자.
+『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-cover-by-union-affines}에 의해
+$Z$를 그러한 아핀들로 덮을 수 있음을 안다.
+$U = X \times_{f, Z} Z'$와 $U' = X \times_{g, Z} Z'$로 놓고,
+사영을 각각 $p : U \to X$와 $p' : U' \to X$로 표기하자.
+모든 $i$에 대해 $f_i = g_i$이므로 전이 사상들과 양립하게
+다음을 얻는다.
+$$
+U_i = X_i \times_{f_i, Z} Z' = X_i \times_{g_i, Z} Z' = U'_i
+$$
+(1)에 의해 $X$ 위 대수공간으로서 유일한 동형
+$\epsilon : U \to U'$가 존재한다. 즉,
+$p = p' \circ \epsilon$이고 이는 표시된 동일시들과 양립한다.
+$U_a$가 아핀인 에탈 덮개 $\{h_a : U_a \to U\}$를 택하자.
+(2)에 의해
+$f \circ p \circ h_a = g \circ p' \circ \epsilon \circ h_a =
+g \circ p \circ h_a$이다. $\{h_a : U_a \to U\}$가
+에탈 덮개이므로 $f \circ p = g \circ p$라고 결론내린다.
+이 방식으로 얻는 사상 $p : U \to X$들의 모음은
+에탈 덮개이므로 $f = g$라고 결론내린다.
+
+\medskip\noindent
+전사성의 증명. 증명의 첫 문단에 표시된 화살표의 우변의 원소를
+$f_i : X_i \to Z$라 하자.
+족 $f_{c, i} \in \lim_i \Mor_B(X_i \times_X U_c, Z)$가
+사상 $f_c : U_c \to Z$에서 오는 에탈 덮개
+$\{U_c \to X\}_{c \in C}$를 찾으면 충분하다.
+실제로 위에서 증명한 유일성에 의해 사상 $f_c$들은
+$U_c \times_X U_b$ 위에서 서로 일치하고, 따라서 강하하여
+원하는 사상 $f : X \to Z$를 준다.
+이 덮개를 찾기 위해 먼저 각 $Z_a$가 아핀인
+에탈 덮개 $\{g_a : Z_a \to Z\}_{a \in A}$를 택한다.
+그런 다음 $U_{a, i} = X_i \times_{f_i, Z} Z_a$로 놓는다.
+(1)에 의해 $X$ 위에서 에탈인 어떤 대수공간 $U_a$에 대해
+$U_{a, i} = X_i \times_X U_a$를 얻는다.
+이제 $U_{a, b}$가 아핀인 에탈 덮개
+$\{U_{a, b} \to U_a\}_{b \in B_a}$를 택하고 사상
+$$
+U_{a, b, i} = X_i \times_X U_{a, b} \to
+X_i \times_X U_a = X_i \times_{f_i, Z} Z_a \to Z_a
+$$
+을 생각하자. (2)에 의해 이 사상들과 양립하는 사상
+$f_{a, b} : U_{a, b} \to Z_a$를 얻는다.
+$C = \coprod_{a \in A} B_a$로 놓고, $b \in B_a$에 대응하는
+$c \in C$에 대해 $U_c = U_{a, b}$와
+$f_c = g_a \circ f_{a, b} : U_c \to Z$로 놓으면 결론이 따른다.
+\end{proof}
+
+\noindent
+이 아이디어를 사용하여 일반적인 경우를 분리 대수공간의 경우로
+환원하는 응용을 제시한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-colimit-separated-enough}
+$S$를 스킴이라 하고 $B$를 $S$ 위의 대수공간이라 하자.
+$\mathcal{I} \to (\Sch/S)_{fppf}$, $i \mapsto X_i$를
+$B$ 위 대수공간들의 도식이라 하자. 다음을 가정한다.
+\begin{enumerate}
+\item 각 $X_i$는 $B$ 위에서 분리이다.
+\item $B$ 위에서 분리인 대수공간의 범주에서
+$X = \colim X_i$가 존재한다.
+\item $\coprod X_i \to X$는 전사이다.
+\item $U \to X$가 대수공간의 에탈 분리 사상이고
+$U_i = X_i \times_X U$이면, $B$ 위에서 분리인 대수공간의
+범주에서 $U = \colim U_i$이다.
+\item $U_i \to X_i$가 분리인
+$\lim X_{i, spaces, \etale}$의 모든 대상 $(U_i \to X_i)$는,
+어떤 대수공간의 에탈 분리 사상 $U \to X$에 대해
+$U_i = X_i \times_X U$의 꼴이다.
+\end{enumerate}
+그러면 모든 $B$ 위 대수공간의 범주에서 $X = \colim X_i$이다.
+\end{lemma}
+
+\begin{proof}
+독자에게는 이 증명 대신 보조정리 \ref{spaces-pushouts-lemma-colimit-check-etale-locally}와 그 증명을 볼 것을 권한다.
+
+\medskip\noindent
+$Z$를 $B$ 위의 대수공간이라 하자. 각 $i \to j$에 대해
+합성 $X_i \to X_j \to Z$가 $f_i$와 같은
+사상족 $f_i : X_i \to Z$가 주어졌다고 하자.
+$X_i \to X \to Z$의 합성으로 $f_i$를 복원할 수 있는
+$B$ 위 대수공간의 사상 $f : X \to Z$를 구성해야 한다.
+스킴에서 $Z$로 가는 전사 에탈 사상을 $W \to Z$라 하자.
+$W$가 아핀들의 서로소 합이라고 가정할 수 있고,
+특히 $W \to Z$가 분리이며 $W$가 $B$ 위에서 분리라고 가정할 수 있다.
+각 $i$에 대해 $U_i = W \times_{Z, f_i} X_i$로 놓고
+사영을 $h_i : U_i \to W$로 표기하자.
+그러면 $U_i \to X_i$들은 $\lim X_{i, spaces, \etale}$의
+한 대상을 이루고 $U_i \to X_i$는 분리이다.
+가정 (5)에 의해 대수공간의 분리 에탈 사상 $U \to X$와
+(함자적인) 동형 $U_i = X_i \times_X U$를 찾을 수 있다.
+가정 (4)에 의해 합성 $U_i \to U \to W$가 $h_i$인
+$B$ 위의 사상 $h : U \to W$가 존재한다.
+$g : U \to Z$를 $h$와 사상 $W \to Z$의 합성이라 하자.
+증명을 끝내려면 $g : U \to Z$가 사상 $X \to Z$로 강하함을
+보여야 한다. 이를 위해 사상
+$(h, h) : U \times_X U \to W \times_S W$를 생각하자.
+$U_i \times_{X_i} U_i \to U \times_X U$와 합성하면
+$W \times_Z W$를 통해 분해되는 $(h_i, h_i)$를 얻는다.
+(4)에 의해 $U \times_X U$가 $B$ 위에서 분리인 대수공간의
+범주에서 대수공간 $U_i \times_{X_i} U_i$들의 여극한이므로,
+$(h, h)$가 $W \times_Z W$를 통해 분해됨을 알 수 있다.
+따라서 두 합성 $U \times_X U \to U \to W \to Z$는 같다.
+각 $U_i \to X_i$가 전사이고 가정 (2)가 성립하므로
+$U \to X$도 전사이다. $Z$는 에탈 위상에 대한 층이므로,
+$g : U \to Z$가 원하는 $f : X \to Z$로 강하한다고 결론내린다.
+\end{proof}
+
+\section{에탈 층의 강하}
+\label{spaces-pushouts-section-glueing-etale}
+
+\noindent
+이 절은 대수공간에 대한
+『에탈 코호몰로지』의 절 \ref{etale-cohomology-section-glueing-etale}의
+유사물이다.
+
+\medskip\noindent
+결과를 편리하게 표현하기 위해 몇 가지 표기가 필요하다.
+$S$를 스킴이라 하자.
+$\mathcal{U} = \{f_i : X_i \to X\}$를 공역이 고정된
+$S$ 위 대수공간들의 사상족이라 하자.
+$\mathcal{U}$에 관한 에탈 층의 {\it 강하 데이터}란
+족 $((\mathcal{F}_i)_{i \in I}, (\varphi_{ij})_{i, j \in I})$로서
+다음을 만족하는 것이다.
+\begin{enumerate}
+\item $\mathcal{F}_i$는 $\Sh(X_{i, \etale})$의 대상이다.
+\item $\varphi_{ij} :
+\text{pr}_{0, small}^{-1} \mathcal{F}_i
+\longrightarrow
+\text{pr}_{1, small}^{-1} \mathcal{F}_j$는
+$\Sh((X_i \times_X X_j)_\etale)$에서의 동형이다.
+\end{enumerate}
+또한 {\it 코사이클 조건}이 성립해야 한다. 즉, 도식
+$$
+\xymatrix{
+\text{pr}_{0, small}^{-1}\mathcal{F}_i
+\ar[dr]_{\text{pr}_{02, small}^{-1}\varphi_{ik}}
+\ar[rr]^{\text{pr}_{01, small}^{-1}\varphi_{ij}} & &
+\text{pr}_{1, small}^{-1}\mathcal{F}_j
+\ar[dl]^{\text{pr}_{12, small}^{-1}\varphi_{jk}} \\
+& \text{pr}_{2, small}^{-1}\mathcal{F}_k
+}
+$$
+은 $\Sh((X_i \times_X X_j \times_X X_k)_\etale)$에서 가환해야 한다.
+{\it 강하 데이터의 사상}이라는 자명한 개념이 있으므로
+강하 데이터의 범주를 얻는다.
+강하 데이터
+$((\mathcal{F}_i)_{i \in I}, (\varphi_{ij})_{i, j \in I})$가
+{\it 유효}라고 함은 $\Sh(X_\etale)$의 대상 $\mathcal{F}$와
+$\varphi_{ij}$들과 양립하는 동형
+$\varphi_i : f_{i, small}^{-1} \mathcal{F} \to \mathcal{F}_i$가
+$\Sh(X_{i, \etale})$ 안에 존재한다는 뜻이다. 다시 말해,
+$$
+\varphi_{ij} =
+\text{pr}_{1, small}^{-1} (\varphi_j) \circ
+\text{pr}_{0, small}^{-1} (\varphi_i^{-1})
+$$
+가 성립해야 한다. 이를 다음과 같이 달리 말할 수도 있다.
+$\Sh(X_\etale)$의 대상 $\mathcal{F}$가 주어지면
+% P10-E0550: frozen source writes F_i in this canonical datum; preserve it literally.
+{\it 표준 강하 데이터}
+$(f_{i, small}^{-1}\mathcal{F}_i, c_{ij})$를 얻는다. 여기서 $c_{ij}$는
+표준 동형
+$$
+c_{ij} : \text{pr}_{0, small}^{-1} f_{i, small}^{-1}\mathcal{F}
+\longrightarrow
+\text{pr}_{1, small}^{-1} f_{j, small}^{-1}\mathcal{F}
+$$
+이다. 강하 데이터
+$((\mathcal{F}_i)_{i \in I}, (\varphi_{ij})_{i, j \in I})$가
+유효일 필요충분조건은 그것이 $\Sh(X_\etale)$의 어떤
+$\mathcal{F}$에 붙인 표준 강하 데이터와 동형인 것이다.
+
+\medskip\noindent
+족이 하나의 사상 $\{X \to Y\}$로 이루어진 경우에는
+강하 데이터를 순서쌍 $(\mathcal{F}, \varphi)$로 생각한다.
+여기서 $\mathcal{F}$는 $\Sh(X_\etale)$의 대상이고,
+$\varphi$는 $\Sh((X \times_Y X)_\etale)$ 안의 동형
+$$
+\text{pr}_{0, small}^{-1} \mathcal{F}
+\longrightarrow
+\text{pr}_{1, small}^{-1} \mathcal{F}
+$$
+이며 다음 코사이클 조건을 만족한다. 즉, 도식
+$$
+\xymatrix{
+\text{pr}_{0, small}^{-1}\mathcal{F}
+\ar[dr]_{\text{pr}_{02, small}^{-1}\varphi}
+\ar[rr]^{\text{pr}_{01, small}^{-1}\varphi} & &
+\text{pr}_{1, small}^{-1}\mathcal{F}
+\ar[dl]^{\text{pr}_{12, small}^{-1}\varphi} \\
+& \text{pr}_{2, small}^{-1}\mathcal{F}
+}
+$$
+은 $\Sh((X \times_Y X \times_Y X)_\etale)$에서 가환한다.
+강하 데이터의 사상과 유효성은 앞과 완전히 같은 방식으로 정의한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glue-etale-sheaf-etale}
+$S$를 스킴이라 하자. $\{f_i : X_i \to X\}$를
+대수공간들의 에탈 덮개라 하자. 함자
+$$
+\Sh(X_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{f_i : X_i \to X\}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+『대수공간의 성질』의 절 \ref{spaces-properties-section-etale-site}에서
+대상이 $X$ 위 에탈 대수공간이고 덮개가 에탈 덮개인 사이트
+$X_{spaces, \etale}$를 정의했다. 또한 대수공간들의 사상과 양립하는,
+즉 직상과 역상에 양립하는 동일시
+$\Sh(X_\etale) = \Sh(X_{spaces, \etale})$가 있다.
+따라서 보조정리의 주장은 『사이트와 층』의 절 \ref{sites-section-glueing-sheaves}의 훨씬 일반적인 논의에서 따라온다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-reduce-to-scheme-base}
+$S$를 스킴이라 하자. $f : X \to Y$를 $S$ 위 대수공간들의 사상이라 하고,
+$\{Y_i \to Y\}_{i \in I}$를 대수공간들의 에탈 덮개라 하자.
+각 $i \in I$에 대해 함자
+$$
+\Sh(Y_{i, \etale})
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }
+\{X \times_Y Y_i \to Y_i\}
+$$
+가 범주의 동치이고, 각 $i, j \in I$에 대해 함자
+$$
+\Sh((Y_i \times_Y Y_j)_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }
+\{X \times_Y Y_i \times_Y Y_j \to Y_i \times_Y Y_j\}
+$$
+가 범주의 동치이면, 함자
+$$
+\Sh(Y_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{X \to Y\}
+$$
+도 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-etale}와 정의들의 형식적 귀결이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-representable-case}
+$S$를 스킴이라 하자. $f : X \to Y$를 $S$ 위 대수공간들의 사상이라 하자.
+$f$가 (스킴으로) 표현 가능하고 $f$가 다음 성질 중 하나를 가진다고 가정하자.
+% P10-E0551: Korean supplies the sentence boundary missing from the frozen list.
+전사이고 정수적이거나, 전사이고 고유하거나,
+전사이고 평탄하며 국소 유한 표시이다. 그러면
+$$
+\Sh(Y_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{X \to Y\}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+보조정리의 명제에 언급된 대수공간 사상의 각 성질은
+임의의 밑변환으로 보존된다. 『대수공간』의 절 \ref{spaces-section-lists}의 목록들을 보라.
+따라서 보조정리 \ref{spaces-pushouts-lemma-reduce-to-scheme-base}를 적용하면
+$Y$ 위에서 에탈 국소적으로 논의할 수 있다.
+이렇게 해서 $Y$가 스킴인 경우로 귀착된다. 몇몇 세부사항은 생략한다.
+이 경우 $X$도 스킴이고, 결과는 『에탈 코호몰로지』의 보조정리 \ref{etale-cohomology-lemma-glue-etale-sheaf-integral-surjective} 및 \ref{etale-cohomology-lemma-glue-etale-sheaf-proper-surjective}, 또는
+\ref{etale-cohomology-lemma-glue-etale-sheaf-fppf-cover}에서 따라온다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-reduce-to-scheme-source}
+$S$를 스킴이라 하자. $f : X \to Y$를 $S$ 위 대수공간들의 사상이라 하고,
+$\pi : X' \to X$를 대수공간들의 사상이라 하자. 다음을 가정하자.
+\begin{enumerate}
+\item $f \circ \pi$는 (스킴으로) 표현 가능하다.
+\item $f \circ \pi$는 다음 성질 중 하나를 가진다.
+전사이고 정수적이거나, 전사이고 고유하거나,
+전사이고 평탄하며 국소 유한 표시이다.
+\end{enumerate}
+그러면
+$$
+\Sh(Y_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{X \to Y\}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+보조정리 \ref{spaces-pushouts-lemma-representable-case}와 『스택』의 보조정리 \ref{stacks-lemma-compare-descent-condition}의 형식적 귀결이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glue-etale-sheaf-proper-surjective}
+$S$를 스킴이라 하자. $f : X \to Y$를 $S$ 위 대수공간들의 사상으로서
+다음 성질 중 하나를 가지는 것이라 하자. 전사이고 정수적이거나,
+전사이고 고유하거나, 전사이고 평탄하며 국소 유한 표시이다.
+그러면 함자
+$$
+\Sh(Y_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{X \to Y\}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+% P10-E0552: the frozen proof states only the proper-surjective base-change case.
+고유 전사사상의 밑변환은 고유하고 전사임을 유의하라.
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-base-change-proper}와
+\ref{spaces-morphisms-lemma-base-change-surjective}를 보라.
+그러므로 보조정리 \ref{spaces-pushouts-lemma-reduce-to-scheme-base}에 의해
+$Y$ 위에서 에탈 국소적으로 논의할 수 있다.
+따라서 $Y$가 아핀 스킴인 경우로 귀착된다. 몇몇 세부사항은 생략한다.
+
+\medskip\noindent
+$Y$가 아핀이라고 가정하자. 보조정리 \ref{spaces-pushouts-lemma-reduce-to-scheme-source}에 의해
+$X'$가 스킴이고 $X' \to Y$가 전사이고 정수적이거나, 전사이고 고유하거나,
+전사이고 평탄하며 국소 유한 표시가 되도록 하는 사상 $X' \to X$를
+찾으면 충분하다.
+
+\medskip\noindent
+$X \to Y$가 정수적이고 전사인 경우에는 정수적 사상이 표현 가능하므로
+$X = X'$로 둘 수 있다.
+
+\medskip\noindent
+$f$가 고유하고 전사이면 대수공간 $X$는 준콤팩트이고 분리이다.
+『대수공간의 사상』의 절 \ref{spaces-morphisms-section-quasi-compact}와
+보조정리 \ref{spaces-morphisms-lemma-separated-over-separated}를 보라.
+스킴 $X'$와 전사 유한 사상 $X' \to X$를 택하자. 『대수공간의 극한』의 명제 \ref{spaces-limits-proposition-there-is-a-scheme-finite-over}를 보라.
+그러면 $X' \to Y$는 전사이고 고유이다.
+
+\medskip\noindent
+마지막으로 $X \to Y$가 전사이고 평탄하며 국소 유한 표시이면
+아핀 에탈 덮개 $\{U_i \to X\}$를 택하고
+% P10-E0553: Korean supplies the noun omitted after “disjoint” in the frozen source.
+$X'$를 서로소 합 $\coprod U_i$와 같게 두면 된다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glue-etale-sheaf-fppf}
+$S$를 스킴이라 하자.
+$\{f_i : X_i \to X\}$를 $S$ 위 대수공간들의 fppf 덮개라 하자.
+함자
+$$
+\Sh(X_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{f_i : X_i \to X\}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+사상 $f : \coprod X_i \to X$에 대해 보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-proper-surjective}를 적용한다.
+그러면 형식적인 논증으로 $f$에 관한 강하 데이터는
+그 덮개에 관한 강하 데이터와 같은 것임을 알 수 있다.
+『강하』의 보조정리 \ref{descent-lemma-family-is-one}와 비교하라.
+세부사항은 생략한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glue-etale-sheaf-modification}
+$S$를 스킴이라 하자. $f : Y' \to Y$를
+$S$ 위 대수공간들의 고유 사상이라 하자.
+$i : Z \to Y$를 닫힌 몰입이라 하고 $E = Z \times_Y Y'$로 두자.
+다음 도식을 생각하자.
+$$
+\xymatrix{
+E \ar[d]_g \ar[r]_j & Y' \ar[d]^f \\
+Z \ar[r]^i & Y
+}
+$$
+$f$가 $Y \setminus Z$ 위에서 동형이면, 함자
+$$
+\Sh(Y_\etale)
+\longrightarrow
+\Sh(Y'_\etale) \times_{\Sh(E_\etale)} \Sh(Z_\etale)
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+$X = Y' \coprod Z \to Y$는 고유 전사사상임을 유의하라.
+% P10-E0554: Korean supplies the agreement missing from the frozen sentence.
+따라서 범주의 동치
+$$
+\Sh(Y'_\etale) \times_{\Sh(E_\etale)} \Sh(Z_\etale)
+\longrightarrow
+\text{다음 족에 관한 에탈 층의 강하 데이터: }\{X \to Y\}
+$$
+로서 $Y$로부터의 역상 함자들과 양립하는 것을 구성하면 충분하다.
+실제로 그러면 보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-proper-surjective}로
+결론을 얻는다. 따라서 『범주』의 예 \ref{categories-example-2-fibre-product-categories}의 표기에 따라
+$(\mathcal{G}', \mathcal{G}, \alpha)$를
+$\Sh(Y'_\etale) \times_{\Sh(E_\etale)} \Sh(Z_\etale)$의 대상이라 하자.
+그러면 성분 $Y'$에서는 $\mathcal{G}'$를 취하고 성분 $Z$에서는
+$\mathcal{G}$를 취하여 정의되는 $X$ 위의 층 $\mathcal{F}$를 생각할 수 있다.
+다음을 얻는다.
+$$
+X \times_Y X = Y' \times_Y Y' \amalg
+Y' \times_Y Z \amalg Z \times_Y Y' \amalg Z \times_Y Z =
+Y' \times_Y Y' \amalg E \amalg E \amalg Z
+$$
+이 대수공간으로 끌어온 $\mathcal{F}$의 두 역상 사이의 동형은
+성분 $E$, $E$, $Z$ 위에서는 자명하다. 증명의 핵심은
+$Y' \times_Y Y'$ 위에서 코사이클 조건을 만족하는 동형
+$\text{pr}_{0, small}^{-1}\mathcal{G}' \to
+\text{pr}_{1, small}^{-1}\mathcal{G}'$를 찾는 것이다.
+그러나 $Y' \to Y$가 $Y \setminus Z$ 위에서 동형이라는 가정에 의해
+% P10-E0555: frozen source has Y, not the diagonal source Y'; preserve Y literally.
+$$
+h : Y \coprod E \times_Z E \longrightarrow Y' \times_Y Y'
+$$
+는 전사 고유 사상이다. (실제로 이는 두 닫힌 몰입의 서로소 합이므로
+유한 사상이다.) 따라서 $h_{small}$에 따른
+% P10-E0556: Korean supplies the space omitted before “and” in the frozen source.
+$\text{pr}_{0, small}^{-1}\mathcal{G}'$와
+$\text{pr}_{1, small}^{-1}\mathcal{G}'$의 역상들 사이에
+어떤 코사이클 조건을 만족하는 동형을 구성하면 충분하다.
+대각선에 대해서는 그 방법이 명백하다. $E \times_Z E$로의 역상에
+대해서는 두 층 모두 사상 $E \times_Z E \to Z$에 의한
+$\mathcal{G}$의 역상으로 다시 끌려옴을 이용한다.
+세부사항은 생략한다.
+\end{proof}
+
+\section{대수공간의 에탈 사상의 강하}
+\label{spaces-pushouts-section-descending-etale}
+
+\noindent
+이 절에서는 절 \ref{spaces-pushouts-section-glueing-etale}에서 얻은
+에탈 층의 붙이기 결과와 대수공간의 유연성을 결합하여
+대수공간의 에탈 사상에 관한 몇 가지 하강 명제를 얻는다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-descend-etale-proper-surjective}
+$S$를 스킴이라 하자. $f : X \to Y$를
+$S$ 위 대수공간들의 고유 전사사상이라 하자.
+$f$에 관한 임의의 강하 데이터 $(U/X, \varphi)$
+(『강하와 대수공간』의 정의 \ref{spaces-descent-definition-descent-datum})가
+$X$ 위 에탈인 $U$를 가지면 이 데이터는 유효이다
+(『강하와 대수공간』의 정의 \ref{spaces-descent-definition-effective}).
+더 정확히 말해, 대수공간들의 에탈 사상 $V \to Y$가 존재하여
+이에 대응하는 표준 강하 데이터는 $(U/X, \varphi)$와 동형이다.
+\end{lemma}
+
+\begin{proof}
+$U$가 $\Sh(X_{spaces, \etale}) = \Sh(X_\etale)$ 안의
+표현 가능 층 $\mathcal{F} = h_U$를 준다는 것을 상기하라.
+『대수공간의 성질』의 절 \ref{spaces-properties-section-etale-site}를 보라.
+$f$에 관한 $U$ 위의 강하 데이터는 정확히 $\{X \to Y\}$에 관한
+에탈 층의 강하 데이터 $(\mathcal{F}, \varphi)$를 준다.
+보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-proper-surjective}에 의해
+이 강하 데이터는 유효이다. $Y_\etale$ 위의 대응하는 층을
+$\mathcal{G}$라 하자. 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-sheaf-gives-space}에 의해
+$\mathcal{G}$에 대응하는 대수공간들의 에탈 사상 $V \to Y$를 얻는다.
+집합론적 조건의 확인은 생략한다\footnote{이는 $\mathcal{F}$가
+대응하는 조건을 만족한다는 사실에서 따라온다.}.
+주어진 동형 $\mathcal{F} \to f_{small}^{-1}\mathcal{G}$는
+강하 데이터와 양립하는 동형 $U \to V \times_Y X$에 대응한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glue-etale-space-modification}
+$S$를 스킴이라 하자. $f : Y' \to Y$를
+$S$ 위 대수공간들의 고유 사상이라 하자.
+$i : Z \to Y$를 닫힌 몰입이라 하고 $E = Z \times_Y Y'$로 두자.
+다음 도식을 생각하자.
+$$
+\xymatrix{
+E \ar[d]_g \ar[r]_j & Y' \ar[d]^f \\
+Z \ar[r]^i & Y
+}
+$$
+$f$가 $Y \setminus Z$ 위에서 동형이면, 함자
+$$
+Y_{spaces, \etale}
+\longrightarrow
+Y'_{spaces, \etale} \times_{E_{spaces, \etale}} Z_{spaces, \etale}
+$$
+는 범주의 동치이다.
+\end{lemma}
+
+\begin{proof}
+$(V' \to Y', W \to Z, \alpha)$를 우변의 대상이라 하자.
+$V'$와 $W$는 각각\ 다음 두 표현 가능 층
+$\mathcal{G}' = h_{V'}$와 $\mathcal{G} = h_W$를 준다.
+이 두 층은 각각\ $\Sh(Y'_{spaces, \etale}) = \Sh(Y'_\etale)$와
+$\Sh(Z_{spaces, \etale}) = \Sh(Z_\etale)$ 안에 놓인다.
+『대수공간의 성질』의 절 \ref{spaces-properties-section-etale-site}를 보라.
+동형 $\alpha : V' \times_{Y'} E \to W \times_Z E$는
+$E$ 위 층들의 동형
+$j_{small}^{-1}\mathcal{G}' \to g_{small}^{-1}\mathcal{G}$를 결정한다.
+보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-modification}에 의해
+% P10-E0011/P10-E0557: Korean renders the intended pullback, not frozen “pulling pack”.
+$\mathcal{G}'$와 $\mathcal{G}$로 양립하게 역상되는 $Y$ 위의
+유일한 층 $\mathcal{F}$를 얻는다. 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-sheaf-gives-space}에 의해
+$\mathcal{F}$에 대응하는 대수공간들의 에탈 사상 $V \to Y$를 얻는다.
+집합론적 조건의 확인은 생략한다\footnote{% P10-E0012/P10-E0558: plural agreement.
+이는 $\mathcal{G}$와 $\mathcal{G}'$가 대응하는 조건을
+만족한다는 사실에서 따라온다.}.
+주어진 동형 $\mathcal{G}' \to f_{small}^{-1}\mathcal{F}$와
+$\mathcal{G} \to i_{small}^{-1}\mathcal{F}$는 원하는 대로
+$\alpha$와 양립하는 동형 $V' \to V \times_Y Y'$와
+$W \to V \times_Y Z$에 대응한다.
+\end{proof}
+
+\section{비후화와 아핀 사상을 따른 밀어내기}
+\label{spaces-pushouts-section-pushouts}
+
+\noindent
+% P10-E0559: Korean supplies the article omitted by the frozen English opener.
+이 절은 『사상 심화』의 절 \ref{more-morphisms-section-pushouts}의 유사물이다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-along-thickening-schemes}
+$S$를 스킴이라 하자. $X \to X'$를 $S$ 위 스킴들의 비후화라 하고,
+$X \to Y$를 $S$ 위 스킴들의 아핀 사상이라 하자.
+$Y' = Y \amalg_X X'$를 스킴의 범주에서의 밀어내기라 하자
+(『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}를 보라).
+그러면 $Y'$는 $S$ 위 대수공간의 범주에서도 밀어내기이다.
+\end{lemma}
+
+\begin{proof}
+이는 보조정리 \ref{spaces-pushouts-lemma-colimit-agrees}와 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}, \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout} 및 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout-flat}의
+즉각적인 귀결이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-along-thickening}
+$S$를 스킴이라 하자. $X \to X'$를 $S$ 위 대수공간들의 비후화라 하고,
+$X \to Y$를 $S$ 위 대수공간들의 아핀 사상이라 하자.
+그러면 $S$ 위 대수공간의 범주에서 밀어내기
+$$
+\xymatrix{
+X \ar[r] \ar[d]_f
+&
+X' \ar[d]^{f'}
+\\
+Y \ar[r]
+&
+Y \amalg_X X'
+}
+$$
+이 존재한다. 더욱이 $Y' = Y \amalg_X X'$는 $Y$의 비후화이고,
+$Y_\etale = (Y')_\etale$ 위의 층으로서
+$$
+\mathcal{O}_{Y'} = \mathcal{O}_Y \times_{f_*\mathcal{O}_X} f'_*\mathcal{O}_{X'}
+$$
+이다.
+\end{lemma}
+
+\begin{proof}
+스킴 $V$와 전사 에탈 사상 $V \to Y$를 택하자.
+$U = V \times_Y X$로 두자. 이는 $V$ 위 아핀인 스킴이고
+전사 에탈 사상 $U \to X$를 가진다. 『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-thickening-equivalence}에 의해
+전사 에탈 사상 $U' \to X'$가 존재하여
+$U = U' \times_{X'} X$이다. 특히 스킴의 사상 $U \to U'$도 비후화이다.
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}를 적용하여
+스킴의 범주에서 밀어내기 $V' = V \amalg_U U'$를 얻는다.
+
+\medskip\noindent
+이 절차를 반복하여 스킴의 범주에서 밀어내기
+$$
+\xymatrix{
+U \times_X U \ar[d] \ar[r] & U' \times_{X'} U' \ar[d] \\
+V \times_Y V \ar[r] & R'
+}
+$$
+을 구성한다. 사상들
+$$
+U \times_X U \to U \to V',\quad
+U' \times_{X'} U' \to U' \to V',\quad
+V \times_Y V \to V \to V'
+$$
+을 생각하자. 각 경우에 첫째 사영을 사용한다.
+이들은 명백히 붙어서 사상 $t' : R' \to V'$를 주며,
+이는 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout-flat}에
+의해 에탈이다. 마찬가지로 에탈 사상 $s' : R' \to V'$를 얻는다.
+사상 $j' = (t', s') : R' \to V' \times_S V'$는
+($t'$가 에탈이므로) 비분기이고, 닫힌 부분스킴
+$V \times_Y V \subset R'$에 제한하면 단사사상이다.
+$V \times_Y V \subset R'$가 비후화이므로 $j'$도 단사사상임이 따라온다.
+마지막으로 스킴의 밀어내기의 함자성을 사용하여 사상
+$c' : R' \times_{s', V', t'} R' \to R'$를 구성할 수 있으므로
+$j'$는 동치관계이다(세부사항은 생략한다).
+이제 $Y' = V'/R'$로 둔다. 『대수공간』의 정리 \ref{spaces-theorem-presentation}을 보라.
+
+\medskip\noindent
+다음 사상들이 있다.
+$X' = U'/U' \times_{X'} U' \to V'/R' = Y'$와
+$Y = V/V \times_Y V \to V'/R' = Y'$.
+구성에 의해 이들은 가환도식
+$$
+\xymatrix{
+X \ar[r] \ar[d]_f & X' \ar[d]^{f'} \\
+Y \ar[r] & Y'
+}
+$$
+을 이룬다. $Y \to Y'$가 비후화이므로
+$Y_\etale = (Y')_\etale$이다. 『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-thickening-equivalence}를 보라.
+도식의 가환성은 이 사이트 위 층들의 사상
+% P10-E0560: frozen English calls the common etale site “this set”.
+$$
+\mathcal{O}_{Y'}
+\longrightarrow
+\mathcal{O}_Y \times_{f_*\mathcal{O}_X} f'_*\mathcal{O}_{X'}
+$$
+을 준다. 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}에 의해
+이 사상을 스킴 $V'$에 제한하면 동형이므로, 이 사상은 동형이다.
+
+\medskip\noindent
+증명을 끝내기 위해 위 도식이 대수공간의 범주에서 밀어내기임을 보이자.
+이를 위해 $Z$를 대수공간이라 하고, $a' : X' \to Z$와
+$b : Y \to Z$를 대수공간들의 사상이라 하자.
+보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening-schemes}에 의해
+가환도식들
+$$
+\vcenter{
+\xymatrix{
+U' \ar[d] \ar[r] & V' \ar[d]^h \\
+X' \ar[r]^{a'} & Z
+}
+}
+\quad\text{그리고}\quad
+\vcenter{
+\xymatrix{
+V \ar[r] \ar[d] & V' \ar[d]^h \\
+Y \ar[r]^b & Z
+}
+}
+$$
+에 맞는 유일한 사상 $h : V' \to Z$를 얻는다.
+유일성에 의해 $h \circ t' = h \circ s'$이다.
+따라서 $h$는 유일하게 $V' \to Y' \to Z$로 분해되고 증명이 끝난다.
+\end{proof}
+
+\noindent
+다음 보조정리에서는 『범주』의 예 \ref{categories-example-2-fibre-product-categories}에서 정의한
+범주의 섬유곱을 사용한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-categories-spaces-over-pushout}
+$S$를 밑스킴이라 하자. $X \to X'$를 $S$ 위 대수공간들의 비후화라 하고,
+$X \to Y$를 $S$ 위 대수공간들의 아핀 사상이라 하자.
+$Y' = Y \amalg_X X'$를 밀어내기라 하자
+(보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}을 보라).
+밑변환은 다음 함자를 준다.
+
+$$
+F :
+(\textit{Spaces}/Y')
+\longrightarrow
+(\textit{Spaces}/Y) \times_{(\textit{Spaces}/X)} (\textit{Spaces}/X')
+$$
+이 함자는 $V' \longmapsto (V' \times_{Y'} Y, V' \times_{Y'} X', 1)$로 주어지고,
+$(\Sch/Y')$를 $(\Sch/Y) \times_{(\Sch/X)} (\Sch/X')$ 안으로 보낸다.
+함자 $F$는 왼쪽 수반
+$$
+G :
+(\textit{Spaces}/Y) \times_{(\textit{Spaces}/X)} (\textit{Spaces}/X')
+\longrightarrow
+(\textit{Spaces}/Y')
+$$
+를 가진다. 이 함자는 삼중항 $(V, U', \varphi)$를
+$S$ 위 대수공간의 범주에서의 밀어내기
+$V \amalg_{(V \times_Y X)} U'$로 보낸다.
+함자 $G$는 $(\Sch/Y) \times_{(\Sch/X)} (\Sch/X')$를
+$(\Sch/Y')$ 안으로 보낸다.
+\end{lemma}
+
+\begin{proof}
+증명은 완전히 형식적이다. 사상 $X \to X'$와 $X \to Y$가
+표현 가능하므로 $F$가 $(\Sch/Y')$를
+$(\Sch/Y) \times_{(\Sch/X)} (\Sch/X')$ 안으로 보냄은 명백하다.
+
+\medskip\noindent
+$G$를 구성하자. $(V, U', \varphi)$를 섬유곱 범주의 대상이라 하자.
+$U = U' \times_{X'} X$로 두자. $U \to U'$는 비후화임을 유의하라.
+$\varphi : V \times_Y X \to U' \times_{X'} X = U$가 동형이므로,
+$X \to Y$ 위의 사상 $U \to V$를 얻고 이 사상은
+$U$를 섬유곱 $X \times_Y V$와 동일시한다.
+특히 $U \to V$는 아핀이다. 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-base-change-affine}을 보라.
+따라서 보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}을 적용하여
+밀어내기 $V' = V \amalg_U U'$를 얻을 수 있다.
+$V'$가 밀어내기라는 사실과, $Y'$로 가는 사상으로 볼 때 $U$ 위에서
+일치하는 사상 $V \to Y$와 $U' \to X'$가 주어졌다는 사실로부터 얻는
+사상을 $V' \to Y'$로 표기하자.
+$G(V, U', \varphi) = V'$로 두면 함자 $G$를 얻는다.
+
+\medskip\noindent
+$(V, U', \varphi)$가 $(\Sch/Y) \times_{(\Sch/X)} (\Sch/X')$의
+대상이면 $U = U' \times_{X'} X$도 스킴이고, 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}에 의해
+스킴의 범주에서 밀어내기 $V' = V \amalg_U U'$를 만들 수 있다.
+보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening-schemes}에 의해 이것은 대수공간의 범주에서도
+밀어내기이다. 따라서 $G$는 $(\Sch/Y) \times_{(\Sch/X)} (\Sch/X')$를 $(\Sch/Y')$ 안으로 보낸다.
+
+\medskip\noindent
+$G$가 $F$의 왼쪽 수반임을 증명하자. $Z$를 $Y'$ 위 대수공간이라 하자.
+다음을 보여야 한다.
+$$
+\Mor(V', Z) = \Mor((V, U', \varphi), F(Z))
+$$
+여기서 사상집합은 각각의 범주에서 취한다.
+$g' : V' \to Z$를 사상이라 하자.
+$g'$와 사상 $V \to V'$, 각각\ $U' \to V'$의 합성을
+$\tilde g$, 각각\ $\tilde f'$로 표기하자.
+$\tilde g$, 각각\ $\tilde f'$를 $Y \to Y'$, 각각\ $X' \to Y'$로
+밑변환하여 사상 $g : V \to Z \times_{Y'} Y$,
+각각\ $f' : U' \to Z \times_{Y'} X'$를 얻는다.
+그러면 $(g, f')$는 위 등식의 우변의 원소이다(세부사항은 생략한다).
+거꾸로 $(g, f') : (V, U', \varphi) \to F(Z)$가 우변의 원소라고 하자.
+$g$, 각각\ $f'$와 사상 $Z \times_{Y'} Y \to Z$, 각각\ $Z \times_{Y'} X' \to Z$의
+합성 $\tilde g : V \to Z$,
+각각\ $\tilde f' : U' \to Z$를 생각할 수 있다.
+그러면 $\tilde g$와 $\tilde f'$는 $U$에서 $Z$로 가는 사상으로서 일치한다.
+밀어내기의 보편 성질에 의해 사상 $g' : V' \to Z$, 즉 좌변의 원소를 얻는다.
+이 두 구성이 서로 역임을 확인하는 일은 생략한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-diagram}
+$S$를 스킴이라 하자. 다음을 $S$ 위 대수공간들의 가환도식이라 하자.
+$$
+\xymatrix{
+A \ar[r] \ar[d] & C \ar[d] \ar[r] & E \ar[d] \\
+B \ar[r] & D \ar[r] & F
+}
+$$
+$A, B, C, D$와 $A, B, E, F$가 각각 카르테시안 정사각형을 이루고
+$B \to D$가 전사 에탈이라고 가정하자.
+그러면 $C, D, E, F$는 카르테시안 정사각형을 이룬다.
+\end{lemma}
+
+\begin{proof}
+이는 형식적이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-equivalence-categories-spaces-over-pushout}
+보조정리 \ref{spaces-pushouts-lemma-categories-spaces-over-pushout}의 상황에서
+함자 $F \circ G$는 항등함자와 동형이다.
+\end{lemma}
+
+\begin{proof}
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout}의
+대응하는 명제로 귀착시켜 $F \circ G$가 항등함자와 동형임을 증명하겠다.
+
+\medskip\noindent
+스킴 $Y_1$과 전사 에탈 사상 $Y_1 \to Y$를 택하자.
+$X_1 = Y_1 \times_Y X$로 두자. 이는 $Y_1$ 위 아핀인 스킴이고
+전사 에탈 사상 $X_1 \to X$를 가진다.
+『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-thickening-equivalence}에 의해
+% P10-E0565: Korean states the existence and modifiers in natural order.
+전사 에탈 사상 $X'_1 \to X'$가 존재하여
+$X_1 = X_1' \times_{X'} X$이다. 특히 스킴의 사상
+$X_1 \to X_1'$도 비후화이다. 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-along-thickening}을 적용하여
+스킴의 범주에서 밀어내기
+$Y_1' = Y_1 \amalg_{X_1} X_1'$를 얻는다.
+보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}의 증명에서 우리는
+$Y'$를 $Y_1'$ 위의 에탈 동치관계의 몫으로 구성했으며,
+다음 가환도식을 얻는다.
+\begin{equation}
+\label{spaces-pushouts-equation-cube}
+\vcenter{
+\xymatrix{
+& X \ar[rr] \ar'[d][dd] & & X' \ar[dd] \\
+X_1 \ar[rr] \ar[dd] \ar[ru] & & X_1' \ar[dd] \ar[ru] & \\
+& Y \ar'[r][rr] & & Y' \\
+Y_1 \ar[rr] \ar[ru] & & Y_1' \ar[ru]
+}
+}
+\end{equation}
+앞면과 뒷면의 정사각형을 제외한 모든 정사각형은 카르테시안이고
+(앞면과 뒷면의 정사각형은 밀어내기이다), 북동쪽 화살표들은
+전사 에탈이다. 앞면의 정사각형에 대해 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout}에서
+구성한 함자들을 $F_1$, $G_1$로 표기하자. 그러면 범주의 도식
+
+$$
+\xymatrix{
+(\Sch/Y_1') \ar@<-1ex>[r]_-{F_1} \ar[d] &
+(\Sch/Y_1) \times_{(\Sch/X_1)} (\Sch/X_1') \ar[d] \ar@<-1ex>[l]_-{G_1} \\
+(\textit{Spaces}/Y') \ar@<-1ex>[r]_-F &
+(\textit{Spaces}/Y) \times_{(\textit{Spaces}/X)} (\textit{Spaces}/X')
+\ar@<-1ex>[l]_-G
+}
+$$
+은 밑변환 함자에 관한 간단한 고찰과 보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening-schemes}에서 스킴의 밀어내기와
+공간의 밀어내기가 일치한다는 사실에 의해 가환한다.
+
+\medskip\noindent
+$(V, U', \varphi)$를
+$(\textit{Spaces}/Y) \times_{(\textit{Spaces}/X)} (\textit{Spaces}/X')$의
+대상이라 하자. $U = U' \times_{X'} X$로 표기하면
+$G(V, U', \varphi) = V \amalg_U U'$이다.
+스킴 $V_1$과 전사 에탈 사상
+$V_1 \to Y_1 \times_Y V$를 택하자. $U_1 = V_1 \times_Y X$로 두자.
+그러면
+$$
+U_1 = V_1 \times_Y X
+\longrightarrow
+(Y_1 \times_Y V) \times_Y X =
+X_1 \times_Y V = X_1 \times_X X \times_Y V = X_1 \times_X U
+$$
+도 전사 에탈이다. 『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-thickening-equivalence}에 의해
+비후화 $U_1 \to U_1'$과 전사 에탈 사상
+$U_1' \to X_1' \times_{X'} U'$가 존재하며, 후자를
+$X_1 \times_X U$로 밑변환하면 위에 표시한 사상이 된다.
+이제 $(V_1, U'_1, \varphi_1)$는
+$(\Sch/Y_1) \times_{(\Sch/X_1)} (\Sch/X_1')$의 대상이다.
+보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}의 증명에서 우리는
+$G(V, U', \varphi) = V \amalg_U U'$를
+$G_1(V_1, U_1', \varphi_1) = V_1 \amalg_{U_1} U_1'$ 위의
+에탈 동치관계의 몫으로 구성했으며, 다음 가환도식을 얻는다.
+\begin{equation}
+\label{spaces-pushouts-equation-cube-over}
+\vcenter{
+\xymatrix{
+& U \ar[rr] \ar'[d][dd] & & U' \ar[dd] \\
+U_1 \ar[rr] \ar[dd] \ar[ru] & & U_1' \ar[dd] \ar[ru] & \\
+& V \ar'[r][rr] & & G(V, U', \varphi) \\
+V_1 \ar[rr] \ar[ru] & & G_1(V_1, U_1', \varphi_1) \ar[ru]
+}
+}
+\end{equation}
+앞면과 뒷면의 정사각형을 제외한 모든 정사각형은 카르테시안이고
+(앞면과 뒷면의 정사각형은 밀어내기이다), 북동쪽 화살표들은
+전사 에탈이다. 특히
+$$
+G_1(V_1, U_1', \varphi_1) \to G(V, U', \varphi)
+$$
+는 전사 에탈이다.
+
+\medskip\noindent
+이제 보조정리를 증명하자. 수반 사상
+$(V, U', \varphi) \to F(G(V, U', \varphi))$가 동형임을 보여야 한다.
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout}에 의해
+$(V_1, U_1', \varphi_1) \to F_1(G_1(V_1, U_1', \varphi_1))$가
+동형임을 알고 있다. $F$와 $F_1$은 밑변환으로 주어짐을 상기하라.
+(\ref{spaces-pushouts-equation-cube-over})의 성질과 보조정리 \ref{spaces-pushouts-lemma-diagram}을 사용하면
+$V \to G(V, U', \varphi) \times_{Y'} Y$와
+$U' \to G(V, U', \varphi) \times_{Y'} X'$가 동형임을 알 수 있다.
+즉, $(V, U', \varphi) \to F(G(V, U', \varphi))$는 동형이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-space-over-pushout-flat-modules}
+$S$를 밑스킴이라 하자. $X \to X'$를 $S$ 위 대수공간들의 비후화라 하고,
+$X \to Y$를 $S$ 위 대수공간들의 아핀 사상이라 하자.
+$Y' = Y \amalg_X X'$를 밀어내기라 하자
+(보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}을 보라).
+$V' \to Y'$를 $S$ 위 대수공간들의 사상이라 하자.
+$V = Y \times_{Y'} V'$, $U' = X' \times_{Y'} V'$, 그리고
+$U = X \times_{Y'} V'$로 두자. 다음 두 범주 사이에 동치가 있다.
+\begin{enumerate}
+\item $Y'$ 위에서 평탄인 준연접 $\mathcal{O}_{V'}$-가군의 범주.
+\item 다음을 만족하는 삼중항 $(\mathcal{G}, \mathcal{F}', \varphi)$의 범주.
+\begin{enumerate}
+\item $\mathcal{G}$는 $Y$ 위에서 평탄인 준연접 $\mathcal{O}_V$-가군이다.
+% P10-E0016/P10-E0566: preserve frozen flatness base X, not X'.
+\item $\mathcal{F}'$는 $X'$ 위에서 평탄인 준연접
+$\mathcal{O}_{U'}$-가군이다.
+\item $\varphi : (U \to V)^*\mathcal{G} \to
+(U \to U')^*\mathcal{F}'$는 $\mathcal{O}_U$-가군의 동형이다.
+\end{enumerate}
+\end{enumerate}
+이 동치는 $\mathcal{G}'$를
+$((V \to V')^*\mathcal{G}', (U' \to V')^*\mathcal{G}', can)$으로 보낸다.
+$\mathcal{G}'$가 삼중항 $(\mathcal{G}, \mathcal{F}', \varphi)$에
+대응한다고 하자. 그러면 다음이 성립한다.
+\begin{enumerate}
+% P10-E0017/P10-E0567: preserve frozen O_Y occurrences, not O_V.
+\item[(a)] $\mathcal{G}'$가 유한형 $\mathcal{O}_{V'}$-가군일 필요충분조건은
+$\mathcal{G}$와 $\mathcal{F}'$가 각각 유한형 $\mathcal{O}_V$-가군과
+$\mathcal{O}_{U'}$-가군인 것이다.
+\item[(b)] $V' \to Y'$가 국소 유한 표시이면,
+$\mathcal{G}'$가 유한 표시 $\mathcal{O}_{V'}$-가군일 필요충분조건은
+$\mathcal{G}$와 $\mathcal{F}'$가 각각 유한 표시 $\mathcal{O}_V$-가군과
+$\mathcal{O}_{U'}$-가군인 것이다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+준역함자는 삼중항 $(\mathcal{G}, \mathcal{F}', \varphi)$에 섬유곱
+$$
+(V \to V')_*\mathcal{G}
+\times_{(U \to V')_*\mathcal{F}}
+(U' \to V')_*\mathcal{F}'
+$$
+을 대응시킨다. 여기서 $\mathcal{F} = (U \to U')^*\mathcal{F}'$이다.
+이는 $V'$와 $Y'$ 위 에탈인 아핀들에서 『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-relative-flat-module-over-fibre-product}의
+동치를 되찾기 때문에 성립한다. 세부사항은 생략한다.
+
+\medskip\noindent
+(a)와 (b)는 에탈 국소화에 의해
+(『대수공간의 성질』의 절 \ref{spaces-properties-section-properties-modules})
+$V'$와 $Y'$가 아핀인 경우로 귀착되고, 이 경우 결과는 『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-relative-finite-module-over-fibre-product}와
+\ref{more-algebra-lemma-relative-finitely-presented-module-over-fibre-product}에서
+따라온다.
+\end{proof}
+
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-equivalence-categories-spaces-pushout-flat}
+% P10-E0568: Korean joins the frozen introductory fragment to the condition.
+보조정리 \ref{spaces-pushouts-lemma-equivalence-categories-spaces-over-pushout}의 상황에서
+어떤 삼중항 $(V, U', \varphi)$에 대해
+$V' = G(V, U', \varphi)$이면 다음이 성립한다.
+\begin{enumerate}
+\item $V' \to Y'$가 국소 유한형일 필요충분조건은
+$V \to Y$와 $U' \to X'$가 국소 유한형인 것이다.
+\item $V' \to Y'$가 평탄일 필요충분조건은
+$V \to Y$와 $U' \to X'$가 평탄인 것이다.
+\item $V' \to Y'$가 평탄이고 국소 유한 표시일 필요충분조건은
+$V \to Y$와 $U' \to X'$가 평탄이고 국소 유한 표시인 것이다.
+\item $V' \to Y'$가 매끄러울 필요충분조건은
+$V \to Y$와 $U' \to X'$가 매끄러운 것이다.
+\item $V' \to Y'$가 에탈일 필요충분조건은
+$V \to Y$와 $U' \to X'$가 에탈인 것이다.
+% P10-E0569: preserve the frozen editorial instruction as an instruction.
+\item 필요에 따라 여기에 더 추가한다.
+\end{enumerate}
+$W'$가 $Y'$ 위에서 평탄이면 수반 사상
+$G(F(W')) \to W'$는 동형이다. 따라서 $F$와 $G$는
+$Y'$ 위에서 평탄인 공간의 범주와, $V \to Y$와 $U' \to X'$가
+평탄인 삼중항 $(V, U', \varphi)$의 범주 사이에 서로 준역인 함자를 정한다.
+\end{lemma}
+
+\begin{proof}
+도식 (\ref{spaces-pushouts-equation-cube})를 보조정리 \ref{spaces-pushouts-lemma-equivalence-categories-spaces-over-pushout}의 증명에서처럼 택하자.
+
+\medskip\noindent
+(1)--(5)의 증명. $(V, U', \varphi)$를
+$(\textit{Spaces}/Y) \times_{(\textit{Spaces}/X)} (\textit{Spaces}/X')$의
+대상이라 하자. 도식 (\ref{spaces-pushouts-equation-cube-over})를 보조정리 \ref{spaces-pushouts-lemma-equivalence-categories-spaces-over-pushout}의 증명에서처럼 구성하자.
+그러면 $G(V, U', \varphi) \to Y'$를 $Y'_1$로 밑변환한 것은
+$G_1(V_1, U_1', \varphi_1) \to Y_1'$이다. 따라서 (1)--(5)는
+스킴에 대한 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout-flat}의
+대응하는 명제들에서 즉시 따라온다.
+
+\medskip\noindent
+$W' \to Y'$가 평탄이라고 하자. 스킴 $W'_1$과 전사 에탈 사상
+$W'_1 \to Y_1' \times_{Y'} W'$를 택하자.
+$W'_1 \to W'$는 전사 에탈 사상들의 합성이므로 전사 에탈이다.
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-equivalence-categories-schemes-over-pushout-flat}를
+$Y'_1$ 위의 $W'_1$과 도식의 앞면에 적용하면
+(함자 $G_1$과 $F_1$은 보조정리 \ref{spaces-pushouts-lemma-equivalence-categories-spaces-over-pushout}의 증명에서와 같다)
+$G_1(F_1(W_1')) \to W_1'$가 동형임을 알 수 있다.
+% P10-E0018/P10-E0570: preserve every frozen unprimed W below literally.
+이제 $G(F(W'))$의 구성(밀어내기로서, 즉 보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}에서 구성된 것으로서)에 의해
+$G_1(F_1(W'_1)) \to G(F(W'))$는 전사 에탈이다.
+따라서 $G(F(W')) \to W'$가 에탈이라고 결론내린다.
+예를 들어 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-etale-local}을 보라.
+그러나 $G(F(W')) \to W'$는 구성에 의해 바탕 축약 대수공간 위에서
+동형이므로, 이 사상은 동형이다.
+\end{proof}
+
+\section{닫힌 몰입과 정수적 사상을 따른 밀어내기}
+\label{spaces-pushouts-section-pushouts-II}
+
+\noindent
+% P10-E0571: Korean supplies the article omitted by the repeated frozen opener.
+이 절은 『사상 심화』의 절 \ref{more-morphisms-section-pushouts-II}의 유사물이다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-along-closed-immersion-and-integral}
+『사상 심화』의 상황 \ref{more-morphisms-situation-pushout-along-closed-immersion-and-integral}에서
+$Y \amalg_Z X$를 스킴의 범주에서의 밀어내기라 하자
+(『사상 심화』의 명제 \ref{more-morphisms-proposition-pushout-along-closed-immersion-and-integral}).
+그러면 $Y \amalg_Z X$는 $S$ 위 대수공간의 범주에서도 밀어내기이다.
+\end{lemma}
+
+\begin{proof}
+이는 보조정리 \ref{spaces-pushouts-lemma-colimit-agrees}, 보조정리의 명제에서 언급한
+Proposition, 그리고 『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-functor}와
+\ref{more-morphisms-lemma-pushout-functor-equivalence-flat}의 귀결이다.
+보조정리 \ref{spaces-pushouts-lemma-colimit-agrees}의 조건 (1)과 (2)는 즉시 따라온다.
+(3)과 (4)를 보이려면 에탈 사상이 국소 준유한임에 유의하고,
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-functor-equivalence-flat}의 범주 동치가
+% P10-E0572: Korean naturally treats the frozen plural citation as one lemma.
+『사상 심화』의 보조정리 \ref{more-morphisms-lemma-pushout-functor}의 밀어내기 구성을 사용하여
+구성된다는 사실을 이용하라. 사소한 세부사항은 생략한다.
+\end{proof}
+
+\section{밀어내기와 유도 범주}
+\label{spaces-pushouts-section-pushouts-derived}
+
+\noindent
+이 절에서는 밀어내기 아래에서 가군의 유도 범주가 어떻게 행동하는지 논한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-along-thickening-derived}
+$S$를 스킴이라 하자. 보조정리 \ref{spaces-pushouts-lemma-pushout-along-thickening}에서와 같은
+$S$ 위 대수공간의 범주에서의 밀어내기
+$$
+\xymatrix{
+X \ar[r]_i \ar[d]_f & X' \ar[d]^{f'}
+\\
+Y \ar[r]^j & Y'
+}
+$$
+을 생각하자. $i$가 비후화라고 가정하자. 그러면 함자\footnote{모든 함자는
+유도 역상으로 주어진다.}
+$$
+D(\mathcal{O}_{Y'}) \longrightarrow
+D(\mathcal{O}_Y) \times_{D(\mathcal{O}_X)} D(\mathcal{O}_{X'})
+$$
+의 본질적 상은 $M \in D(\mathcal{O}_Y)$와
+$K' \in D(\mathcal{O}_{X'})$가 유사연접인 모든 삼중항
+$(M, K', \alpha)$를 포함한다.
+\end{lemma}
+
+\begin{proof}
+$(M, K', \alpha)$를 보조정리의 함자의 공역의 대상이라 하자.
+여기서 $\alpha : Lf^*M \to Li^*K'$는 동형이고,
+사상 $\beta : M \to Rf_*Li^*K'$에 수반된다. 따라서 사상들
+$$
+Rj_*M \xrightarrow{Rj_*\beta}
+Rj_*Rf_*Li^*K' = Rf'_*Ri_*Li^*K' \leftarrow Rf'_*K'
+$$
+을 얻는다. 여기서 왼쪽을 향한 화살표는
+$K' \to Ri_*Li^*K'$에서 나온다. $D(\mathcal{O}_{Y'})$ 안의
+완전 삼각형
+$$
+M' \to Rj_*M \oplus Rf'_*K' \to Rj_*Rf_*Li^*K' \to M'[1]
+$$
+을 택하자. 첫째 화살표는 $\alpha$와 양립하는 표준 사상
+$Lj^*M' \to M$과 $L(f')^*M' \to K'$를 정의한다.
+따라서 다음 사상들이 동형임을 보이면 충분하다.
+% P10-E0019/P10-E0573: preserve frozen unprimed K in the second map.
+$Lj^*M' \to M$과 $L(f')^*M' \to K$.
+이는 $Y'$ 위에서 에탈 국소적으로 확인할 수 있으므로
+% P10-E0020/P10-E0574: preserve the frozen standalone claim that Y' is etale.
+$Y'$가 에탈이라고 가정할 수 있다.
+
+\medskip\noindent
+$Y'$가 아핀이고 $M \in D(\mathcal{O}_Y)$와
+$K' \in D(\mathcal{O}_{X'})$가 유사연접이라고 가정하자.
+우리의 밀어내기가 환의 섬유곱
+$$
+\xymatrix{
+B & B' \ar[l] \\
+A \ar[u] & A' \ar[l] \ar[u]
+}
+$$
+에 대응한다고 하자. 여기서 $B' \to B$는 국소 멱영 핵 $I$를 가지는
+전사사상이다(따라서 $A' \to A$도 국소 멱영 핵 $I$를 가지는 전사사상이다).
+% P10-E0575: Korean supplies natural agreement for the two assumptions.
+$M$과 $K'$에 관한 가정에 의해 $M$은 $D(A)$의 유사연접 대상에서 나오고,
+$K'$는 $D(B')$의 유사연접 대상에서 나온다. 『대수공간의 유도 범주』의 보조정리 \ref{spaces-perfect-lemma-pseudo-coherent}, \ref{spaces-perfect-lemma-derived-quasi-coherent-small-etale-site} 및 \ref{spaces-perfect-lemma-descend-pseudo-coherent}, 그리고
+『스킴의 유도 범주』의 보조정리 \ref{perfect-lemma-affine-compare-bounded}와
+\ref{perfect-lemma-pseudo-coherent-affine}을 보라.
+더욱이 직상과 유도 역상은 가군의 유도 범주에서의 대응하는 연산과
+일치한다. 『대수공간의 유도 범주』의 주 \ref{spaces-perfect-remark-match-total-direct-images}와
+『스킴의 유도 범주』의 보조정리 \ref{perfect-lemma-quasi-coherence-pushforward}와
+\ref{perfect-lemma-quasi-coherence-pullback}을 보라.
+이로써 다음 문단에 서술하는 명제로 귀착된다.
+(정확히 말하면, 이 참고문헌들은 대상 $M'$가
+$D_\QCoh(\mathcal{O}_{Y'})$에 속함을 보인다. 이 범주는
+$D(\mathcal{O}_{Y'})$의 삼각 부분범주이기 때문이다.)
+
+\medskip\noindent
+위와 같은 환의 도식과 삼중항 $(M, K', \alpha)$가 주어졌다고 하자.
+여기서 $M \in D(A)$, $K' \in D(B')$는 유사연접이고
+$\alpha : M \otimes_A^\mathbf{L} B \to
+K' \otimes_{B'}^\mathbf{L} B$는 동형이다.
+% P10-E0578: Korean separates the two frozen run-on hypotheses.
+$D(A')$ 안의 완전 삼각형
+$$
+M' \to M \oplus K' \to K' \otimes_{B'}^\mathbf{L} B \to M'[1]
+$$
+이 주어졌다고 하자. 목표는 유도된 사상
+$M' \otimes_{A'}^\mathbf{L} A \to M$과
+$M' \otimes_{A'}^\mathbf{L} B' \to K'$가 동형임을 보이는 것이다.
+이를 위해 $M$을 표현하는 유한 자유 $A$-가군의 위로 유계인 복합체
+$E^\bullet$를 택하자. $(B', I)$는 $B = B'/I$인 헨젤 쌍이므로
+(『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-locally-nilpotent-henselian}), 『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-lift-complex-finite-projectives}를 적용하면
+$\alpha$가 동형
+$E^\bullet \otimes_A B \cong P^\bullet \otimes_{B'} B$로 표현되도록 하는
+자유 $B'$-가군의 위로 유계인 복합체 $P^\bullet$가 존재함을 알 수 있다.
+그러면 짧은 완전열
+% P10-E0579: preserve the frozen B'-module classification of this sequence.
+$$
+0 \to L^\bullet \to
+E^\bullet \oplus P^\bullet \to P^\bullet \otimes_{B'} B \to 0
+$$
+을 $B'$-가군의 복합체들의 열로 생각할 수 있다.
+『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-finitely-presented-module-over-fibre-product}에 의해
+$L^\bullet$은 유한 사영 $A'$-가군의 위로 유계인 복합체이고
+(실제로 우리의 경우에는 $L^n$이 유한 자유임을 직접 보이기도 매우 쉽다),
+다음이 성립한다.
+$L^\bullet \otimes_{A'} A = E^\bullet$와
+$L^\bullet \otimes_{A'} B' = P^\bullet$.
+짧은 완전열은 $D(A')$ 안의 완전 삼각형
+$$
+L^\bullet \to M \oplus K' \to
+K' \otimes_{B'}^\mathbf{L} B \to (L^\bullet)[1]
+$$
+을 준다(『유도 범주』의 절 \ref{derived-section-canonical-delta-functor}).
+이 삼각형은 삼각 범주의 일반적 성질에 의해 주어진 완전 삼각형과 동형이다
+(『유도 범주』의 절 \ref{derived-section-elementary-results}).
+다시 말해 $L^\bullet$은 주어진 사상들과 양립하게 $M'$을 표현한다.
+따라서 $M' \otimes_{A'}^\mathbf{L} A \to M$과
+$M' \otimes_{A'}^\mathbf{L} B' \to K'$는 동형이다.
+이는 방금 대응하는 사실이 $L^\bullet$에 대해 참임을 보았기 때문이다.
+\end{proof}
+
+\section{기본 구별 정사각형의 구성}
+\label{spaces-pushouts-section-elementary-dsitnguished-squares}
+
+\noindent
+기본 구별 정사각형은 『대수공간의 유도 범주』의 절 \ref{spaces-perfect-section-induction}에서 정의했다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-elementary-distinguished-square-pushout}
+$S$를 스킴이라 하자. $(U \subset W, f : V \to W)$를
+기본 구별 정사각형이라 하자. 그러면
+$$
+\xymatrix{
+U \times_W V \ar[r] \ar[d] &
+V \ar[d]^f \\
+U \ar[r] & W
+}
+$$
+는 $S$ 위 대수공간의 범주에서 밀어내기이다.
+\end{lemma}
+
+\begin{proof}
+$U \amalg V \to W$는 전사 에탈 사상임을 유의하라.
+섬유곱
+$$
+(U \amalg V) \times_W (U \amalg V)
+$$
+은 네 부분 $U = U \times_W U$, $U \times_W V$,
+$V \times_W U$, $V \times_W V$의 서로소 합이다.
+전사 에탈 사상
+$$
+V \amalg (U \times_W V) \times_U (U \times_W V) \longrightarrow V \times_W V
+$$
+이 존재한다. 이는 $f$가 $W \setminus U$ 위에서 동형을 유도하기 때문이다
+(이는 기본 구별 정사각형이라는 정의의 일부이다).
+$B$를 $S$ 위 대수공간이라 하고, $g : V \to B$와 $h : U \to B$를
+$S$ 위의 사상으로서 $U \times_W V$에 제한하면 일치하는 것이라 하자.
+그러면 위에서 준 $(U \amalg V) \times_W (U \amalg V)$의 설명에 의해
+$h \amalg g : U \amalg V \to B$는 두 사영을 같게 한다.
+$B$는 에탈 위상에 대한 층이므로 원하는 대로
+$h \amalg g$가 $W$를 통해 분해되는 유일한 방법을 얻는다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-construct-elementary-distinguished-square}
+$S$를 스킴이라 하자. $V$, $U$를 $S$ 위 대수공간이라 하자.
+$V' \subset V$를 열린 부분공간이라 하고, $f' : V' \to U$를
+$S$ 위 대수공간들의 분리 에탈 사상이라 하자.
+그러면 $S$ 위 대수공간의 범주에서 밀어내기
+$$
+\xymatrix{
+V' \ar[r] \ar[d] &
+V \ar[d]^f \\
+U \ar[r] & W
+}
+$$
+이 존재하고, 더욱이 $(U \subset W, f : V \to W)$는
+기본 구별 정사각형이다.
+\end{lemma}
+
+\begin{proof}
+$W$를 $U \amalg V$ 위의 에탈 동치관계 $R$의 몫으로 구성하겠다.
+예를 들어 『부트스트랩』의 정리 \ref{bootstrap-theorem-final-bootstrap}에 의해
+그러한 몫은 대수공간이다. 더욱이 보조정리 \ref{spaces-pushouts-lemma-elementary-distinguished-square-pushout}의 증명은 다음을
+택하라고 알려 준다.
+$$
+R = U \amalg V' \amalg V' \amalg V \amalg
+(V' \times_U V' \setminus \Delta_{V'/U}(V'))
+$$
+$V' \to U$가 분리라고 가정했으므로 $\Delta_{V'/U}$의 상은 닫혀 있고,
+따라서 그 여집합은 열린 부분공간이다. 사상
+$j : R \to (U \amalg V) \times_S (U \amalg V)$는
+$$
+u,\ v',\ v',\ v,\ (v'_1, v'_2) \mapsto
+(u, u),\ (f'(v'), v'),\ (v', f'(v')),\ (v, v),\ (v'_1, v'_2)
+$$
+로 주어진다. 표기는 명백하다. 이것이 단사사상이고 동치관계이며,
+유도된 사상 $s, t : R \to U \amalg V$가 에탈임은 즉시 확인된다.
+몫 대수공간을 $W = (U \amalg V)/R$로 두자.
+보조정리의 명제와 같은 가환도식을 얻는다.
+증명을 끝내기 위해 이 도식이 기본 구별 정사각형임을 보이면 충분하다.
+그러면 보조정리 \ref{spaces-pushouts-lemma-elementary-distinguished-square-pushout}에 의해
+이 도식은 밀어내기이기 때문이다. 따라서 $U \to W$가 열려 있고
+$f$가 에탈이며 $W \setminus U$ 위에서 동형임을 보여야 한다.
+이는 $R$의 선택에서 따라온다. 세부사항은 생략한다.
+\end{proof}
+
+\section{준연접 가군의 형식적 접합}
+\label{spaces-pushouts-section-formal-glueing}
+
+\noindent
+이 절은 『가환대수 심화』의 절 \ref{more-algebra-section-formal-glueing}의 유사물이다.
+스킴의 사상인 경우의 결과는 Joyet의 논문 \cite{Joyet}에서 찾을 수 있으며,
+이 논문은 읽기를 시작하기 좋은 곳이다. 스택의 강하 문제에 대한 응용의
+논의는 Moret--Bailly의 논문 \cite{MB}를 보라. 스킴의 아핀 사상인 경우에는
+논문 \cite{Ferrand-Raynaud}의 부록에 명제가 하나 있지만, 그렇지 않으면
+결과가 성립하지 않으므로 닫힌 부분스킴이 유한 생성 아이디얼로 잘려 나온다는
+가정(Joyet의 논문에서처럼)을 추가해야 한다. 비평탄 상황에 응용될 가능성이
+있는 (고차) 유도 범주로의 이 내용의 일반화는
+\cite[Section 5]{Bhatt-Algebraize}에서 찾을 수 있다.
+
+\medskip\noindent
+닫힌 부분집합 위에 지지된 아벨 층에 관한 보조정리로 시작한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-stalk-pushforward-with-support}
+$S$를 스킴이라 하자. $f : Y \to X$를 $S$ 위 대수공간의 사상이라 하자.
+% P10-E0580
+$Z \subset X$를 닫힌 부분공간이라 하고 $f^{-1}Z \to Z$가 정수적이고
+보편 단사라고 하자. $\overline{y}$를 $Y$의 기하점이라 하고
+$\overline{x} = f(\overline{y})$라 하자. 그러면 $|f^{-1}Z|$ 위에 지지된
+$D(Y_\etale)$의 임의의 대상 $Q$에 대하여 $D(\textit{Ab})$에서
+$$
+(Rf_*Q)_{\overline{x}} = Q_{\overline{y}}
+$$
+가 성립한다.
+\end{lemma}
+
+\begin{proof}
+대수공간의 가환도식
+$$
+\xymatrix{
+f^{-1}Z \ar[r]_{i'} \ar[d]_{f'} & Y \ar[d]_f \\
+Z \ar[r]^i & X
+}
+$$
+을 생각하자. 『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-complexes-with-support-on-closed}에 의해
+$D(f^{-1}Z_\etale)$의 어떤 대상 $K'$에 대하여 $Q = Ri'_*K'$로 쓸 수 있다.
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-integral-universally-injective-push-pull}에 의해
+$K = Rf'_*K'$라 두면 $K' = (f')^{-1}K$이다. 따라서
+$Rf_*Q = Rf_*Ri'_*K' = Ri_*Rf'_*K' = Ri_*K$이다.
+$\overline{z}$를 $\overline{x}$에 대응하는 $Z$의 기하점이라 하고,
+$\overline{z}'$를 $\overline{y}$에 대응하는 $f^{-1}Z$의 기하점이라 하자.
+다음과 같이 보조정리의 결과를 얻는다.
+$$
+Q_{\overline{y}} = (Ri'_*K')_{\overline{y}} = K'_{\overline{z}'} =
+(f')^{-1}K_{\overline{z}'} = K_{\overline{z}} = Ri_*K_{\overline{x}} =
+Rf_*Q_{\overline{x}}
+$$
+가운데 등식은 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-stalk-pullback}에 주어진 역상의 줄기에 대한
+기술로부터 성립한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-stalk-formal-glueing}
+$S$를 스킴이라 하자. $f : Y \to X$를 $S$ 위 대수공간의 사상이라 하자.
+% P10-E0580
+$Z \subset X$를 닫힌 부분공간이라 하고 $f^{-1}Z \to Z$가 정수적이고
+보편 단사라고 하자. $\overline{y}$를 $Y$의 기하점이라 하고
+$\overline{x} = f(\overline{y})$라 하자. $\mathcal{G}$를 $Y$ 위의
+아벨 층이라 하자. 그러면 두 항 복합체의 사상
+$$
+\left(f_*\mathcal{G}_{\overline{x}} \to
+(f \circ j')_*(\mathcal{G}|_V)_{\overline{x}}\right)
+\longrightarrow
+\left(\mathcal{G}_{\overline{y}} \to j'_*(\mathcal{G}|_V)_{\overline{y}}\right)
+$$
+은 핵 위에서 동형을, 여핵 위에서 단사사상을 유도한다. 여기서
+$V = Y \setminus f^{-1}Z$이고 $j' : V \to Y$는 포함 사상이다.
+\end{lemma}
+
+\begin{proof}
+$D(Y_\etale)$ 안의 완전 삼각형 $$
+\mathcal{G} \to Rj'_*\mathcal{G}|_V \to Q \to \mathcal{G}[1]
+$$ 을 택하자. $Q$의 코호몰로지 층들은
+$|f^{-1}Z|$ 위에 지지된다. $Rf_*$를 적용하면
+$$
+Rf_*\mathcal{G} \to Rf_*Rj'_*\mathcal{G}|_V \to Rf_*Q
+\to Rf_*\mathcal{G}[1]
+$$
+를 얻는다. $\overline{x}$에서 줄기를 취하면 완전열
+$$
+0 \to
+(R^{-1}f_*Q)_{\overline{x}} \to
+f_*\mathcal{G}_{\overline{x}} \to
+(f \circ j')_*(\mathcal{G}|_V)_{\overline{x}} \to
+(R^0f_*Q)_{\overline{x}}
+$$
+을 얻는다. 이를 완전열
+$$
+0 \to
+H^{-1}(Q)_{\overline{y}} \to
+\mathcal{G}_{\overline{y}} \to
+j'_*(\mathcal{G}|_V)_{\overline{y}} \to
+H^0(Q)_{\overline{y}}
+$$
+과 비교할 수 있다. 따라서 보조정리 \ref{spaces-pushouts-lemma-stalk-pushforward-with-support}에 의해
+$Q_{\overline{y}} = Rf_*Q_{\overline{x}}$이므로 보조정리가 따라온다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-stalk-of-pushforward}
+$S$를 스킴이라 하자. $X$를 $S$ 위의 대수공간이라 하자.
+$f : Y \to X$를 준콤팩트 준분리 사상이라 하자.
+$\overline{x}$를 $X$의 기하점이라 하고
+$\Spec(\mathcal{O}_{X, \overline{x}}) \to X$를 표준 사상이라 하자.
+$Y$ 위의 준연접 가군 $\mathcal{G}$에 대하여
+$$
+f_*\mathcal{G}_{\overline{x}} =
+\Gamma(Y \times_X \Spec(\mathcal{O}_{X, \overline{x}}), p^*\mathcal{G})
+$$
+이다. 여기서 $p : Y \times_X \Spec(\mathcal{O}_{X, \overline{x}}) \to Y$는
+사영이다.
+\end{lemma}
+
+\begin{proof}
+$h : \Spec(\mathcal{O}_{X, \overline{x}}) \to X$라 하면
+$f_*\mathcal{G}_{\overline{x}} =
+\Gamma(\Spec(\mathcal{O}_{X, \overline{x}}), h^*f_*\mathcal{G})$임을
+유의하라. 따라서 $h$가 평탄이어서 『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-flat-base-change-cohomology}를 적용할 수 있으므로
+결과가 성립한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-stalk-of-module-with-support}
+$S$를 스킴이라 하자. $X$를 $S$ 위의 대수공간이라 하자.
+$i : Z \to X$를 유한 표시인 닫힌 몰입이라 하자.
+$Q \in D_\QCoh(\mathcal{O}_X)$가 $|Z|$ 위에 지지된다고 하자.
+$\overline{x}$를 $X$의 기하점이라 하고,
+$I_{\overline{x}} \subset \mathcal{O}_{X, \overline{x}}$를 $Z$의
+아이디얼층의 줄기라 하자. 그러면 코호몰로지 가군
+$H^n(Q_{\overline{x}})$는 $I_{\overline{x}}$-멱 꼬임이다
+(『가환대수 심화』의 정의 \ref{more-algebra-definition-f-power-torsion}을 보라).
+\end{lemma}
+
+\begin{proof}
+아핀 스킴 $U$와 에탈 사상 $U \to X$를 택하여
+$\overline{x}$가 $U$의 기하점 $\overline{u}$로 올라가게 하자.
+그러면 $X$를 $U$로, $Z$를 $U \times_X Z$로, $Q$를 제한
+$Q|_U$로, $\overline{x}$를 $\overline{u}$로 바꿀 수 있다.
+따라서 $X = \Spec(A)$가 아핀이라고 가정해도 된다.
+$I \subset A$를 $Z$를 정의하는 아이디얼이라 하자.
+$i : Z \to X$가 유한 표시이므로 아이디얼
+$I = (f_1, \ldots, f_r)$는 유한 생성이다. 대상 $Q$는 $A$-가군의
+복합체 $M^\bullet$에서 온다. 『대수공간의 유도 범주』의 보조정리 \ref{spaces-perfect-lemma-derived-quasi-coherent-small-etale-site}와
+『스킴의 유도 범주』의 보조정리 \ref{perfect-lemma-affine-compare-bounded}을 보라.
+$Q$의 코호몰로지 층들이 $Z$ 위에 지지되므로 각 $f \in I$에 대하여
+국소화 $M^\bullet_f$는 비순환이다. $x \in H^p(M^\bullet)$를 택하자.
+위 사실에 의해 각 $i$에 대하여 $H^p(M^\bullet)$에서
+$f_i^{n_i}x = 0$이 되게 하는 $n_i$를 찾을 수 있다.
+그러면 $n = \sum n_i$라 할 때 $I^n$이 $x$를 소멸시킨다.
+따라서 $H^p(M^\bullet)$는 $I$-멱 꼬임이다. 환 준동형
+$A \to \mathcal{O}_{X, \overline{x}}$가 평탄이고
+$I_{\overline{x}} = I\mathcal{O}_{X, \overline{x}}$이므로 결론을 얻는다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-formal-glueing-on-closed}
+$S$를 스킴이라 하자. $f : Y \to X$를 $S$ 위 대수공간의 사상이라 하자.
+% P10-E0581
+$Z \to X$를 유한 표시인 닫힌 몰입이라 하자. $f^{-1}Z \to Z$가 동형이고
+$f$가 $f^{-1}Z$의 모든 점에서 평탄이라고 가정하자.
+$|f^{-1}Z|$ 위에 지지된 $D_\QCoh(\mathcal{O}_Y)$의 임의의 대상 $Q$에 대하여
+$Lf^*Rf_*Q = Q$이다.
+\end{lemma}
+
+\begin{proof}
+표준 사상 $Lf^*Rf_*Q \to Q$가 동형임을 $\overline{y}$에서 줄기를
+확인하여 보이겠다. $\overline{y}$가 $f^{-1}Z$에 속하지 않으면 양변이
+모두 영이므로 결과가 성립한다. $\overline{y}$의 상 $\overline{x}$가
+$Z$에 속한다고 가정하자. 보조정리 \ref{spaces-pushouts-lemma-stalk-pushforward-with-support}에 의해
+$Rf_*Q_{\overline{x}} = Q_{\overline{y}}$이고, $f$가 $\overline{y}$에서
+평탄이므로
+$$
+(Lf^*Rf_*Q)_{\overline{y}} =
+(Rf_*Q)_{\overline{x}}
+\otimes_{\mathcal{O}_{X, \overline{x}}}
+\mathcal{O}_{Y, \overline{y}} =
+Q_{\overline{y}} \otimes_{\mathcal{O}_{X, \overline{x}}}
+\mathcal{O}_{Y, \overline{y}}
+$$
+임을 알 수 있다. 따라서 표준 사상
+$$
+Q_{\overline{y}} \otimes_{\mathcal{O}_{X, \overline{x}}}
+\mathcal{O}_{Y, \overline{y}}
+\longrightarrow Q_{\overline{y}}
+$$
+이 유도 범주에서 동형임을 확인해야 한다.
+$I_{\overline{x}} \subset \mathcal{O}_{X, \overline{x}}$를 $Z$를 정의하는
+아이디얼층의 줄기라 하자.
+% P10-E0581
+$Z \to X$가 국소 유한 표시이므로 이 아이디얼은 유한 생성이고,
+$Y$ 위의 $Q$에 보조정리 \ref{spaces-pushouts-lemma-stalk-of-module-with-support}를 적용하면
+$Q_{\overline{y}}$의 코호몰로지 군들은
+$I_{\overline{y}} = I_{\overline{x}}\mathcal{O}_{Y, \overline{y}}$-멱
+꼬임이다. 따라서 이들은 $I_{\overline{x}}$-멱 꼬임이기도 하다.
+환 준동형
+$\mathcal{O}_{X, \overline{x}} \to \mathcal{O}_{Y, \overline{y}}$는
+평탄이고, $f^{-1}Z \to Z$가 동형이라고 가정했으므로
+$I_{\overline{x}}$와 $I_{\overline{y}}$로 각각 나눈 뒤 동형을 유도한다.
+그러므로 『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-neighbourhood-isomorphism}에 의해
+$Q_{\overline{y}} \otimes_{\mathcal{O}_{X, \overline{x}}}
+\mathcal{O}_{Y, \overline{y}}$의 코호몰로지 가군들은
+$Q_{\overline{y}}$의 코호몰로지 가군들과 같고, 이로써 증명이 끝난다.
+\end{proof}
+
+\begin{situation}
+\label{spaces-pushouts-situation-formal-glueing}
+여기서 $S$는 밑스킴이고, $f : Y \to X$는 $S$ 위 대수공간의
+준콤팩트 준분리 사상이며, $Z \to X$는 유한 표시인 닫힌 몰입이다.
+$f^{-1}(Z) \to Z$가 동형이고 $f$가 모든 점
+$x \in |f^{-1}Z|$에서 평탄이라고 가정한다.
+$U = X \setminus Z$ 및 $V = Y \setminus f^{-1}(Z)$로 둔다.
+그림은 다음과 같다.
+$$
+\xymatrix{
+V \ar[r]_{j'} \ar[d]_{f|_V} & Y \ar[d]^f \\
+U \ar[r]^j & X
+}
+$$
+\end{situation}
+
+\noindent
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서
+$\textit{QCoh}(Y \to X, Z)$를 다음 삼중항
+$(\mathcal{H}, \mathcal{G}, \varphi)$들의 범주로 정의한다.
+$\mathcal{H}$는 준연접 $\mathcal{O}_U$-가군층이고,
+$\mathcal{G}$는 준연접 $\mathcal{O}_Y$-가군층이며,
+$\varphi : f^*\mathcal{H} \to \mathcal{G}|_V$는
+$\mathcal{O}_V$-가군의 동형이다. $\mathcal{F}$를 계
+$(\mathcal{F}|_U, f^*\mathcal{F}, can)$으로 보내는 표준 함자
+\begin{equation}
+\label{spaces-pushouts-equation-formal-glueing-modules}
+\QCoh(\mathcal{O}_X) \longrightarrow \textit{QCoh}(Y \to X, Z)
+\end{equation}
+가 있다. 아핀 경우에 주어진 증명과 유사하게 반대 방향의 함자를
+구성한다. 대상 $(\mathcal{H}, \mathcal{G}, \varphi)$에
+$\mathcal{O}_X$-가군
+\begin{equation}
+\label{spaces-pushouts-equation-reverse}
+\Ker(j_*\mathcal{H} \oplus f_*\mathcal{G} \to (f \circ j')_*\mathcal{G}|_V)
+\end{equation}
+을 대응시킨다. $Z \to X$가 유한 표시이므로 $j$와 $j'$는
+준콤팩트 사상임을 유의하라. 따라서 $f_*$, $j_*$ 및
+$(f \circ j')_*$는 준연접 가군을 준연접 가군으로 보낸다
+(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-pushforward}). 그러므로 가군
+(\ref{spaces-pushouts-equation-reverse})은 준연접이다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-adjoint}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자
+(\ref{spaces-pushouts-equation-reverse})은 함자
+(\ref{spaces-pushouts-equation-formal-glueing-modules})의 오른쪽 수반이다.
+\end{lemma}
+
+\begin{proof}
+이는 $f^*$와 $f_*$의 수반성 및 $j^*$와 $j_*$의 수반성에서 쉽게
+따라온다. 세부사항은 생략한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-reverse-commutes-with-flat-base-change}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 $X' \to X$를 대수공간의
+평탄 사상이라 하자. $Z' = X' \times_X Z$ 및
+$Y' = X' \times_X Y$로 두자. 역상 함자 $\QCoh(\mathcal{O}_X) \to \QCoh(\mathcal{O}_{X'})$와
+$\QCoh(Y \to X, Z) \to \QCoh(Y' \to X', Z')$는 함자
+(\ref{spaces-pushouts-equation-reverse}) 및
+(\ref{spaces-pushouts-equation-formal-glueing-modules})와 양립한다.
+\end{lemma}
+
+\begin{proof}
+역상은 역상과 가환하고, 평탄 역상은 준콤팩트 준분리 사상을 따른
+직상과 가환하기 때문이다. 『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-flat-base-change-cohomology}를 보라.
+\end{proof}
+
+\begin{proposition}
+\label{spaces-pushouts-proposition-formal-glueing-modules}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자
+(\ref{spaces-pushouts-equation-formal-glueing-modules})는 동치이고, 그 준역함자는
+(\ref{spaces-pushouts-equation-reverse})로 주어진다.
+\end{proposition}
+
+\begin{proof}
+먼저 $X$와 $Y$가 아핀 스킴이고 사상 $f$가 평탄인 특수한 경우를
+다룬다. $X = \Spec(R)$ 및 $Y = \Spec(S)$라 하자. 그러면 $f$는
+평탄 환 준동형 $R \to S$에 대응한다. 또한 $Z \subset X$는 유한 생성
+아이디얼 $I \subset R$로 잘려 나온다. 생성원
+$f_1, \ldots, f_t \in I$를 택하자. 가군을 통한 준연접 가군의 기술
+(『스킴』의 절 \ref{schemes-section-quasi-coherent-affine})에 의해
+범주 $\textit{QCoh}(Y \to X, Z)$는 『가환대수 심화』의 주 \ref{more-algebra-remark-glueing-data}의 범주
+$\text{Glue}(R \to S, f_1, \ldots, f_t)$와 표준적으로 동치이고,
+이 동치 아래에서 함자 (\ref{spaces-pushouts-equation-formal-glueing-modules})와
+(\ref{spaces-pushouts-equation-reverse})는 함자 $\text{Can}$과 $H^0$에 각각 대응한다.
+따라서 이 경우 결과는 『가환대수 심화』의 명제 \ref{more-algebra-proposition-equivalence}에서 따라온다.
+
+\medskip\noindent
+일반적인 경우로 돌아가자. $\mathcal{F}$를 $X$ 위의 준연접 가군이라 하자.
+다음 사상
+$$
+\alpha :
+\mathcal{F}
+\longrightarrow
+\Ker\left(j_*\mathcal{F}|_U \oplus f_*f^*\mathcal{F} \to
+(f \circ j')_*f^*\mathcal{F}|_V\right)
+$$
+이 동형임을 보이겠다. $(\mathcal{H}, \mathcal{G}, \varphi)$를
+$\QCoh(Y \to X, Z)$의 대상이라 하자. 다음 두 사상
+$$
+\beta :
+f^*\Ker\left(
+j_*\mathcal{H} \oplus f_*\mathcal{G} \to (f \circ j')_*\mathcal{G}|_V
+\right)
+\longrightarrow
+\mathcal{G}
+$$
+및
+$$
+\gamma :
+j^*\Ker\left(
+j_*\mathcal{H} \oplus f_*\mathcal{G} \to (f \circ j')_*\mathcal{G}|_V
+\right)
+\longrightarrow
+\mathcal{H}
+$$
+이 동형임을 보이겠다. 이 명제들을 보이려면 줄기를 살피는 것으로 충분하다.
+$\overline{y}$를 $X$의 기하점 $\overline{x}$로 가는 $Y$의 기하점이라 하자.
+
+\medskip\noindent
+$\QCoh(Y \to X, Z)$의 대상
+$(\mathcal{H}, \mathcal{G}, \varphi)$를 고정하자. 보조정리 \ref{spaces-pushouts-lemma-stalk-formal-glueing}과 도식 추적(생략)에 의해 표준 사상
+$$
+\Ker(j_*\mathcal{H} \oplus f_*\mathcal{G} \to
+(f \circ j')_*\mathcal{G}|_V)_{\overline{x}}
+\longrightarrow
+\Ker(
+j_*\mathcal{H}_{\overline{x}} \oplus \mathcal{G}_{\overline{y}}
+\to
+j'_*\mathcal{G}_{\overline{y}}
+)
+$$
+은 동형이다.
+
+\medskip\noindent
+특히 $\overline{y}$가 $V$의 기하점이면
+$j'_*\mathcal{G}_{\overline{y}} = \mathcal{G}_{\overline{y}}$이고,
+따라서 이 핵은 $\mathcal{H}_{\overline{x}}$와 같다. 이로부터 이 경우
+% P10-E0024
+$\alpha_{\overline{x}}$, $\beta_{\overline{x}}$ 및
+$\beta_{\overline{y}}$가 동형임이 쉽게 따라온다.
+
+\medskip\noindent
+다음으로 $\overline{y}$가 $f^{-1}Z$의 점이라고 가정하자.
+$I_{\overline{x}} \subset \mathcal{O}_{X, \overline{x}}$ 및
+각각\ $I_{\overline{y}} \subset \mathcal{O}_{Y, \overline{y}}$를
+$Z$ 및 각각\ $f^{-1}Z$를 잘라 내는 아이디얼의 줄기라 하자.
+그러면 $I_{\overline{x}}$는 유한 생성 아이디얼이고,
+$I_{\overline{y}} = I_{\overline{x}}\mathcal{O}_{Y, \overline{y}}$이며,
+$\mathcal{O}_{X, \overline{x}} \to \mathcal{O}_{Y, \overline{y}}$는
+평탄 국소 준동형으로서 동형
+$\mathcal{O}_{X, \overline{x}}/I_{\overline{x}} =
+\mathcal{O}_{Y, \overline{y}}/I_{\overline{y}}$를 유도한다.
+이제 범주들의 도식
+$$
+\xymatrix{
+\QCoh(\mathcal{O}_X) \ar[r]_-{(\ref{spaces-pushouts-equation-formal-glueing-modules})} \ar[d] &
+\QCoh(Y \to X, Z) \ar[d] \ar@/_2pc/[l]^{(\ref{spaces-pushouts-equation-reverse})} \\
+\text{Mod}_{\mathcal{O}_{X, \overline{x}}} \ar[r]^-{\text{Can}} &
+\text{Glue}(\mathcal{O}_{X, \overline{x}} \to \mathcal{O}_{Y, \overline{y}},
+f_1, \ldots, f_t) \ar@/^2pc/[l]_{H^0}
+}
+$$
+을 사용하여 부트스트랩할 수 있다. 즉 증명의 첫 문단에서처럼
+$$
+\text{Glue}(\mathcal{O}_{X, \overline{x}} \to \mathcal{O}_{Y, \overline{y}},
+f_1, \ldots, f_t)
+=
+\QCoh(\Spec(\mathcal{O}_{Y, \overline{y}}) \to
+\Spec(\mathcal{O}_{X, \overline{x}}), V(I_{\overline{x}}))
+$$
+로 식별한다. 오른쪽 수직 함자는 역상으로 주어지고 안쪽 정사각형이
+가환임은 명백하다. 증명의 셋째 문단에서 구한 핵의 줄기 계산과
+보조정리 \ref{spaces-pushouts-lemma-stalk-of-pushforward}를 함께 사용하면 곡선 화살표를
+이용한 바깥쪽 정사각형도 가환한다. 따라서 증명의 첫 문단에서 다룬
+아핀 스킴의 평탄 사상인 경우를 사용하여 결론을 얻는다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-derived-equivalent}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자 $Rf_*$는
+$D_{\QCoh, |f^{-1}Z|}(\mathcal{O}_Y)$와
+$D_{\QCoh, |Z|}(\mathcal{O}_X)$ 사이의 동치를 유도하며,
+그 준역함자는 $Lf^*$로 주어진다.
+\end{lemma}
+
+\begin{proof}
+$f$가 준콤팩트 준분리이므로 $Rf_*$는
+$D_{\QCoh, |f^{-1}Z|}(\mathcal{O}_Y)$에서
+$D_{\QCoh, |Z|}(\mathcal{O}_X)$로 가는 함자를 정의한다.
+『대수공간의 유도 범주』의 보조정리 \ref{spaces-perfect-lemma-quasi-coherence-direct-image}를 보라.
+『대수공간의 유도 범주』의 보조정리 \ref{spaces-perfect-lemma-quasi-coherence-pullback}에 의해 $Lf^*$는
+$D_{\QCoh, |Z|}(\mathcal{O}_X)$를
+$D_{\QCoh, |f^{-1}Z|}(\mathcal{O}_Y)$ 안으로 보낸다.
+보조정리 \ref{spaces-pushouts-lemma-formal-glueing-on-closed}에서
+$D_{\QCoh, |f^{-1}Z|}(\mathcal{O}_Y)$의 $Q$에 대하여
+$Lf^*Rf_*Q = Q$임을 보였다. 『유도 범주』의 보조정리 \ref{derived-lemma-fully-faithful-adjoint-kernel-zero}의 쌍대에 의해,
+증명을 끝내려면 $D_{\QCoh, |Z|}(\mathcal{O}_X)$의 $K$에 대하여
+$Lf^*K = 0$이면 $K = 0$임을 보이는 것으로 충분하다. 이는 $f$가
+$f^{-1}Z$의 모든 점에서 평탄이라는 사실과 $f^{-1}Z \to Z$가
+전사라는 사실에서 따라온다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-dominate-by-fpqc-covering}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 모음
+$\{U \to X, Y \to X\}$를 세분하는 fpqc 덮개
+$\{X_i \to X\}_{i \in I}$가 존재한다.
+\end{lemma}
+
+\begin{proof}
+fpqc 덮개의 정의와 일반 성질에 대해서는 『스킴 위의 위상』의 절 \ref{topologies-section-fpqc}를 참조한다. 특히 먼저 $X_i$가 아핀인
+에탈 덮개 $\{X_i \to X\}$를 택하고 $Y$, $Z$, $U$를 각 $X_i$로
+밑변환하여 $X$가 아핀인 경우로 환원할 수 있다. 이 경우 $U$는
+준콤팩트이므로 아핀 열린집합들의 유한 합집합
+$U = U_1 \cup \ldots \cup U_n$이다. 그러면 $Z$가 준콤팩트이므로
+$f^{-1}Z$도 준콤팩트이다. 따라서 아핀 스킴 $W$와 에탈 사상
+$h : W \to Y$를 택하여 $h^{-1}f^{-1}Z \to f^{-1}Z$가 전사가 되게
+할 수 있다. $W = \Spec(B)$ 및 $h^{-1}f^{-1}Z = V(J)$라 하자.
+여기서 $J \subset B$는 유한형 아이디얼이다. 『프로에탈 코호몰로지』의 보조정리 \ref{proetale-lemma-localization}에 의해 국소화 $B \to B'$가
+존재하여 $\Spec(B')$의 점들은 정확히 $W = \Spec(B)$에서
+$h^{-1}f^{-1}Z = V(J)$로 특수화되는 점들에 대응한다. 가정에 의해
+$f : Y \to X$가 $f^{-1}Z$의 모든 점에서 평탄이므로 합성
+$\Spec(B') \to \Spec(B) = W \to Y \to X$는 평탄이다. 그러면
+$\{\Spec(B') \to X, U_1 \to X, \ldots, U_n \to X\}$는
+『스킴 위의 위상』의 보조정리 \ref{topologies-lemma-recognize-fpqc-covering}에 의해
+fpqc 덮개이다.
+\end{proof}
+
+\section{대수공간의 형식적 접합}
+\label{spaces-pushouts-section-formal-glueing-spaces}
+
+\noindent
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 다음 형태의 $S$ 위 대수공간의
+가환도식들의 범주 $\textit{Spaces}(Y \to X, Z)$를 생각한다.
+$$
+\xymatrix{
+U' \ar[d] & V' \ar[l] \ar[d] \ar[r] & Y' \ar[d] \\
+U & V \ar[l] \ar[r] & Y
+}
+$$
+여기서 두 정사각형은 모두 카르테시안이다. $X' \to X$를 사상들
+$U \times_X X' \leftarrow V \times_X X' \rightarrow Y \times_X X'$로
+보내는 표준 함자
+\begin{equation}
+\label{spaces-pushouts-equation-formal-glueing-spaces}
+\textit{Spaces}/X \longrightarrow \textit{Spaces}(Y \to X, Z)
+\end{equation}
+가 있다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-equivalence-on-affine}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자
+(\ref{spaces-pushouts-equation-formal-glueing-spaces})는 다음 동치들로 제한된다.
+\begin{enumerate}
+\item $X$ 위에서 아핀인 대수공간들의 범주로부터,
+$U' \to U$, $V' \to V$, $Y' \to Y$가 아핀인
+$(U' \leftarrow V' \rightarrow Y')$들로 이루어진
+$\textit{Spaces}(Y \to X, Z)$의 충만한 부분범주로 가는 동치,
+\item 닫힌 몰입 $X' \to X$들의 범주로부터,
+$U' \to U$, $V' \to V$, $Y' \to Y$가 닫힌 몰입인
+$(U' \leftarrow V' \rightarrow Y')$들로 이루어진
+$\textit{Spaces}(Y \to X, Z)$의 충만한 부분범주로 가는 동치,
+\item 유한 사상들에 대한 (2)와 같은 명제.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$X$ 위에서 아핀인 대수공간들의 범주는 준연접
+$\mathcal{O}_X$-대수층 $\mathcal{A}$들의 범주와 동치이다.
+$U' \to U$, $V' \to V$, $Y' \to Y$가 아핀인
+$(U' \leftarrow V' \rightarrow Y')$들로 이루어진
+$\textit{Spaces}(Y \to X, Z)$의 충만한 부분범주는
+$\QCoh(Y \to X, Z)$의 대수 대상들의 범주와 동치이다.
+두 경우 모두 이는 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-affine-equivalence-algebras}에서 따라오며,
+준역함자는 임의의 밑변환과 가환하는 상대 스펙트럼 구성으로 주어진다
+(『대수공간의 사상』의 정의 \ref{spaces-morphisms-definition-relative-spec}). 따라서 보조정리의 (1)은
+명제 \ref{spaces-pushouts-proposition-formal-glueing-modules}에서 따라온다.
+
+\medskip\noindent
+% P10-E0025
+(2)의 충만충실성은 (1)에서 따라온다. 본질적으로 전사성을 위해 (1)에 의해,
+$X' \to X$가 닫힌 몰입일 필요충분조건이
+$U \times_X X' \to U$와 $Y \times_X X' \to Y$가 모두 닫힌
+몰입인 것임을 보이는 문제로 환원한다. 보조정리 \ref{spaces-pushouts-lemma-dominate-by-fpqc-covering}에 의해 모음
+$\{U \to X, Y \to X\}$는 fpqc 덮개로 세분될 수 있다. 따라서 결과는
+『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-descending-property-closed-immersion}에서 따라온다.
+
+\medskip\noindent
+(3)에 대해서는 (2)를 증명한 논증과 『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-descending-property-finite}를 사용하라.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-reflects-isomorphisms}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자
+(\ref{spaces-pushouts-equation-formal-glueing-spaces})는 동형을 반영한다.
+\end{lemma}
+
+\begin{proof}
+밑변환에 대한 형식적 논증에 의해 이는 다음 문제로 환원된다.
+$U \times_X X' \to U$와 $Y \times_X X' \to Y$가 동형인 대수공간의
+사상 $a : X' \to X$는 동형이다. 보조정리 \ref{spaces-pushouts-lemma-dominate-by-fpqc-covering}에 의해 모음
+$\{U \to X, Y \to X\}$는 fpqc 덮개로 세분될 수 있다. 따라서 결과는
+『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-descending-property-isomorphism}에서 따라온다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-fully-faithful-on-separated}
+상황 \ref{spaces-pushouts-situation-formal-glueing}에서 함자
+(\ref{spaces-pushouts-equation-formal-glueing-spaces})는 $X$ 위에서 분리인 대수공간들에
+대해 충만충실하다. 더 정확히 말하면 $X'_2 \to X$가 분리일 때마다 전단사
+$$
+\Mor_X(X'_1, X'_2)
+\longrightarrow
+\Mor_{\textit{Spaces}(Y \to X, Z)}(F(X'_1), F(X'_2))
+$$
+를 유도한다.
+\end{lemma}
+
+\begin{proof}
+$X'_2 \to X$가 분리이므로 $X$ 위의 사상 $X'_1 \to X'_2$의 그래프
+$i : X'_1 \to X'_1 \times_X X'_2$는 닫힌 몰입이다. 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-semi-diagonal}을 보라. 또한 닫힌 몰입
+$i : T \to X'_1 \times_X X'_2$가 사상의 그래프일 필요충분조건은
+$\text{pr}_1 \circ i$가 동형인 것이다. 다음 각각에 대해서도 마찬가지다.
+\begin{enumerate}
+\item $U$ 위의 사상 $U \times_X X'_1 \to U \times_X X'_2$의 그래프,
+\item $V$ 위의 사상 $V \times_X X'_1 \to V \times_X X'_2$의 그래프,
+\item $Y$ 위의 사상 $Y \times_X X'_1 \to Y \times_X X'_2$의 그래프.
+\end{enumerate}
+더욱이 (1), (2), (3)의 사상들이 서로 맞물려 범주
+$\textit{Spaces}(Y \to X, Z)$의 사상을 이루면, 이 그래프들은 서로 맞물려
+$
+\textit{Spaces}(Y \times_X (X'_1 \times_X X'_2) \to X'_1 \times_X X'_2,
+Z \times_X (X'_1 \times_X X'_2))
+$
+의 대상을 이룬다.
+% P10-E0582
+그 세 사상은 닫힌 몰입이다. 보조정리 \ref{spaces-pushouts-lemma-equivalence-on-affine}와
+\ref{spaces-pushouts-lemma-reflects-isomorphisms}를 적용하면 증명이 끝난다.
+\end{proof}
+
+\section{접합과 Beauville--Laszlo 정리}
+\label{spaces-pushouts-section-glueing-beauville-laszlo}
+
+\noindent
+$R \to R'$를 환 준동형이라 하고 $f \in R$를 다음이 짧은 완전열이
+되게 하는 원소라 하자.
+$$
+0 \to R \to R_f \oplus R' \to R'_f \to 0
+$$
+그러면 모든 $n$에 대하여 $R/f^nR \cong R'/f^nR'$이고,
+$(R \to R', f)$는 『가환대수 심화』의 절 \ref{more-algebra-section-beauville-laszlo}의 의미에서 접합 쌍이다.
+$X = \Spec(R)$, $U = \Spec(R_f)$, $X' = \Spec(R')$ 및
+$U' = \Spec(R'_f)$로 두자. 그림은 다음과 같다.
+$$
+\xymatrix{
+U' \ar[r] \ar[d] & X' \ar[d] \\
+U \ar[r] & X
+}
+$$
+이 상황에서 다음과 같이 두 정사각형이 모두 카르테시안인 대수공간의
+가환도식들을 대상으로 하고 사상을 명백한 방식으로 정의한 범주
+$\textit{Spaces}(U \leftarrow U' \to X')$를 생각할 수 있다.
+$$
+\xymatrix{
+V \ar[d] & V' \ar[l] \ar[d] \ar[r] & Y' \ar[d] \\
+U & U' \ar[l] \ar[r] & X'
+}
+$$
+% P10-E0026
+이 범주의 한 대상은 화살표를 표기에서 생략하여 $(V, V', Y')$로
+나타내겠다. 밑변환으로 주어지는 함자
+\begin{equation}
+\label{spaces-pushouts-equation-beauville-laszlo-glueing-spaces}
+\textit{Spaces}/X
+\longrightarrow
+\textit{Spaces}(U \leftarrow U' \to X')
+\end{equation}
+가 있으며, 이는 $Y \mapsto (U \times_X Y, U' \times_X Y, X' \times_X Y)$이다.
+
+\medskip\noindent
+『가환대수 심화』의 절 \ref{more-algebra-section-beauville-laszlo}에서
+모든 $R$-가군 $M$이 그 접합 데이터로부터 복원되지는 않음을 보았다.
+마찬가지로 함자 (\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces})는
+$X$ 위의 모든 공간의 범주에서 충만충실하지 않다. $X$ 위 대수공간의
+적절한 부분범주를 골라내려면 보조정리가 필요하다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueable}
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자. $Y$를 $X$ 위의
+대수공간이라 하자. 다음은 동치이다.
+\begin{enumerate}
+\item $Y_i$가 아핀이고 $\Gamma(Y_i, \mathcal{O}_{Y_i})$가
+$R$-가군으로서 접합 가능한 에탈 덮개
+$\{Y_i \to Y\}_{i \in I}$가 존재한다.
+\item $W$가 아핀인 모든 에탈 사상 $W \to Y$에 대하여
+$\Gamma(W, \mathcal{O}_W)$는 접합 가능한 $R$-가군이다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(2)가 (1)을 함의함은 즉시 알 수 있다. $\{Y_i \to Y\}$가 (1)과
+같다고 가정하고 $W \to Y$를 (2)와 같다고 하자. 그러면
+$\{Y_i \times_Y W \to W\}_{i \in I}$는 에탈 덮개이고,
+이를 $W_j$가 아핀인 에탈 덮개
+$\{W_j \to W\}_{j = 1, \ldots, m}$으로 세분할 수 있다
+(『스킴 위의 위상』의 보조정리 \ref{topologies-lemma-etale-affine}). 따라서 증명을
+끝내려면 다음 세 대수적 명제를 보이는 것으로 충분하다.
+\begin{enumerate}
+\item $R \to A \to B$가 환 준동형이고 $A \to B$가 에탈이며
+$A$가 $R$-가군으로서 접합 가능하면, $B$도 $R$-가군으로서 접합 가능하다.
+\item 접합 가능한 $R$-가군들의 유한 곱은 접합 가능하다.
+\item $R \to A \to B$가 환 준동형이고 $A \to B$가 충실 에탈이며
+$B$가 $R$-가군으로서 접합 가능하면, $A$도 $R$-가군으로서 접합 가능하다.
+\end{enumerate}
+실제로 첫째 명제는 $\Gamma(W_j, \mathcal{O}_{W_j})$가 접합 가능한
+$R$-가군임을 함의하고, 둘째 명제는
+$\prod \Gamma(W_j, \mathcal{O}_{W_j})$가 접합 가능한 $R$-가군임을
+함의하며, 셋째 명제는 $\Gamma(W, \mathcal{O}_W)$가 접합 가능한
+$R$-가군임을 함의한다.
+
+\medskip\noindent
+에탈 $R$-대수 준동형 $A \to B$를 생각하자.
+$A' = A \otimes_R R'$ 및
+$B' = B \otimes_R R' = A' \otimes_A B$로 두자. 그러면 명제 (1)과
+(3)은 다음 사실들에서 따라온다. (a) $A$, 각각\ $B$가 접합 가능일
+필요충분조건은 열
+$$
+0 \to A \to A_f \oplus A' \to A'_f \to 0,
+\quad\text{각각}\quad
+0 \to B \to B_f \oplus B' \to B'_f \to 0,
+$$
+이 완전한 것이고, (b) 둘째 열은 첫째 열에 함자
+$- \otimes_A B$를 적용한 것과 같으며, (c) $A \to B$의
+(충실) 평탄성을 사용한다. (2)의 증명은 생략한다.
+\end{proof}
+
+\noindent
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자.
+$X = \Spec(R)$ 위의 대수공간 $Y$가 보조정리 \ref{spaces-pushouts-lemma-glueable}의 동치 조건들을 만족할 때, 이를
+{\it $(R \to R', f)$에 대해 접합 가능}이라고 하겠다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueing-affines}
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자. 함자
+(\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces})는
+$(R \to R', f)$에 대해 접합 가능한 아핀 $Y/X$들의 범주와,
+$V$, $V'$, $Y'$가 아핀인 $\textit{Spaces}(U \leftarrow U' \to X')$의
+대상 $(V, V', Y')$들로 이루어진 충만한 부분범주 사이의 동치로 제한된다.
+\end{lemma}
+
+\begin{proof}
+$(V, V', Y')$를 $V$, $V'$, $Y'$가 아핀인
+$\textit{Spaces}(U \leftarrow U' \to X')$의 대상이라 하자.
+$V = \Spec(A_1)$ 및 $Y' = \Spec(A')$라 쓰자. 범주
+$\textit{Spaces}(U \leftarrow U' \to X')$의 정의에 의해,
+$V'$는 $A_1 \otimes_{R_f} R'_f = A_1 \otimes_R R'$의 스펙트럼이자
+$A'_f$의 스펙트럼이다. 따라서 $R'_f$-대수의 동형
+$\varphi : A'_f \to A_1 \otimes_R R'$를 얻는다.
+『가환대수 심화』의 정리 \ref{more-algebra-theorem-BL-glueing}에 의해
+유일한 접합 가능 $R$-가군 $A$와 $\varphi$와 양립하는 가군 동형
+$A_f \to A_1$ 및 $A \otimes_R R' \to A'$가 존재한다. 열
+$$
+0 \to A \to A_1 \oplus A' \to A'_f \to 0
+$$
+이 짧은 완전열이므로 $A_1$과 $A'$ 위의 곱셈은 $A$ 위에 유일한
+$R$-대수 구조를 정의하며, 이 구조에 대해 사상 $A \to A_1$과
+$A \to A'$는 환 준동형이다. 이 구성이 보조정리의 명제에 언급된
+부분범주들로 제한한 함자
+(\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces})의 준역함자를 정의한다는
+확인은 생략한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueing-affines-etale}
+$P$를 다음 사상 성질 중 하나라 하자.
+``유한'', ``닫힌 몰입'', ``평탄'', ``유한형'',
+``평탄이고 유한 표시'', ``에탈''.
+보조정리 \ref{spaces-pushouts-lemma-glueing-affines}의 동치 아래에서 $P$를 갖는 사상들은
+각 성분이 $P$를 갖는 삼중항의 사상들에 대응한다.
+\end{lemma}
+
+\begin{proof}
+$P'$을 다음 환 준동형의 성질 중 하나라 하자.
+``유한'', ``전사'', ``평탄'', ``유한형'',
+``평탄이고 유한 표시'', ``에탈''.
+이를 대수로 번역하면 명제는 다음과 같다. $A \to B$가
+$R$-대수 준동형이고 $A$와 $B$가 $(R \to R', f)$에 대해 접합
+가능이면, $A_f \to B_f$와
+$A \otimes_R R' \to B \otimes_R R'$가 $P'$를 가질 필요충분조건은
+$A \to B$가 $P'$를 갖는 것이다.
+
+\medskip\noindent
+『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-faithful-descent} 및
+\ref{more-algebra-lemma-BL-flat}에 의해 $P'$이 ``유한'' 또는
+``평탄''일 때 이 대수적 명제가 성립한다.
+
+\medskip\noindent
+$A_f \to B_f$와 $A \otimes_R R' \to B \otimes_R R'$가 전사이면,
+$N = B/A$는 $N_f = 0$이고 $N \otimes_R R' = 0$인 $R$-가군이므로
+『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-BL-faithful}에 의해
+영이다. 따라서 $A \to B$는 전사이다.
+
+\medskip\noindent
+$A_f \to B_f$와 $A \otimes_R R' \to B \otimes_R R'$가 유한형이면,
+$A$-대수 준동형 $A[x_1, \ldots, x_n] \to B$를 택하여
+$A_f[x_1, \ldots, x_n] \to B_f$와
+$(A \otimes_R R')[x_1, \ldots, x_n] \to B \otimes_R R'$가 전사가
+되게 할 수 있다(작은 세부사항은 생략한다). 앞의 결과에 의해
+$A[x_1, \ldots, x_n] \to B$가 전사라고 결론내린다. 따라서
+$A \to B$는 유한형이다.
+
+\medskip\noindent
+$A_f \to B_f$와 $A \otimes_R R' \to B \otimes_R R'$가 평탄이고
+유한 표시이면, 이미 보인 사실에 의해 $A \to B$는 평탄이고 유한형이다.
+전사 $A[x_1, \ldots, x_n] \to B$를 택하고 그 핵을 $I$로 나타내자.
+$B$가 $A$ 위에서 평탄이므로 $I_f$는
+$A_f[x_1, \ldots, x_n] \to B_f$의 핵이고, $I \otimes_R R'$는
+$A \otimes_R R'[x_1, \ldots, x_n] \to B \otimes_R R'$의 핵이다.
+따라서 $I_f$는 유한 $A_f[x_1, \ldots, x_n]$-가군이고,
+$I \otimes_R R'$는 유한
+$(A \otimes_R R')[x_1, \ldots, x_n]$-가군이다. $I$를
+$A[x_1, \ldots, x_n]$ 위의 가군으로 보아 『가환대수 심화』의 보조정리 \ref{more-algebra-lemma-faithful-descent}를 적용하면 $I$가 유한 생성
+아이디얼임을 얻고, 따라서 $A \to B$는 평탄이고 유한 표시이다.
+
+\medskip\noindent
+$A_f \to B_f$와 $A \otimes_R R' \to B \otimes_R R'$가 에탈이면,
+이미 보인 사실에 의해 $A \to B$는 평탄이고 유한 표시이다.
+$\Spec(B) \to \Spec(A)$의 섬유들은
+$\Spec(B_f) \to \Spec(A_f)$의 섬유 또는
+$\Spec(B/fB) \to \Spec(A/fA)$의 섬유와 동형이므로
+$A \to B$가 비분기라고 결론내린다. 『스킴의 사상』의 보조정리 \ref{morphisms-lemma-unramified-over-field} 및
+\ref{morphisms-lemma-unramified-etale-fibres}를 보라. 예를 들어
+『스킴의 사상』의 보조정리 \ref{morphisms-lemma-flat-unramified-etale}에 의해
+$A \to B$가 에탈이라고 결론내린다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueing-f}
+% P10-E0583
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자. 함자
+(\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces})는
+$(R \to R', f)$에 대해 접합 가능한 대수공간 $Y/X$들로 이루어진
+충만한 부분범주에서 충실하다.
+\end{lemma}
+
+\begin{proof}
+% P10-E0583
+$f, g : Y \to Z$를 $X$ 위 대수공간의 두 사상이라 하자.
+$Y$와 $Z$가 $(R \to R', f)$에 대해 접합 가능이고 $f$와 $g$가 범주
+$\textit{Spaces}(U \leftarrow U' \to X')$의 같은 사상으로 보내진다고 하자.
+$f$와 $g$의 등화자 $E \to Y$가 동형임을 보여야 한다. $Y$ 위에서
+에탈 국소적으로 작업하여 $Y$가 아핀 스킴이라고 가정할 수 있다.
+그러면 $E$는 스킴이고 사상 $E \to Y$는 단사사상이고 국소 준유한이다.
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-properties-diagonal}을 보라. 더욱이
+$E \to Y$를 $U$와 $X'$로 밑변환하면 동형이다. $Y$는 아핀 열린집합
+$V = U \times_X Y$와 아핀 닫힌집합 $V(f) \times_X Y$의 분리합이므로,
+$E$가 이들의 동형인 역상들의 분리합이라고 결론내린다. 특히 $E$는
+준콤팩트이다. Zariski 주정리(『사상 심화』의 보조정리 \ref{more-morphisms-lemma-quasi-finite-separated-pass-through-finite})에 의해
+$E$가 준아핀이라고 결론내린다. $B = \Gamma(E, \mathcal{O}_E)$ 및
+$A = \Gamma(Y, \mathcal{O}_Y)$로 두면 $R$-대수 준동형
+$A \to B$를 얻는다. $E \to Y$를 $U$와 $X'$로 밑변환하면 동형이므로
+$A \otimes_R R'_f$로 가는 사상으로서 일치하는 환 준동형
+$B \to A_f$ 및 $B \to A \otimes_R R'$를 얻는다. $A$가
+$(R \to R', f)$에 대해 접합 가능이므로 사상 $A \to B$의 왼쪽 역인
+환 준동형 $B \to A$를 얻는다. 이에 대응하는 사상
+$Y = \Spec(A) \to \Spec(B)$는 $U$와 $X'$로 밑변환한 뒤 그러하므로
+점별로 열린 부분스킴 $E \subset \Spec(B)$ 안으로 간다. 따라서 $Y$ 위의
+사상 $Y \to E$를 얻는다.
+% P10-E0027
+$E \to Y$가 단사사상이므로 $Y \to E$가 원하는 동형이라고 결론내린다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueing-ff}
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자. 함자
+(\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces})는 다음 두 조건을
+만족하는 대수공간 $Y/X$들로 이루어진 충만한 부분범주에서 충만충실하다.
+(a) $(R \to R', f)$에 대해 접합 가능이고, (b) 대각사상
+$Y \to Y \times_X Y$가 아핀이다.
+\end{lemma}
+
+\begin{proof}
+$Y, Z$를 모두 $(R \to R', f)$에 대해 접합 가능한 $X$ 위의 두 대수공간이라 하고, $Z$의 대각사상이 아핀이라고 가정하자. $U$ 위의 사상
+$a : U \times_X Y \to U \times_X Z$와 $X'$ 위의 사상
+$b : X' \times_X Y \to X' \times_X Z$가 $U'$ 위에서 같은 사상
+$c : U' \times_X Y \to U' \times_X Z$를 유도한다고 하자.
+$U$, $X'$로 밑변환하면 각각 사상 $a$, $b$를 주는 $X$ 위의 사상
+$f : Y \to Z$를 구성하고자 한다. 보조정리 \ref{spaces-pushouts-lemma-glueing-f}의 충실성에 의해 사상 $f$를 $Y$ 위에서 에탈
+국소적으로 구성하는 것으로 충분하다(세부사항은 생략한다).
+따라서 $Y$가 아핀이라고 가정할 수 있고 그렇게 하겠다.
+
+\medskip\noindent
+$y \in |Y|$를 한 점이라 하자. $y$가 열린집합 $U \subset X$ 안으로
+가면 $U \times_X Y$는 $f$가 정의된 $Y$의 열린집합이다(그냥 $a$를
+택하면 된다). 따라서 $y$가 $X$의 닫힌 부분집합 $V(f)$ 안으로 간다고
+가정해도 된다. $R/fR = R'/fR'$이므로 $y$로 가는 유일한 점
+$y' \in |X' \times_X Y|$가 있다. $z' = b(y') \in |X' \times_X Z|$라
+하고 $z \in |Z|$를 $y'$의 상이라 하자. $W$가 아핀인 에탈 근방
+$(W, w) \to (Z, z)$를 택하자. 다음 세 공간
+$$
+(U \times_X W) \times_{U \times_X Z, a} (U \times_X Y),\quad
+(U' \times_X W) \times_{U' \times_X Z, c} (U' \times_X Y),
+$$
+및
+$$
+(X' \times_X W) \times_{X' \times_X Z, b} (X' \times_X Y)
+$$
+은 아핀 성분을 갖는 $\textit{Spaces}(U \leftarrow U' \to X')$의
+한 대상을 이룬다(여기서 $Z$의 대각사상이 아핀임을 사용한다).
+따라서 보조정리 \ref{spaces-pushouts-lemma-glueing-affines}에 의해
+$(R \to R', f)$에 대해 접합 가능한 유일한 아핀 스킴 $V$가 존재하여
+$$
+(U \times_X V, U' \times_X V, X' \times_X V)
+$$
+가 위에 표시한 삼중항이 된다. 아핀 경우의 충만충실성(보조정리 \ref{spaces-pushouts-lemma-glueing-affines})에 의해 위 구성의 $U$와 $X'$ 위에서 각각
+첫째와 둘째 사영 사상과 일치하는
+% P10-E0584
+유일한 사상 $V \to W$와 $V \to Y$를 얻는다. 보조정리 \ref{spaces-pushouts-lemma-glueing-affines-etale}에 의해 사상 $V \to Y$는 에탈이다.
+증명을 끝내려면 $y$로 가는 점 $v \in |V|$가 존재함을 보이는 것으로
+충분하다(그러면 $f$는 $y$의 에탈 근방, 즉 $V$ 위에서 정의된다).
+$w$로 가는 유일한 점 $w' \in |X' \times_X W|$가 있다. 유일성에 의해
+$w'$는 사상 $|X' \times_X W| \to |X' \times_X Z|$ 아래에서 $z'$로 간다.
+이제 카르테시안 도식
+$$
+\xymatrix{
+X' \times_X V \ar[r] \ar[d] & X' \times_X W \ar[d] \\
+X' \times_X Y \ar[r] & X' \times_X Z
+}
+$$
+을 생각하면 $y'$와 $w'$로 가는 점 $v' \in |X' \times_X V|$가
+존재함을 알 수 있다. 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-points-cartesian}을 보라. 물론 $|V|$ 안의
+$v'$의 상 $v$는 $y$로 가고, 증명이 끝난다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-glueing-quasi-affines}
+$(R \to R', f)$를 위와 같은 접합 쌍이라 하자.
+$V$, $V'$, $Y'$가 준아핀인 $\textit{Spaces}(U \leftarrow U' \to X')$의
+임의의 대상 $(V, V', Y')$는 함자
+(\ref{spaces-pushouts-equation-beauville-laszlo-glueing-spaces}) 아래에서 어떤
+$X$ 위 분리 대수공간 $Y$의 상과 동형이다.
+\end{lemma}
+
+\begin{proof}
+『스킴의 성질』의 보조정리 \ref{properties-lemma-quasi-affine-presentation}과 같이
+$n'$, $T' \to Y'$ 및 $n_1$, $T_1 \to V$를 택하자. 그림은 다음과 같다.
+$$
+\xymatrix{
+& &
+% P10-E0585
+T_1 \times_V V' \times_Y T' \ar[ld] \ar[rd] \\
+T_1 \ar[d] &
+T_1 \times_V V' \ar[l] \ar[dr] & &
+V' \times_{Y'} T' \ar[r] \ar[dl] &
+T' \ar[d] \\
+V & &
+V' \ar[rr] \ar[ll] & &
+Y'
+}
+$$
+$T_1 \times_V V'$와 $V' \times_{Y'} T'$는 아핀임을 유의하라
+(실제로 사상 $V' \to V$와 $V' \to Y'$는 아핀 사상
+$U' \to U$와 $U' \to X'$의 밑변환이므로 아핀이다). 구성에 의해
+$$
+\mathbf{A}^{n'}_{T_1 \times_V V'} \cong
+T_1 \times_V V' \times_{Y'} T' \cong
+\mathbf{A}^{n_1}_{V' \times_{Y'} T'}
+$$
+이다. 다시 말해 아핀 스킴 $\mathbf{A}^{n'}_{T_1}$과
+$\mathbf{A}^{n_1}_{T'}$는 $\textit{Spaces}(U \leftarrow U' \to X')$의
+아핀 대상을 이루는 삼중항의 일부이다. 보조정리 \ref{spaces-pushouts-lemma-glueing-affines}에 의해 아핀 스킴의 사상 $T \to X$와,
+위에 표시한 동형들과 양립하는 동형
+$U \times_X T \cong \mathbf{A}^{n'}_{T_1}$ 및
+$X' \times_X T \cong \mathbf{A}^{n_1}_{T'}$가 존재한다. 이 동형들은
+사상들
+$$
+U \times_X T \longrightarrow V
+\quad\text{그리고}\quad
+X' \times_X T \longrightarrow Y'
+$$
+을 만들며, 이 사상들은 $n = n' + n_1$에 대하여 『스킴의 성질』의 보조정리 \ref{properties-lemma-quasi-affine-presentation}의 성질을 만족한다.
+더욱이 이들은 삼중항
+$(U \times_X T, U' \times_X T, X' \times_X T)$에서 범주
+$\textit{Spaces}(U \leftarrow U' \to X')$의 우리 삼중항
+$(V, V', Y')$로 가는 사상을 정의한다.
+
+\medskip\noindent
+보조정리 \ref{spaces-pushouts-lemma-glueing-affines}에 의해 아핀 스킴 $W$가 존재하여
+$\textit{Spaces}(U \leftarrow U' \to X')$에서 그 상이 삼중항
+$$
+((U \times_X T) \times_V (U \times_X T),
+(U' \times_X T) \times_{V'} (U' \times_X T),
+(X' \times_X T) \times_{Y'} (X' \times_X T))
+$$
+과 동형이다.
+% P10-E0586
+이 구성의 충만충실성에 의해 두 사상 $p_0, p_1 : W \to T$를 얻으며,
+이들을 $U, U', X'$로 밑변환하면 사영 사상들이 된다. 보조정리 \ref{spaces-pushouts-lemma-glueing-affines-etale}에 의해 사상 $p_0, p_1$은 평탄이고
+유한 표시이며, 사상 $(p_0, p_1) : W \to T \times_X T$는 닫힌 몰입이다.
+실제로 $W \to T \times_X T$는 동치관계이다. 위에서 사용한
+보조정리들에 의해 대칭성, 반사성, 추이성을 $U$와 $X'$로 밑변환한 뒤
+확인할 수 있고, 그곳에서는 이들이 명백하다(세부사항은 생략한다).
+따라서 몫층
+$$
+Y = T/W
+$$
+는 예를 들어 『부트스트랩』의 정리 \ref{bootstrap-theorem-final-bootstrap}에 의해 대수공간이다.
+% P10-E0028
+그러므로 $Y/X$가 삼중항 $(V, V', Y')$로 보내짐은 명백하다.
+대각사상 $\Delta : Y \to Y \times_X Y$를 준콤팩트 전사 평탄 사상
+$T \times_X T \to Y \times_X Y$로 밑변환하면 닫힌 몰입
+$W \to T \times_X T$가 된다. 따라서 『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-descending-property-closed-immersion}에 의해
+$\Delta$는 닫힌 몰입이다. 그러므로 대수공간 $Y$는 분리이고 증명이 끝난다.
+\end{proof}
+
+\section{쌍대등화자와 접합}
+\label{spaces-pushouts-section-coequalizer-glue}
+
+\noindent
+$X$를 뇌터 대수공간이라 하고 $Z \to X$를 닫힌 부분공간이라 하자.
+$X' \to X$를 $Z$에서의 블로업이라 하자. 이 절에서는 $X$를 $X'$,
+$Z_n$ 및 접합 데이터로부터 복원할 수 있음을 보인다. 여기서 $Z_n$은
+$X$ 안의 $Z$의 $n$차 무한소 근방이다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-coequalizer}
+$S$를 스킴이라 하자. 다음을 $S$ 위 대수공간의 사상이라 하자.
+$$
+g : Y \longrightarrow X
+$$
+$X$가 국소 뇌터이고 $g$가 고유라고 가정하자. 사영 사상이
+$t, s : R \to Y$인 $R = Y \times_X Y$로 두자. $S$ 위 대수공간의
+범주에서 $s, t : R \to Y$의 쌍대등화자 $X'$가 존재한다. 더욱이
+\begin{enumerate}
+\item 사상 $X' \to X$는 유한이다.
+\item 사상 $Y \to X'$는 고유이다.
+\item 사상 $Y \to X'$는 전사이다.
+\item 사상 $X' \to X$는 보편 단사이다.
+\item $g$가 전사이면 사상 $X' \to X$는 보편 위상동형이다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$h : R \to X$를 $s$ 또는 $t$와 $g$의 합성이라 하자. 그러면
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-base-change-proper} 및
+\ref{spaces-morphisms-lemma-composition-proper}에 의해 $h$는 고유이다.
+층
+$$
+g_*\mathcal{O}_Y
+\quad\text{그리고}\quad
+h_*\mathcal{O}_R
+$$
+은 『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-proper-pushforward-coherent}에 의해
+연접 $\mathcal{O}_X$-대수이다. $X$-사상 $s$, $t$는 첫째 대수에서
+둘째 대수로 가는 $\mathcal{O}_X$-대수 준동형 $s^\sharp, t^\sharp$를
+유도한다. 다음으로 두자.
+$$
+\mathcal{A} = \text{등화자}\left(s^\sharp, t^\sharp :
+g_*\mathcal{O}_Y \longrightarrow h_*\mathcal{O}_R\right)
+$$
+그러면 $\mathcal{A}$는 연접 $\mathcal{O}_X$-대수이고,
+『대수공간의 사상』의 정의 \ref{spaces-morphisms-definition-relative-spec}에서처럼
+$$
+X' = \underline{\Spec}_X(\mathcal{A})
+$$
+로 정의할 수 있다. 『대수공간의 사상』의 주 \ref{spaces-morphisms-remark-factorization-quasi-compact-quasi-separated}와
+$\underline{\Spec}$ 구성의 함자성에 의해 분해
+$$
+Y \longrightarrow X' \longrightarrow X
+$$
+가 있고, 사상 $g' : Y \to X'$는 $s$와 $t$를 등화한다.
+
+\medskip\noindent
+$X'$가 $s$와 $t$의 쌍대등화자임을 보이기 전에 $Y \to X'$와
+$X' \to X$가 원하는 성질을 가짐을 보이자. $\mathcal{A}$가 연접
+$\mathcal{O}_X$-가군이므로 $X' \to X$가 대수공간의 유한 사상임은
+명백하다. 이로써 (1)이 증명된다. 사상 $Y \to X'$는 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-universally-closed-permanence}에 의해
+고유이다. 이로써 (2)가 증명된다. $Y' =
+\underline{\Spec}_X(g_*\mathcal{O}_Y)$인 $Y \to Y' \to X$를 $g$의
+Stein 분해라 하자. 『대수공간의 사상 심화』의 정리 \ref{spaces-more-morphisms-theorem-stein-factorization-Noetherian}을 보라.
+물론 위에서 연구한 사상들과 맞물리는 사상
+$Y \to Y' \to X' \to X$를 얻는다.
+$\mathcal{O}_{X'} \subset g_*\mathcal{O}_Y$가 유한 확대이므로
+$Y' \to X'$는 유한 전사임을 알 수 있다. 몇몇 세부사항은 생략한다.
+힌트: 『가환대수』의 보조정리 \ref{algebra-lemma-integral-overring-surjective}를
+사용하고 에탈 국소화로 아핀 경우에 환원하라. $Y \to Y'$는
+(기하적으로 연결인 섬유를 갖는) 전사이므로 $Y \to X'$가 전사라고
+결론내린다. 이로써 (3)이 증명된다. $X' \to X$가 보편 단사임을 보이려면 $X' \to X' \times_X X'$가 전사임을 보여야 한다.
+『대수공간의 사상』의 정의 \ref{spaces-morphisms-definition-universally-injective} 및 보조정리 \ref{spaces-morphisms-lemma-universally-injective}를 보라. $Y \to X'$가
+전사이고(위를 보라), 전사사상의 밑변환과 합성은 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-base-change-surjective} 및
+\ref{spaces-morphisms-lemma-composition-surjective}에 의해 전사이므로
+$Y \times_X Y \to X' \times_X X'$는 전사이다. 그러나 $Y \to X'$가
+$s$와 $t$를 등화하므로 $Y \times_X Y \to X' \times_X X'$는
+$X' \to X' \times_X X'$를 통해 분해된다. 따라서 이 뒤의 사상이
+전사라고 결론내린다. 이로써 (4)가 증명된다. 마지막으로 $g$가 전사이면
+$g$가 $X' \to X$를 통해 분해되므로 $X' \to X$가 전사임을 안다.
+전사이고 보편 단사인 유한 사상은 보편 위상동형이므로
+(보편적으로 전단사이고 보편적으로 닫혀 있기 때문에) (5)가 증명된다.
+
+\medskip\noindent
+증명의 나머지 부분에서는 $Y \to X'$가 $S$ 위 대수공간의 범주에서
+$s$와 $t$의 쌍대등화자임을 보인다. $X'$가 국소 뇌터임을 유의하라
+(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-locally-finite-type-locally-noetherian}).
+또한 $Y \to X'$가 $s$와 $t$를 등화하므로
+$Y \times_{X'} Y \to Y \times_X Y$는 동형임을 유의하라
+(이는 범주론적 명제이다). 따라서 $Y \to X'$가 $s$와 $t$의
+쌍대등화자라는 명제를 증명하기 위해 $X = X'$라고 가정할 수 있고
+그렇게 하겠다. 다시 말해 $\mathcal{O}_X$는 사상
+$s^\sharp, t^\sharp : g_*\mathcal{O}_Y \to h_*\mathcal{O}_R$의 등화자이다.
+
+\medskip\noindent
+$X_1$이 국소 뇌터인 $S$ 위 대수공간의 평탄 사상
+$X_1 \to X$를 택하자. $g, h, s, t$를 $X_1$로 밑변환한 것을 각각
+$g_1 : Y_1 \to X_1$, $h_1 : R_1 \to X_1$ 및
+$s_1, t_1 : R_1 \to Y_1$로 나타내자. 물론 $g_1$은 고유이고
+$R_1 = Y_1 \times_{X_1} Y_1$이다. 준연접 가군의 직상에 대한 평탄
+밑변환이 성립하므로(『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-flat-base-change-cohomology}),
+$\mathcal{O}_{X_1}$은 사상
+$s_1^\sharp, t_1^\sharp : g_{1, *}\mathcal{O}_{Y_1} \to
+h_{1, *}\mathcal{O}_{R_1}$의 등화자이다. 따라서 우리가 가진 모든
+가정은 이 밑변환에 의해 보존된다.
+
+\medskip\noindent
+이제 다음 도식에 대하여 보조정리 \ref{spaces-pushouts-lemma-colimit-check-etale-locally}의 조건 (1)과
+(2)를 ($B = S$로 두고) 확인하겠다. 도식의 대상은 $Y$, $R$, $T = Y \times_X Y \times_X Y$이고, 항등이 아닌 사상은
+세 사영 $T \to R$, 두 사영 $s, t : R \to Y$, 세 사영 $T \to Y$로 주어지며, $X$로 가는 쌍대뿔은 $g$, $h$,
+$T \to X$로 주어진다.
+$R = Y \times_X Y$이고 $T = Y \times_X Y \times_X Y$이므로, 꼭짓점이 $Z$인 이 도식의 쌍대뿔은 $s$와 $t$를
+등화하는 사상 $Y \to Z$와 같은 것이다. 따라서 이 도식의 여극한은 $s$와 $t$의 쌍대등화자이고, 임의의 사상 $U \to X$로 밑변환한 뒤에도
+같은 말이 성립한다.
+더욱이 이 도식 위에서 작은 에탈 사이트 $Y_{spaces, \etale}$, $R_{spaces, \etale}$,
+$T_{spaces, \etale}$의 $2$-극한은, $g$에 관한 강하 데이터 $(V/Y, \varphi)$(『강하와 대수공간』의 정의 \ref{spaces-descent-definition-descent-datum}) 가운데 $V$가 $Y$ 위에서 에탈인 것들의
+범주와 동치이다. 실제로 $V$가 $Y$ 위의 대상이고, $R$ 위의 대상은 $\varphi$를 주며, $T$ 위의 대상은 코사이클 조건을 준다.
+$g$가 고유이고 전사이므로 ($X = X'$이기 때문이다), $X_{spaces, \etale}$에서 이 강하 데이터의 범주로 가는 밑변환 함자는 보조정리 \ref{spaces-pushouts-lemma-descend-etale-proper-surjective}에 의해 본질적으로 전사이고, $X_\etale$
+위의 표현 가능 층에 적용한 보조정리 \ref{spaces-pushouts-lemma-glue-etale-sheaf-proper-surjective}에 의해
+충만충실이다.
+이로써 조건 (1)이 증명된다. 조건 (2)를 확인하기 위해 위의 밑변환에
+대한 논의에 의해 다음 문단에서 논의하고 증명할 명제로 환원한다.
+
+\medskip\noindent
+$S = \Spec(A)$가 아핀 스킴이고 $X = X'$가 아핀 스킴이며 $Z$가
+$S$ 위 아핀 스킴이라고 가정하자. 다음 사상이 전단사임을 보여야 한다.
+$$
+\Mor_S(X, Z) \longrightarrow
+\text{등화자}(s, t : \Mor_S(Y, Z) \to \Mor_S(R, Z))
+$$
+그러나 $X = X'$이면 $\mathcal{O}_X$가 사상
+$s^\sharp, t^\sharp : g_*\mathcal{O}_Y \to h_*\mathcal{O}_R$의
+등화자이고, 따라서
+$$
+\Gamma(X, \mathcal{O}_X) =
+\text{등화자}\left(
+s^\sharp, t^\sharp : \Gamma(Y, \mathcal{O}_Y) \to
+\Gamma(R, \mathcal{O}_R)
+\right)
+$$
+이므로 이는 명백하다. 실제로
+$$
+\Mor_S(X, Z) = \Hom_A(\Gamma(Z, \mathcal{O}_Z), \Gamma(X, \mathcal{O}_X))
+$$
+이고 $Y$와 $R$에 대해서도 마찬가지다. 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-morphism-to-affine-scheme}를 보라.
+\end{proof}
+
+\noindent
+다음 상황에서 작업하겠다.
+
+\begin{situation}
+\label{spaces-pushouts-situation-coequalizer-glue}
+$S$를 스킴이라 하자. $X$를 $S$ 위의 국소 뇌터 대수공간이라 하자.
+$Z \to X$를 닫힌 몰입이라 하고 $U \subset X$를 그 여공간인 열린
+부분공간이라 하자. 마지막으로 $f : X' \to X$를
+$f^{-1}(U) \to U$가 동형인 대수공간의 고유 사상이라 하자.
+\end{situation}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-coequalizer-glue}
+상황 \ref{spaces-pushouts-situation-coequalizer-glue}에서
+$Y = X' \amalg Z$ 및 $R = Y \times_X Y$로 두고 그 사영을
+$t, s : R \to Y$라 하자. $S$ 위 대수공간의 범주에서
+$s, t : R \to Y$의 쌍대등화자 $X_1$이 존재한다. 사상
+$X_1 \to X$는 유한 보편 위상동형이고 $U$ 위에서 동형이며,
+$Z \to X$는 $X_1$로 올라간다.
+\end{lemma}
+
+\begin{proof}
+$X_1$의 존재와 $X_1 \to X$가 유한 보편 위상동형이라는 사실은
+보조정리 \ref{spaces-pushouts-lemma-coequalizer}의 특수한 경우이다. $X_1$의 형성은
+$X$ 위의 에탈 국소화와 가환한다(보조정리 \ref{spaces-pushouts-lemma-coequalizer}의 증명을 보라). 따라서 사상 $X_1 \to X$는
+$U$ 위에서 동형이다. 구성으로부터 $Z \to X$가 $X_1$로 올라감은
+즉시 알 수 있다.
+\end{proof}
+
+\noindent
+상황 \ref{spaces-pushouts-situation-coequalizer-glue}에서 $n \geq 1$에 대하여
+$Z_n \subset X$를 $X$ 안의 $Z$의 $n$차 무한소 근방, 즉 $Z$를 잘라
+내는 아이디얼층의 $n$제곱으로 정의되는
+% P10-E0587
+닫힌 부분스킴이라 하자. $Y_n = X' \amalg Z_n$ 및
+$R_n = Y_n \times_X Y_n$과 보조정리 \ref{spaces-pushouts-lemma-coequalizer-glue}에서처럼
+쌍대등화자
+$$
+\xymatrix{
+R_n \ar@<1ex>[r] \ar@<-1ex>[r] & Y_n \ar[r] & X_n \ar[r] & X
+}
+$$
+를 생각하자. 사상 $Y_n \to Y_{n + 1}$과 $R_n \to R_{n + 1}$은 사상들
+\begin{equation}
+\label{spaces-pushouts-equation-system-coequalizers}
+X_1 \to X_2 \to X_3 \to \ldots \to X
+\end{equation}
+을 유도한다. 사상 $X_n \to X$들이 보편 위상동형이므로 이 사상들도
+각각 보편 위상동형이다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-essentially-constant}
+상황 \ref{spaces-pushouts-situation-coequalizer-glue}에서 $X$가 준콤팩트라고 가정하자.
+(\ref{spaces-pushouts-equation-system-coequalizers})에서 충분히 큰 모든 $n$에 대하여,
+$X_n \to X_{n + m}$이 닫힌 몰입 $X \to X_{n + m}$을 통해 분해되게 하는
+$m$이 존재한다.
+\end{lemma}
+
+\begin{proof}
+$X_n$의 구성과 $n$을 늘릴 때 그것이 어떻게 바뀌는지를 좀 더 자세히
+살펴보자. $X_n = \underline{\Spec}(\mathcal{A}_n)$이며, 여기서
+$\mathcal{A}_n$은 $g_{n , *}\mathcal{O}_{Y_n}$에서
+$h_{n, *}\mathcal{O}_{R_n}$으로 가는 $s_n^\sharp$와 $t_n^\sharp$의
+등화자이다. 여기서
+$g_n : Y_n = X' \amalg Z_n \to X$와
+$h_n : R_n = Y_n \times_X Y_n \to X$는 주어진 사상이다.
+$\mathcal{I} \subset \mathcal{O}_X$를 $Z$에 대응하는 연접 아이디얼층이라 하자. 그러면
+$$
+g_{n, *}\mathcal{O}_{Y_n} =
+f_*\mathcal{O}_{X'} \times \mathcal{O}_X/\mathcal{I}^n
+$$
+이다. 마찬가지로 다음 분해가 있다.
+$$
+R_n = X' \times_X X' \amalg X' \times_X Z_n \amalg
+Z_n \times_X X' \amalg Z_n \times_X Z_n
+$$
+$Z_n \to X$가 단사사상이므로
+$X' \times_X Z_n = Z_n \times_X X'$이고, 이 식별은 $X$로 가는 두
+사상, $X'$로 가는 두 사상 및 $Z_n$으로 가는 두 사상과 양립한다.
+$f_n : X' \times_X Z_n \to X$를 $X$로 가는 사상이라 하자. 다음으로 두자.
+$$
+\mathcal{A} = \text{등화자}(
+\xymatrix{
+f_*\mathcal{O}_{X'} \ar@<1ex>[r] \ar@<-1ex>[r] &
+(f \times f)_*\mathcal{O}_{X' \times_X X'}
+}
+)
+$$
+위의 논의에 의해
+$$
+\mathcal{A}_n =
+\text{등화자}(
+\xymatrix{
+\mathcal{A} \times \mathcal{O}_X/\mathcal{I}^n \ar@<1ex>[r] \ar@<-1ex>[r] &
+f_{n, *}\mathcal{O}_{X' \times_X Z_n}
+}
+)
+$$
+임을 얻는다. 연접 $\mathcal{O}_X$-대수들의 표준 사상
+$$
+\mathcal{O}_X \to \ldots \to \mathcal{A}_3 \to \mathcal{A}_2 \to \mathcal{A}_1
+$$
+이 있다. 보조정리의 명제는 충분히 큰 $n$에 대하여
+$\mathcal{A}_{n + m} \to \mathcal{A}_n$의 상이 $\mathcal{O}_X$와
+동형이 되게 하는 $m \geq 0$이 존재한다는 뜻이다. 이는 $X$ 위에서
+에탈 국소적으로 확인할 수 있다. 따라서 『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-quasi-compact-affine-cover}에 의해
+$X$가 아핀 뇌터 스킴이라고 가정할 수 있다.
+
+\medskip\noindent
+$X_n \to X$가 $U$ 위에서 동형이므로
+$\mathcal{O}_X \to \mathcal{A}_n$의 핵은 $|Z|$ 위에 지지된다.
+$X$가 뇌터이므로 핵들의 열
+$\mathcal{J}_n = \Ker(\mathcal{O}_X \to \mathcal{A}_n)$은 안정화한다
+(『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-acc-coherent}).
+$\mathcal{J}_{n_0} = \mathcal{J}_{n_0 + 1} = \ldots = \mathcal{J}$라 하자.
+『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-power-ideal-kills-sheaf}에 의해 어떤
+$t \geq 0$에 대하여 $\mathcal{I}^t \mathcal{J} = 0$임을 얻는다.
+한편 $\mathcal{O}_X$-대수 준동형
+$\mathcal{A}_n \to \mathcal{O}_X/\mathcal{I}^n$이 있으므로 모든 $n$에
+대하여 $\mathcal{J} \subset \mathcal{I}^n$이다. Artin--Rees
+(『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-Artin-Rees})에 의해 어떤 $c  \geq 0$과
+모든 $n \gg 0$에 대하여
+$\mathcal{J} \cap \mathcal{I}^n \subset \mathcal{I}^{n - c}\mathcal{J}$임을
+얻는다. 따라서 $\mathcal{J} = 0$이라고 결론내린다.
+
+\medskip\noindent
+앞 문단에서처럼 $n \geq n_0$를 택하자. 그러면
+$\mathcal{O}_X \to \mathcal{A}_n$은 단사이다. 따라서 이제
+$\mathcal{A}_{n + m} \to \mathcal{A}_n$의 상이
+$\mathcal{O}_X$의 상과 같게 하는 $m \geq 0$을 찾는 것으로 충분하다.
+$\mathcal{A}_n$은 짧은 완전열
+$$
+0 \to \Ker(\mathcal{A} \to f_{n, *}\mathcal{O}_{X' \times_X Z_n})
+\to \mathcal{A}_n \to \mathcal{O}_X/\mathcal{I}^n \to 0
+$$
+에 놓이며 $\mathcal{A}_{n + m}$에 대해서도 마찬가지임을 유의하라.
+따라서 어떤 $m \geq 0$에 대하여
+$$
+\Ker(\mathcal{A} \to f_{n + m, *}\mathcal{O}_{X' \times_X Z_{n + m}})
+\subset
+\Im(\mathcal{I}^n \to \mathcal{A})
+$$
+임을 보이는 것으로 충분하다. 이를 위해 $X$ 위에서 에탈 국소적으로
+작업할 수 있고, $X$가 뇌터이므로 $X$가 뇌터 아핀 스킴이라고 가정할 수
+있다. $X = \Spec(R)$라 하고 $\mathcal{I}$가 아이디얼 $I \subset R$에
+대응한다고 하자. 유한 $R$-대수 $A$에 대하여
+$\mathcal{A} = \widetilde{A}$라 하자. 유한 $R$-대수 $B$에 대하여
+$f_*\mathcal{O}_{X'} = \widetilde{B}$라 하자. 그러면
+$R \to A \subset B$이고, 이 사상들은 $I$의 임의의 원소를 가역화하면
+동형이 된다.
+
+\medskip\noindent
+$f_{n, *}\mathcal{O}_{X' \times_X Z_n}$는 『대수공간의 코호몰로지』의 절 \ref{spaces-cohomology-section-theorem-formal-functions}에서 사용한 표기에서
+$f_*(\mathcal{O}_{X'}/I^n\mathcal{O}_{X'})$와 같음을 유의하라.
+『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-ML-cohomology-powers-ideal}에 의해
+어떤 $c \geq 0$이 존재하여
+$$
+% P10-E0030
+\Ker(B \to \Gamma(X, f_*(\mathcal{O}_{X'}/I^{n + m + c}\mathcal{O}_{X'}))
+$$
+은 $I^{n + m}B$에 포함된다. 한편 $R \to B$는 유한이고 $I$의 임의의
+원소를 가역화하면 동형이므로, 충분히 큰 $m$에 대하여
+$I^{n + m}B \subset \Im(I^n \to B)$이다(그 선택은 $n$과 독립적으로
+할 수 있다). $A \subset B$이므로 이로써 증명이 끝난다.
+\end{proof}
+
+\begin{remark}
+\label{spaces-pushouts-remark-essentially-constant}
+% P10-E0588
+보조정리 \ref{spaces-pushouts-lemma-essentially-constant}의 의미는 계
+$X_1 \to X_2 \to X_3 \to \ldots$가 값 $X$를 갖는 본질적으로 상수인
+계라는 것이다. 『범주』의 정의 \ref{categories-definition-essentially-constant-diagram}을 보라.
+\end{remark}
+
+\section{콤팩트화}
+\label{spaces-pushouts-section-compactifications}
+
+\noindent
+이 절은 『평탄성 심화』의 절 \ref{flat-section-compactifications}에 대응한다. 이 절의 정리는
+\cite{CLO}의 주정리이다.
+
+\medskip\noindent
+어떤 밑스킴 $S$ 위의 준콤팩트 준분리 대수공간 $B$를 택하자.
+$B$ 위 대수공간 $X$에 대하여, $B$ 위에서 고유인 대수공간
+$\overline{X}$로 가는 준콤팩트 열린 몰입
+$X \to \overline{X}$가 존재하면 이 대수공간이 {\it $B$ 위에서 콤팩트화를
+갖는다} 또는 {\it $B$ 위에서 콤팩트화 가능하다}고 하겠다.
+$X$가 $B$ 위에서 콤팩트화를 가지면 $X \to B$는 분리이고
+유한형이다. 이 절의 주정리는 그 역도 참이라고 말한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-check-separated}
+$S$를 스킴이라 하자. $X \to Y$를 $S$ 위 대수공간의 사상이라 하자.
+$(U \subset X, f : V \to X)$가 기본 구별 정사각형이고 $U \to Y$와 $V \to Y$가 분리이며
+$U \times_X V \to U \times_Y V$와 $V \times_X V \to V \times_Y V$가 닫혀 있으면 $X \to Y$는
+분리이다.
+\end{lemma}
+
+\begin{proof}
+$\Delta : X \to X \times_Y X$가 닫힌 몰입임을 확인해야 한다.
+$X \times_Y X$에는 네 부분
+$U \times_Y U$, $U \times_Y V$, $V \times_Y U$, $V \times_Y V$로
+주어지는 에탈 덮개가 있다. 『강하와 대수공간』의 보조정리 \ref{spaces-descent-lemma-descending-property-closed-immersion}에 의해, 이 네 부분 각각으로
+$\Delta$를 밑변환한 것이 닫힌 몰입임을 확인하면 충분하다.
+$U \times_Y U$ 위에서 밑변환은 $\Delta_{U/Y} : U \to U \times_Y U$이며, $U \to Y$가 분리이므로 이는 닫힌
+몰입이다.
+$V' = U \times_X V$ 및 $f' = f|_{V'} : V' \to U$로 놓자.
+$U \times_Y V$ 위에서 밑변환은 $V' \to U \times_Y V$이며, 이는 닫힌 몰입
+$(f', \text{id}_{V'}) : V' \to U \times_Y V'$(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-semi-diagonal}) 다음에 열린 몰입 $U \times_Y V' \to U \times_Y V$를
+합성한 것으로 분해된다.
+따라서 $V' \to U \times_Y V$는 가정에 의해 닫혀 있는 몰입이고, 그러므로 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-immersion-when-closed}에 의해 닫힌 몰입이다.
+대칭성에 의해 밑변환 $V \times_X U \to V \times_Y U$도 닫힌 몰입이다.
+
+\medskip\noindent
+마지막으로 $\Delta$의 밑변환 $i : V \times_X V \to V \times_Y V$를 생각하자.
+$f : V \to X$가 에탈이므로 대각사상 $\Delta_{V/X} : V \to V \times_X V$는 열린 몰입이다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-unramified} 및
+\ref{spaces-morphisms-lemma-diagonal-unramified-morphism}).
+$\Delta_{V/Y} = i \circ \Delta_{V/X}$는 닫힌 몰입이고, $i$는 단사사상이므로 분리이다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-monomorphism-separated}). 따라서 $\Delta_{V/X}$도 닫힌 몰입임을
+알 수 있다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-immersion-permanence}).
+따라서 $V \times_X V = V \amalg D$이고, 여기서 $D = (V \times_X V) \setminus \Delta_{V/X}(V)$는
+$V \times_X V$에서 열려 있고 닫혀 있다.
+$f$가 $X \setminus U$ 위에서 동형을 유도하므로, $|X| \setminus |U|$ 위에 놓이는 $|V \times_X V|$의 모든 점은
+$|\Delta_{V/X}(V)|$에 속한다. 따라서 $D \subset V' \times_X V' = V' \times_U V'$는 열린 부분공간이다.
+이제 $i|_V = \Delta_{V/Y}$는 닫힌 몰입이다. 한편 $i|_D$는 열린 몰입 $D \to V' \times_U V'$, 닫힌 몰입
+$V' \times_U V' \to V' \times_Y V'$(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-fibre-product-after-map}), 열린 몰입
+$V' \times_Y V' \to V \times_Y V$의 순서로 분해되므로 몰입이다.
+$D \subset V \times_X V$가 닫혀 있고 가정에 의해 $i$가 닫힌 사상이므로 상 $|i(D)| \subset |V \times_Y V|$는
+닫혀 있다. 따라서 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-immersion-when-closed}에 의해 $i|_D$는 닫힌 몰입이다.
+$i$가 단사사상이므로 $|i(V)| \cap |i(D)| = \emptyset$이고, 따라서 $V \times_Y V$는 열린 부분공간
+$(V \times_Y V) \setminus i(D)$와 $(V \times_Y V) \setminus i(V)$로 덮인다. 이들 위에서 $i$는 각각
+$i|_V$와 $i|_D$로 제한된다.
+따라서 $i$는 닫힌 몰입이고 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-closed-immersion-local}), 이로써 증명이 끝난다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-separate-disjoint-locally-closed-by-blowing-up}
+$S$를 스킴이라 하자.
+$X$를 $S$ 위의 준콤팩트 준분리 대수공간이라 하고
+$U \subset X$를 준콤팩트 열린부분이라 하자.
+\begin{enumerate}
+\item $Z_1, Z_2 \subset X$가 유한 표시인 닫힌 부분공간이고
+$Z_1 \cap Z_2 \cap U = \emptyset$이면, $Z_1$과 $Z_2$의 엄밀 변환이
+서로소가 되게 하는 $U$-허용가능 블로업 $X' \to X$가 존재한다.
+\item $T_1, T_2 \subset |U|$가 서로소이고 구성가능한 닫힌
+부분집합이면, $T_1$과 $T_2$의 폐포가 서로소가 되게 하는
+$U$-허용가능 블로업 $X' \to X$가 존재한다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1)의 증명. $Z_i \to X$가 유한 표시라는 가정은 $Z_i$의 준연접
+아이디얼층 $\mathcal{I}_i$가 유한형이라는 뜻이다. 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-closed-immersion-finite-presentation}을 보라.
+곱 $\mathcal{I}_1 \mathcal{I}_2$로 정의되는 닫힌 부분공간을
+$Z \subset X$라 하자. $Z \cap U$는 $Z_1 \cap U$와 $Z_2 \cap U$의
+서로소 합임을 유의하라. 『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-separate-disjoint-opens-by-blowing-up}에 의해,
+$Z_1$과 $Z_2$의 엄밀 변환이 서로소가 되게 하는
+$U \cap Z$-허용가능 블로업 $Z' \to Z$가 있다.
+이 블로업의 중심을 $Y \subset Z$라 하자.
+그러면 $Y \to X$는 $Y \to Z$와 $Z \to X$의 합성이므로 유한 표시인
+닫힌 몰입이다(『대수공간 위의 인자』의 정의 \ref{spaces-divisors-definition-admissible-blowup} 및
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-composition-finite-presentation}).
+따라서 $Y$를 중심으로 한 블로업 $X' \to X$는 $U$-허용가능
+블로업이다. 엄밀 변환의 일반 성질에 의해, $X' \to X$에 관한
+$Z_1, Z_2$의 엄밀 변환은 $Z' \to Z$에 관한 $Z_1, Z_2$의 엄밀
+변환과 같다. 『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-strict-transform}을 보라. 이로써 (1)이
+증명되었다.
+
+\medskip\noindent
+(2)의 증명. 『대수공간의 극한』의 보조정리 \ref{spaces-limits-lemma-quasi-coherent-finite-type-ideals}에 의해
+$T_i = V(\mathcal{J}_i)$가 집합론적으로 성립하는 유한형 준연접
+아이디얼층 $\mathcal{J}_i \subset \mathcal{O}_U$가 존재한다.
+『대수공간의 극한』의 보조정리 \ref{spaces-limits-lemma-extend}에 의해
+$U$로 제한하면 $\mathcal{J}_i$가 되는 유한형 준연접 아이디얼층
+$\mathcal{I}_i \subset \mathcal{O}_X$가 존재한다.
+닫힌 부분공간 $Z_i = V(\mathcal{I}_i)$에 (1)의 결과를 적용하면 된다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-blowup-iso-along}
+$S$를 스킴이라 하자. $f : X \to Y$를 $S$ 위의 준콤팩트 준분리
+대수공간 사이의 고유 사상이라 하자. $V \subset Y$를 준콤팩트
+열린부분이라 하고 $U = f^{-1}(V)$라 하자. $T \subset |V|$를 닫힌
+부분집합이라 하고, $f|_U : U \to V$가 $V$에서 $T$의 어떤 열린
+근방 위에서 동형이라고 하자. 그러면 $f$의 엄밀 변환
+$f' : X' \to Y'$가 $|Y'|$에서 $T$의 폐포의 어떤 열린 근방 위에서
+동형이 되게 하는 $V$-허용가능 블로업 $Y' \to Y$가 존재한다.
+\end{lemma}
+
+\begin{proof}
+$f|_U$가 동형인 최대 열린부분의 여집합을 $T' \subset |V|$라 하자.
+그러면 $T', T$는 $|V|$에서 닫혀 있고 $T \cap T' = \emptyset$이다.
+$|V|$는 스펙트럼 위상공간이므로(『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-quasi-compact-quasi-separated-spectral}), $T \subset T_c$,
+$T' \subset T'_c$, $T_c \cap T'_c = \emptyset$인 구성가능 닫힌 부분집합 $T_c, T'_c$를 $|V|$에서 찾을 수
+있다.
+보조정리 \ref{spaces-pushouts-lemma-separate-disjoint-locally-closed-by-blowing-up}에 의해,
+$Y$를 어떤 $V$-허용가능 블로업으로 바꾼 뒤에는 $T_c$와 $T'_c$의
+폐포가 $|Y|$에서 서로소라고 가정할 수 있다.
+$|Y|$는 스펙트럼 위상공간이므로, $\overline{T}_c$를 포함하고 $\overline{T}'_c$와 서로소인 준콤팩트 열린 부분공간
+$Y_0 \subset Y$를 택할 수 있다. 또한 $V_0 = V \cap Y_0$, $U_0 = U \times_V V_0$,
+$X_0 = X \times_Y Y_0$라 하자.
+$U_0 \to V_0$가 동형이므로, $X_0$의 엄밀 변환 $X'_0$가
+$Y'_0$로 동형사상되게 하는 $V_0$-허용가능 블로업
+$Y'_0 \to Y_0$를 찾을 수 있다. 『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-zariski-after-blowup}을 보라.
+『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-extend-admissible-blowups}에 의해,
+$Y_0$로 제한하면 $Y'_0 \to Y_0$가 되는 $V$-허용가능 블로업
+$Y' \to Y$가 존재한다. $f' : X' \to Y'$를 $f$의 엄밀 변환이라
+하면, $f'$가 $Y'_0$ 위에서 동형으로 제한되므로 원하는 결론을 얻는다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-etale-along-closure}
+$S$를 스킴이라 하자.
+$f : X \to Y$를 $S$ 위 대수공간의 사상이라 하고 $B \to Y$를 준콤팩트 몰입이라 하자.
+$A = X \times_Y B$로 놓고, $A \to X$와 $B \to Y$의 스킴론적 상을 각각 $\overline{A} \subset X$와
+$\overline{B} \subset Y$로 나타내자.
+다음을 가정하자.
+\begin{enumerate}
+\item $f$는 분리이고 평탄하며 국소 유한 표시이다.
+\item $A \to B$는 동형이다.
+\item $\overline{A} \to \overline{B}$는 고유이다.
+\end{enumerate}
+그러면 $\overline{A}$를 포함하는 열린 부분공간 $U \subset X$가 존재하여, $U \to Y$는 에탈이고,
+$U \times_Y \overline{B} = \overline{A}$이며, $\overline{A} \to \overline{B}$는 동형이다.
+\end{lemma}
+
+\begin{proof}
+$B \to Y$가 준콤팩트 몰입이므로, $B \to \overline{B}$는 준콤팩트이고 스킴론적으로도 위상적으로도 조밀한 열린 몰입이다
+(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-permanence} 및
+\ref{spaces-morphisms-lemma-quasi-compact-immersion}).
+『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-zariski}에 의해 밑변환
+$f_{\overline{B}} : X \times_Y \overline{B} \to \overline{B}$는 열린 몰입이다.
+$\overline{A} \subset X \times_Y \overline{B}$가 $\overline{B}$ 위에서 고유이고 $A \to B$가
+동형이므로, $|\overline{A}| \to |\overline{B}|$의 상은 닫혀 있고 $|B|$를 포함한다. 따라서
+$\overline{A} \to \overline{B}$는 전사이다.
+그러므로 열린 몰입 $f_{\overline{B}}$는 전사이고, 따라서 동형이다.
+$\overline{A} \subset X \times_Y \overline{B}$가 닫힌 부분공간이고,
+$\overline{A} \to \overline{B}$의 스킴론적 상은 $B$를 포함하므로 $\overline{B}$와 같다. 따라서
+$\overline{A} = X \times_Y \overline{B}$이고 $\overline{A} \to \overline{B}$는 동형임을 알 수 있다.
+마지막으로 $f$가 비분기인 점들로 이루어진 열린 부분공간을 $U = U(f) \subset X$라 하자 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-where-unramified}).
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-unramified-flat-lfp-etale}에 의해 사상
+$U \to Y$는 에탈이다.
+$U(f)$가 밑변환과 양립하므로
+$$
+U \times_Y \overline{B} = U(f_{\overline{B}}) =
+X \times_Y \overline{B} = \overline{A}
+$$
+이다 (특히 $\overline{A} \subset U$이다). 이로써 증명이 끝난다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-blowup-etale-along}
+$S$를 스킴이라 하자. $S$ 위 준콤팩트 준분리 대수공간의 도식
+$$
+\xymatrix{
+X \ar[d]_f & U \ar[l] \ar[d]_{f|_U} & A \ar[d] \ar[l] \\
+Y & V \ar[l] & B \ar[l]
+}
+$$
+을 생각하자. 다음을 가정한다.
+\begin{enumerate}
+\item $f$는 고유이다.
+\item $V$는 $Y$의 준콤팩트 열린부분이고 $U = f^{-1}(V)$이다.
+\item $B \subset V$와 $A \subset U$는 닫힌 부분공간이다.
+\item $f|_A : A \to B$는 동형이고, $f$는 $A$의 모든 점에서
+에탈이다.
+\end{enumerate}
+그러면 주어진 도식을 확장하는 가환 도식
+$$
+\xymatrix{
+X \ar[d]_f & X' \ar[l] \ar[d]_{f'} & X'' \ar[l] &
+U'' \ar[l] \ar[lld] & \overline{A}'' \ar[l] \ar[d] & A \ar[l] \ar[d] \\
+Y & Y' \ar[l] & & & \overline{B} \ar[lll] & B \ar[l]
+}
+$$
+이 존재하여 다음을 만족한다.
+\begin{enumerate}
+\item[(a)] $Y' \to Y$는 $V$-허용가능 블로업이고 $f' : X' \to Y'$는 $f$의 엄밀 변환이다.
+\item[(b)] $X'' \to X'$은 $U$-허용가능 블로업이고 $U'' \subset X''$은 열린 부분공간이다.
+\item[(c)] $\overline{B} \subset Y'$와 $\overline{A}'' \subset X''$은 각각 $B$와 $A$의 스킴론적 상이다 (이때
+$\overline{A}'' \subset U''$이다).
+\item[(d)] $U'' \to Y'$은 에탈이고, $U'' \times_{Y'} \overline{B} = \overline{A}''$이며,
+$\overline{A}'' \to \overline{B}$는 동형이다.
+\end{enumerate}
+\end{lemma}
+
+
+\begin{proof}
+$X$를 $U$-허용가능 블로업으로 바꾸어도 됨을 관찰하라.
+실제로 $\tilde{X} \to X$가 $U$-허용가능 블로업이고 보조정리가 $\tilde{X} \to Y$에 대해 성립한다고 하자. 그러면 그 결과로 얻는
+$V$-허용가능 블로업 $Y' \to Y$에 대하여, $\tilde{X}$의 엄밀 변환에서 $X$의 엄밀 변환으로 유도되는 사상
+$\tilde{X}' \to X'$은 $U$-허용가능 블로업이다 (『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-strict-transform} 및
+\ref{spaces-divisors-lemma-blowing-up-two-ideals}). 따라서 이 사상과 $U$-허용가능 블로업
+$X'' \to \tilde{X}'$의 합성은 $X'$의 $U$-허용가능 블로업이다 (『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-composition-admissible-blowups}).
+\medskip\noindent
+그 위에서 $f|_U : U \to V$가 에탈인 최대 열린 부분공간을 $W \subset U$라 하자 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-local}).
+(4)에 의해 $A \subset W$이다.
+밑변환 $W_B = W \times_V B \to B$는 분리이고 에탈이며, $(f|_A)^{-1} : B \to W_B$는 상이 $A$인 단면이다.
+따라서 $A \to W_B$는 닫힌 몰입이고 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-section-immersion}) 에탈이며 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-permanence}), 그러므로 열린 몰입이기도 하다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-universally-injective-open}).
+열리고 닫힌 부분공간 $T_0 \subset W_B$를 써서 $W_B = A \amalg T_0$로 나타내자.
+그러면 $T' = (|U| \setminus |W|) \cup |T_0|$은 $|U|$에서 닫혀 있고 $|A|$와 서로소이다.
+$|U|$는 스펙트럼 위상공간이므로(『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-quasi-compact-quasi-separated-spectral}),
+$|A| \subset T_c$, $T' \subset T'_c$, $T_c \cap T'_c = \emptyset$인 구성가능 닫힌 부분집합
+$T_c, T'_c$를 $|U|$에서 찾을 수 있다.
+보조정리 \ref{spaces-pushouts-lemma-separate-disjoint-locally-closed-by-blowing-up}과 첫 문단에
+의해, $X$를 어떤 $U$-허용가능 블로업으로 바꾼 뒤에는 $T_c$와 $T'_c$의 폐포가 $|X|$에서 서로소라고 가정할 수 있다.
+$\overline{T}_c$를 포함하고 $\overline{T}'_c$와 서로소인 준콤팩트 열린 부분공간 $X_0 \subset X$를 택하고,
+$U_0 = U \cap X_0$라 하자.
+구성상 $U_0 \subset W$이므로 $U_0 \to V$는 에탈이고, $U_0 \times_V B = A$이다.
+더욱이 $A \to X$는 준콤팩트 몰입이므로, $X$에서 $A$의 스킴론적 상 $\overline{A}$의 바탕 집합은
+$\overline{|A|} \subset \overline{T}_c \subset |X_0|$이다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-immersion}). 따라서 $\overline{A} \subset X_0$이다.
+
+
+\medskip\noindent
+『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-flat-after-blowing-up}을 $X_0 \to Y$와 $V \subset Y$에
+적용하면, $X_0$의 엄밀 변환 $f'_0 : X'_0 \to Y'$이 분리이고 평탄하며 유한 표시가 되게 하는 $V$-허용가능 블로업 $Y' \to Y$를
+찾을 수 있다.
+$Y' \to Y$에 관한 $f$의 엄밀 변환을 $f' : X' \to Y'$이라 하자.
+『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-strict-transform-local}에 의해
+$X'_0 = X' \times_X X_0$이다. 이는 $X'$의 열린 부분공간이며, $X'$에서 $A$의 스킴론적 상 $\overline{A}'$을
+포함한다.
+
+
+\medskip\noindent
+$B \to V \subset Y'$은 준콤팩트 몰입이고, $X'_0 \times_{Y'} B = U_0 \times_V B = A$이며,
+$\overline{A}'$은 $X'_0$에서 $A$의 스킴론적 상이기도 함에 유의하라.
+$B$의 스킴론적 상을 $\overline{B} \subset Y'$이라 하면, $X' \to Y'$이 고유이므로 유도된 사상
+$\overline{A}' \to \overline{B}$는 고유이다.
+보조정리 \ref{spaces-pushouts-lemma-etale-along-closure}을 $f'_0 : X'_0 \to Y'$과 $B \to Y'$에
+적용하면, $\overline{A}'$을 포함하는 열린 부분공간 $U' \subset X'_0 \subset X'$을 얻으며, 이때 $U' \to Y'$은
+에탈이고, $U' \times_{Y'} \overline{B} = \overline{A}'$이며,
+$\overline{A}' \to \overline{B}$는 동형이다.
+$X'' = X'$과 $U'' = U'$으로 놓으면 (따라서 $\overline{A}'' = \overline{A}'$이다) 증명이 끝난다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-replaced-by-strict-transform}
+$S$를 스킴이라 하자. $X \to B$와 $Y \to B$를 $S$ 위 대수공간의
+사상이라 하고 $U \subset X$를 열린 부분공간이라 하자.
+$V \to X \times_B Y$를 준콤팩트 사상이라 하되, 첫째 사영과의
+합성이 $U$ 안으로 사상된다고 하자. $V \to X \times_B Y$의
+스킴론적 상을 $Z \subset X \times_B Y$라 하자.
+$X' \to X$를 $U$-허용가능 블로업이라 하자. 그러면
+$V \to X' \times_B Y$의 스킴론적 상은 이 블로업에 관한 $Z$의
+엄밀 변환이다.
+\end{lemma}
+
+\begin{proof}
+엄밀 변환을 $Z' \to Z$라 하자. 사상 $Z' \to X'$는 사상
+$Z' \to X' \times_B Y$를 유도하며, 이는 닫힌 몰입이다
+(정의상 $Z'$는 $X' \times_X Z$의 닫힌 부분공간이기 때문이다).
+따라서 증명을 끝내려면 $V \to Z'$의 스킴론적 상 $Z''$가
+$Z'$임을 보이면 충분하다. $Z'' \subset Z'$는 닫힌 부분공간이고
+$V \to Z'$는 $Z''$를 통해 분해됨을 유의하라.
+$V \to X \times_B Y$와 $V \to X' \times_B Y$가 모두
+준콤팩트이므로(뒤의 사상에 대해서는 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-permanence}과
+$X' \times_B Y \to X \times_B Y$가 고유 사상의 밑변환으로서
+분리라는 사실을 사용한다), 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-scheme-theoretic-image}에 의해
+$Z \cap (U \times_B Y) = Z'' \cap (U \times_B Y)$임을 얻는다.
+따라서 포함 사상 $Z'' \to Z'$는 $Z' \to Z$의 예외 인자 $E$ 밖에서
+동형이다. 그러나 $Z'$의 구조층에는 $E$ 위에 지지되는 영이 아닌
+단면이 하나도 없으므로(엄밀 변환의 정의에 의해), 전사
+$\mathcal{O}_{Z'} \to \mathcal{O}_{Z''}$는 동형이어야 한다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-compactification-dominates}
+$S$를 스킴이라 하자. $B$를 $S$ 위의 준콤팩트 준분리 대수공간이라
+하자. $U$를 $B$ 위에서 유한형이고 분리인 대수공간이라 하며,
+$V \to U$를 에탈 사상이라 하자. $V$가 $B$ 위에서 콤팩트화
+$V \subset Y$를 가지면, 어떤 $V$-허용가능 블로업 $Y' \to Y$와
+열린부분 $V \subset V' \subset Y'$가 존재하여 $V \to U$가
+고유 사상 $V' \to U$로 연장된다.
+\end{lemma}
+
+\begin{proof}
+“대각” 사상 $V \to Y \times_B U$의 스킴론적 상
+$Z \subset Y \times_B U$를 생각하자. $Y$를 어떤 $V$-허용가능
+블로업으로 바꾸면 $Z$는 이 블로업에 관한 엄밀 변환으로 바뀐다.
+보조정리 \ref{spaces-pushouts-lemma-replaced-by-strict-transform}을 보라. 따라서
+『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-zariski-after-blowup}에 의해
+$Z \to Y$가 열린 몰입이라고 가정할 수 있다.
+그 상을 $V' \subset Y$라 하면 유도된 사상 $V' \to U$는 고유이다.
+실제로 사영 $Y \times_B U \to U$는 고유이고,
+$V' \cong Z$는 $Y \times_B U$의 닫힌 부분공간이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-pushout-partial-compactification-separated}
+$S$를 스킴이라 하자.
+$B$를 $S$ 위의 준분리 대수공간이라 하고, $W \to B$와 $Y \to B$를 대수공간의 분리 사상이라 하자.
+$V \subset Y_0 \subset Y$와 $V \subset V' \subset Y$를 열린 부분공간이라 하되, $V$는 준콤팩트이고
+$V' \cap Y_0 = V$라고 하자. 또한 $\beta : Y_0 \to W$를 고유 사상이라 하되, 그 제한
+$f = \beta|_V : V \to W$가 에탈이라고 하자.
+$D = (V \times_W V) \setminus \Delta_{V/W}(V)$로 놓자.
+$|V' \times_B V'|$에서 $|D|$의 상의 폐포가 $|(V' \setminus V) \times_B (V' \setminus V)|$와 만나지
+않으면, 밀어내기 $W' = W \coprod\nolimits_V V'$(보조정리 \ref{spaces-pushouts-lemma-construct-elementary-distinguished-square})은 $B$ 위에서 분리이다.
+더욱이 $W$와 $V'$이 $B$ 위에서 유한형이면 $W'$도 그러하다.
+\end{lemma}
+
+\begin{proof}
+$V \subset Y_0$가 열려 있고 $\beta$가 고유이므로 $f : V \to W$는 분리이고 에탈이다. 따라서 보조정리 \ref{spaces-pushouts-lemma-construct-elementary-distinguished-square}는
+$(W \subset W', V' \to W')$이 기본 구별 정사각형이 되는 밀어내기 $W'$을 구성한다.
+$W$와 $V'$이 $B$ 위에서 유한형이면, $W \amalg V' \to W'$이 전사이고 에탈이므로 $W'$도 그러하다.
+$W' \to B$에 대하여 보조정리 \ref{spaces-pushouts-lemma-check-separated}의 가정을 확인하자.
+우선 $W \to B$와 $V' \to B$는 분리이다.
+다음으로 $W \times_{W'} V' = V \to W \times_B V'$은 준콤팩트 몰입이다. 분수체가 $K$인 $B$ 위의 값매김환 $A$와, 서로
+양립하는 두 사상 $(w, v') : \Spec(A) \to W \times_B V'$ 및 $v : \Spec(K) \to V$가 주어지면,
+$\beta : Y_0 \to W$의 고유성에 의해 $w$와 $v$를 올리는 $y_0 : \Spec(A) \to Y_0$를 얻는다. $Y \to B$의
+분리성에 의해 $v' = y_0$이므로, $v'$은 $V' \cap Y_0 = V$ 안으로 사상된다.
+값매김 판정법(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-characterize-universally-closed-separated})에 의해
+$V \to W \times_B V'$은 닫혀 있다.
+마지막으로 $V' \times_{W'} V' = V' \amalg D$이고, $V' \to B$가 분리이므로 $\Delta_{V'/B}$는 닫혀 있다. 따라서
+준콤팩트 몰입 $D \to V' \times_B V'$에 대하여 값매김 판정법을 확인하면 충분하다.
+$\Spec(K) \to D$를 올리는 $(v'_1, v'_2) : \Spec(A) \to V' \times_B V'$이 주어졌을 때, 가정에 의해 닫힌점
+$0 \in \Spec(A)$은 $v'_1(0) \notin |V|$와 $v'_2(0) \notin |V|$를 동시에 만족할 수 없다.
+$v'_1(0) \in |V|$라 하자. 그러면 $v'_1$은 열린부분 $V \subset V'$ 안으로 사상된다. 이제 $f \circ v'_1$ 위에서
+$\beta : Y_0 \to W$의 고유성과 $Y \to B$의 분리성을 사용하면, $v'_2$는 $V' \cap Y_0 = V$ 안으로 사상될 수밖에
+없다. 따라서 $(v'_1, v'_2)$는 $V \times_W V$ 안으로 사상되고, $D$가 $V \times_W V$에서 닫혀 있으므로 $D$ 안으로
+사상된다.
+따라서 $W' \to B$는 분리이다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-blowup-boundary-into-closure}
+$S$를 스킴이라 하자.
+$Y$를 $S$ 위의 뇌터 대수공간이라 하고, $Y_0 \subset Y$를 열린 부분공간이라 하자. 또한 $B \subset Y_0$를 스킴론적 상이
+$\overline{B} \subset Y$인 닫힌 부분공간이라 하자.
+\begin{enumerate}
+\item $f : X \to Y$를 고유 사상이라 하고, $X_0 = f^{-1}(Y_0)$로 놓고, $A = (f|_{X_0})^{-1}(B)$의 스킴론적 상을
+$\overline{A} \subset X$라 하자.
+그러면 다음을 만족하는 $Y_0$-허용가능 블로업 $Y' \to Y$가 존재한다. $f' : X' \to Y'$이 $f$의 엄밀 변환이고
+$\overline{B}' \subset Y'$이 $\overline{B}$의 엄밀 변환이면, 사영 $X' \to X$는
+$|(f')^{-1}(\overline{B}')|$를 $|\overline{A}|$ 안으로 사상한다.
+\item $Y_0$-허용가능 블로업 $\pi : Y' \to Y$가 존재하고, $\overline{B}$의 엄밀 변환 $\overline{B}'$과 $Y_0$를
+포함하는 열린 부분공간 $Y'_0 \subset Y'$이 존재하여,
+$\pi(|Y'_0| \setminus |Y_0|) \subset |\overline{B}|$이다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$\overline{B}$의 아이디얼층을 $\mathcal{I}_{\overline{B}} \subset \mathcal{O}_Y$라 하고,
+$|Y| \setminus |Y_0|$ 위의 축약 닫힌 부분공간의 아이디얼층을 $\mathcal{J} \subset \mathcal{O}_Y$라 하자.
+임의의 정수 $N \geq 1$에 대하여, $\mathcal{I} = \mathcal{I}_{\overline{B}} + \mathcal{J}^N$에서의
+$Y$의 $Y_0$-허용가능 블로업을 $\pi : Y' \to Y$라 하자. 그 가역 아이디얼층을
+$\mathcal{L} = \pi^{-1}\mathcal{I}\mathcal{O}_{Y'}$(『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-blowing-up-gives-effective-Cartier-divisor})이라 하고,
+$\overline{B}$의 엄밀 변환을 $\overline{B}' \subset Y'$라 하자.
+아이디얼층 $\mathcal{L}^{-1}(\pi^{-1}\mathcal{I}_{\overline{B}}\mathcal{O}_{Y'})$는 $Y_0$ 위로
+제한하면 $\mathcal{I}_B$가 되므로 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-scheme-theoretic-image}), 그 영점 자취는 $Y'$에서 $B$의
+스킴론적 상 $\overline{B}'$을 포함한다 (보조정리 \ref{spaces-pushouts-lemma-replaced-by-strict-transform}). 즉 다음이 성립한다.
+$$
+\pi^{-1}\mathcal{I}_{\overline{B}}\mathcal{O}_{Y'} \subset
+\mathcal{L} \cdot \mathcal{I}_{\overline{B}'}
+\quad\text{따라서}\quad
+\mathcal{L} = \mathcal{L} \cdot \mathcal{I}_{\overline{B}'} +
+\pi^{-1}(\mathcal{J}^N)\mathcal{O}_{Y'}.
+$$
+이제 줄기에서의 Nakayama 보조정리(『가환대수』의 보조정리 \ref{algebra-lemma-NAK})와 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-support-finite-type}에 의해, $Y_0$와 $\overline{B}'$을 포함하며
+그 위에서 $\pi^{-1}(\mathcal{J}^N)\mathcal{O}_{Y'} = \mathcal{L}$인 열린 부분공간
+$Y'_0 \subset Y'$이 존재한다.
+$Y \setminus \overline{B}$ 위에서는 $\mathcal{I} = \mathcal{O}_Y$인 반면, $\mathcal{J}^N$은
+$|Y| \setminus |Y_0|$ 위에서 소멸한다. 따라서
+$\pi(|Y'_0| \setminus |Y_0|) \subset |\overline{B}|$이다.
+$N = 1$로 택하면 (2)가 증명된다.
+
+\medskip\noindent
+(1)을 증명하기 위해, $X$는 뇌터이고 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-locally-finite-type-locally-noetherian}),
+$f^{-1}\mathcal{I}_{\overline{B}}\mathcal{O}_X$는 $\mathcal{I}_{\overline{A}}$에 포함되며, 두
+아이디얼은 모두 $X_0$ 위에서 $A$를 잘라 냄에 유의하라 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-scheme-theoretic-image}).
+『대수공간의 코호몰로지』의 보조정리 \ref{spaces-cohomology-lemma-power-ideal-kills-sheaf}에 의해
+다음을 만족하는 $N \geq 1$을 택할 수 있다.
+$$
+f^{-1}(\mathcal{J}^N)\mathcal{I}_{\overline{A}} \subset
+f^{-1}\mathcal{I}_{\overline{B}}\mathcal{O}_X.
+$$
+그러한 $N$에 대하여 $\pi : Y' \to Y$와 $Y'_0 \subset Y'$을 위와 같이 구성하고, $X$의 엄밀 변환을
+$X' \subset X \times_Y Y'$이라 하며 그 사영을 $f' : X' \to Y'$과 $q : X' \to X$라 하자.
+$q : X' \to X$는 $f^{-1}\mathcal{I}\mathcal{O}_X$에서의 $X$의 블로업이므로 (『대수공간 위의 인자』의 보조정리 \ref{spaces-divisors-lemma-strict-transform}), 열린 부분공간
+$W' = (f')^{-1}(Y'_0) \subset X'$ 위에서 아이디얼층
+$$
+\mathcal{M} = (f')^{-1}\mathcal{L}\mathcal{O}_{W'} =
+q^{-1}(f^{-1}(\mathcal{J}^N)\mathcal{O}_X)\mathcal{O}_{W'}
+$$
+은 가역이고 다음을 만족한다.
+$$
+\mathcal{M} \cdot q^{-1}\mathcal{I}_{\overline{A}}\mathcal{O}_{W'} \subset
+q^{-1}(f^{-1}\mathcal{I}_{\overline{B}}\mathcal{O}_X)\mathcal{O}_{W'} \subset
+\mathcal{M} \cdot (f')^{-1}\mathcal{I}_{\overline{B}'}\mathcal{O}_{W'}.
+$$
+여기서 $\mathcal{M}$을 약분하면 $q^{-1}\mathcal{I}_{\overline{A}}\mathcal{O}_{W'}$이
+$(f')^{-1}\mathcal{I}_{\overline{B}'}\mathcal{O}_{W'}$에 포함됨을 알 수 있고, 따라서 $q$는
+$|(f')^{-1}(\overline{B}')|$를 $|\overline{A}|$ 안으로 사상한다.
+\end{proof}
+
+\noindent
+다음 보조정리는 $\mathbf{Z}$ 위 유한형 준분리 대수공간 위의 유한형 분리 대수공간에 대하여 서술한다. 준콤팩트 준분리 대수공간에 대한
+형태도 (본질적으로 같은 증명으로) 참이지만, 이 절의 주정리에서
+즉시 따라올 것이다. 독자에게 먼저 스킴의 경우에 이 보조정리의
+증명을 읽을 것을 강력히 권한다.
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-two-compactifications}
+$B$를 $\mathbf{Z}$ 위 유한형 준분리 대수공간이라 하자.
+$W$를 $B$ 위에서 유한형이고 분리인 대수공간이라 하자.
+$(U \subset W, f : V \to W)$가 기본 구별 정사각형이라고 하자.
+$U$과 $V$가 $B$ 위에서 콤팩트화를 가지고
+$U \times_W V \to W$의 상이 조밀하다고 가정하자.
+그러면 $W$는 $B$ 위에서 콤팩트화를 갖는다.
+\end{lemma}
+
+
+\begin{proof}
+$B$는 뇌터이고, 아래에 나타나는 $B$ 위의 모든 유한형 준분리 대수공간도 뇌터임을 관찰하라 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-locally-finite-type-locally-noetherian}).
+$B$ 위의 콤팩트화 $U \subset X$와 $V \subset Y$를 택하자. $U \subset X$와 $V \subset Y$가 스킴론적으로
+조밀하다고 가정해도 된다.
+보조정리 \ref{spaces-pushouts-lemma-compactification-dominates}에 의해, 열린 부분공간
+$U \subset X_0 \subset X$와 $V \subset Y_0 \subset Y$가 있고, $U \subset W$와 $f : V \to W$를
+각각 연장하는 고유 사상 $\alpha : X_0 \to W$와 $\beta : Y_0 \to W$가 있다고 가정할 수 있다. 상황은 다음 도식과 같다.
+$$
+\xymatrix{
+U \ar[r] \ar[d] & X_0 \ar[r] \ar[dl]_\alpha & X &
+V \ar[r] \ar[d]_f & Y_0 \ar[r] \ar[dl]_\beta & Y \\
+W & & & W
+}
+$$
+또한 $U \times_W V \to W$가 $U$를 통해 분해되고 그 상이 조밀하므로, $|U|$는 $|W|$에서 조밀함에 유의하라.
+$|W| \setminus |U|$에 대응하는 축약 닫힌 부분공간을 $C \subset W$라 하고,
+$C_X = \alpha^{-1}(C) \subset X_0$, $C_Y = \beta^{-1}(C) \subset Y_0$,
+$C_V = f^{-1}(C) \subset V$라 하자.
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-scheme-theoretic-image-of-partial-section}에 의해
+$\alpha^{-1}(U) = U$이고, 따라서 $|X_0| \setminus |U| = |C_X|$이다.
+한편 $C_V$는 $C$로 동형사상된다. 또한 $\beta$가 $C_V \subset V$를 따라 에탈이므로, 단면 $C_V \to C_Y$는 닫힌
+몰입인 동시에 에탈이고 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-section-immersion} 및
+\ref{spaces-morphisms-lemma-etale-permanence}), 따라서 열린 몰입이다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-universally-injective-open}).
+$C_V$와 서로소인 닫힌 부분공간 $T \subset Y_0$를 써서 $C_Y = C_V \amalg T$로 나타내자.
+특히 $C_V$는 $Y_0$에서 닫혀 있고, $|Y_0| \setminus |V|$ 위의 축약 닫힌 부분공간 $R \subset Y_0$와 서로소이다.
+증명 전체에서 $X_0$, $Y_0$, $\alpha$, $\beta$, $C$, $C_X$, $C_Y$, $C_V$, $T$, $R$을 고정한다.
+콤팩트화 $X \supset X_0$와 $Y \supset Y_0$에 대하여, $C_X$, $C_V$, $R$의 스킴론적 상을 각각
+$\overline{C}_X \subset X$, $\overline{C}_V \subset Y$, $\overline{R} \subset Y$로 나타내자.
+그러면 $\overline{C}_X \cap X_0 = C_X$, $\overline{C}_V \cap Y_0 = C_V$,
+$\overline{R} \cap Y_0 = R$이다 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-quasi-compact-scheme-theoretic-image}). $X$를 어떤 $X_0$-허용가능
+블로업으로 바꾸거나 $Y$를 어떤 $Y_0$-허용가능 블로업으로 바꿀 때마다, $U \subset X$와 $V \subset Y$는 여전히 스킴론적으로
+조밀하고, $\overline{C}_X$, $\overline{C}_V$, $\overline{R}$는 각각의 엄밀 변환으로 바뀐다 (보조정리 \ref{spaces-pushouts-lemma-replaced-by-strict-transform}).
+
+\medskip\noindent
+먼저 보조정리 \ref{spaces-pushouts-lemma-separate-disjoint-locally-closed-by-blowing-up}에 의해,
+$Y$를 어떤 $Y_0$-허용가능 블로업으로 바꾼 뒤에는 $\overline{C}_V \cap \overline{R} = \emptyset$이라고 가정할 수
+있다. 이렇게 서로소라는 성질은 $Y$를 더 나아가 임의의 $Y_0$-허용가능 블로업으로 바꾸어도 보존된다.
+
+\medskip\noindent
+다음으로, 위와 같은 임의의 $X$와 $Y$에 대하여 $Z_0 = X_0 \times_W Y_0$를 생각하자. 이는 닫힌 몰입
+$Z_0 \to X_0 \times_B Y_0$(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-fibre-product-after-map}) 다음에 열린 몰입
+$X_0 \times_B Y_0 \to X \times_B Y$를 합성한 것을 통해 $X \times_B Y$ 안으로 몰입된다.
+$Z_0 \to X \times_B Y$의 스킴론적 상을 $Z \subset X \times_B Y$라 하고, 그 고유 사영을 $p : Z \to X$와
+$q : Z \to Y$라 하자.
+$Z_0 = p^{-1}(X_0) = q^{-1}(Y_0)$임에 유의하라\footnote{예를 들어
+$\alpha \circ p : p^{-1}(X_0) \to W$는 고유 사상 $Z_0 \to W$를 연장하므로, 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-universally-closed-permanence}에 의해 $Z_0$는
+$p^{-1}(X_0)$에서 닫혀 있다. $|Z_0| \subset |Z|$가 조밀하므로 이 둘은 같다. $q^{-1}(Y_0)$에 대해서도 마찬가지이다.}.
+$|X_0| \cup (|X| \setminus |\overline{C}_X|)$ 위의 열린 부분공간을 $X_1 \subset X$라 하자. 그러면
+$\overline{C}_X \cap X_1 = C_X$는 $X_1$에서 닫혀 있다.
+$C_X \subset X_0$이고 $p^{-1}(X_0) = Z_0$이므로
+$p^{-1}(C_X) = (q|_{Z_0})^{-1}(C_Y) = C_Z \amalg (q|_{Z_0})^{-1}(T)$이며, 여기서
+$C_Z = (q|_{Z_0})^{-1}(C_V) \subset Z_0$이다.
+따라서 $C_Z$는 $p^{-1}(X_1)$에서 닫혀 있고 $C_X$로 동형사상된다. 또한 $\beta$가 $C_V$를 따라 에탈이므로 $p$는
+$C_Z$를 따라 에탈이다.
+보조정리 \ref{spaces-pushouts-lemma-blowup-etale-along}을 $p : Z \to X$, $X_1 \subset X$,
+$C_X \subset X_1$, $C_Z \subset p^{-1}(X_1)$에 적용하자. 그러면 $X$를 어떤 $X_1$-허용가능(따라서
+$X_0$-허용가능) 블로업으로 바꾸고 $Z$, $\overline{C}_X$를 각각의 엄밀 변환으로 바꾼 뒤에, $p^{-1}(X_1)$-허용가능(따라서
+$Z_0$-허용가능) 블로업 $Z' \to Z$와, $C_Z$의 스킴론적 상 $\overline{C}_{Z'}$을 포함하는 열린 부분공간
+$M \subset Z'$을 얻는다. 이때 $M \to X$는 에탈이고,
+$M \times_X \overline{C}_X = \overline{C}_{Z'}$이며,
+$\overline{C}_{Z'} \to \overline{C}_X$는 동형이다.
+
+\medskip\noindent
+$D = (V \times_W V) \setminus \Delta_{V/W}(V)$로 놓자.
+$X$를 어떤 $X_0$-허용가능 블로업으로 바꾸고 $Y$를 어떤 $Y_0$-허용가능 블로업으로 바꾼 뒤에는, $|Y \times_B Y|$에서 $|D|$의
+상의 폐포 $\overline{|D|}$가
+$\overline{|D|} \cap |\overline{C}_V \times_B \overline{C}_V| = \emptyset$을 만족한다고 가정할 수
+있음을 주장한다.
+실제로 앞 문단을 적용하여 $Z' \to Z$와 $M \subset Z'$을 얻고, $q$와의 합성을 $h : Z' \to Z \to Y$라 하자.
+$h^{-1}(Y_0) = Z_0$이고 $(h|_{Z_0})^{-1}(C_V) = C_Z$임에 유의하라.
+보조정리 \ref{spaces-pushouts-lemma-blowup-boundary-into-closure}의 (1)을 $h : Z' \to Y$,
+$Y_0 \subset Y$, $C_V \subset Y_0$에 적용하면, 다음을 만족하는 $Y_0$-허용가능 블로업 $Y' \to Y$가 존재한다. $h$의
+엄밀 변환 $h' : Z'' \to Y'$과 $\overline{C}_V$의 엄밀 변환 $\overline{C}'_V \subset Y'$에 대하여, 사영
+$r : Z'' \to Z'$은 $|(h')^{-1}(\overline{C}'_V)|$를 $|\overline{C}_{Z'}|$ 안으로 사상한다.
+$D \to W$는 에탈이므로 열린 사상이고 (『대수공간의 성질』의 보조정리 \ref{spaces-properties-lemma-etale-open}) $|U| \subset |W|$는 조밀하므로,
+$D_U = U \times_W D$는 $D$에서 조밀하다.
+$(U \times_W V) \times_X (U \times_W V) = U \times_W (V \times_W V)$와
+$U \times_W V \subset Z_0 \subset Z''$을 사용하면, $\Delta_{Z''/X}(Z'')$와 서로소인 열린 몰입
+$D_U \to Z'' \times_X Z''$를 얻으며, 이것과 $(h', h') : Z'' \times_X Z'' \to Y' \times_B Y'$의
+합성은 $D_U \subset D \to Y' \times_B Y'$이다.
+$Z''$과 $Y'$이 $B$ 위에서 고유이고 $X \to B$가 분리이므로, $(h', h')$는 고유임에 유의하라 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-fibre-product-after-map} 및
+\ref{spaces-morphisms-lemma-universally-closed-permanence}).
+$|D_U|$가 $|D|$에서 조밀하므로, $|Y' \times_B Y'|$에서 $|D|$의 폐포에 속하는 점 가운데
+$|\overline{C}'_V \times_B \overline{C}'_V|$에 놓이는 임의의 점은 $|Z'' \times_X Z''|$에서 $|D_U|$의
+폐포에 속하는 어떤 점 $z''$으로 올라가고, 이 점의 $|Z''|$로의 사영들은 $|(h')^{-1}(\overline{C}'_V)|$에 속한다.
+그러면 $(r, r)(z'')$는 $|Z' \times_X Z'|$에서 $|D_U|$의 폐포에 속하고, 또한
+$|\overline{C}_{Z'} \times_X \overline{C}_{Z'}|$에 속한다.
+그러나 $\overline{C}_{Z'} \to \overline{C}_X \subset X$는 단사사상이므로
+$$
+|\overline{C}_{Z'} \times_X \overline{C}_{Z'}| =
+|\Delta_{Z'/X}(\overline{C}_{Z'})| \subset |\Delta_{M/X}(M)|,
+$$
+이다. 또한 $M \to X$가 에탈이므로 $\Delta_{M/X}(M)$는 $M \times_X M \subset Z' \times_X Z'$에서
+열려 있고 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-etale-unramified} 및
+\ref{spaces-morphisms-lemma-diagonal-unramified-morphism}), $|D_U|$와 서로소이다. 이는 모순이다.
+$Y$를 $Y'$으로 바꾸면 주장이 증명된다.
+
+\medskip\noindent
+다음으로 보조정리 \ref{spaces-pushouts-lemma-blowup-boundary-into-closure}의 (2)를 $Y$,
+$Y_0 \subset Y$, $C_V \subset Y_0$에 적용하여, $Y_0$-허용가능 블로업 $\pi : Y' \to Y$와,
+$\overline{C}_V$의 엄밀 변환 $\overline{C}'_V$와 $Y_0$를 포함하는 열린 부분공간 $Y'_0 \subset Y'$을 찾되,
+$\pi(|Y'_0| \setminus |Y_0|) \subset |\overline{C}_V|$이 되게 하자.
+$\overline{R}$의 엄밀 변환을 $\overline{R}' \subset Y'$이라 하고,
+$V' = Y'_0 \setminus \overline{R}' \subset Y'$으로 놓자.
+$\overline{C}'_V \cap \overline{R}' = \emptyset$이고 $\overline{R}' \cap Y_0 = R$이므로,
+$\overline{C}'_V \subset V'$, $V' \cap Y_0 = V$,
+$\pi(|V'| \setminus |V|) \subset |\overline{C}_V|$이다.
+앞 문단에 의해, $|Y' \times_B Y'|$에서 $|D|$의 폐포는
+$|(V' \setminus V) \times_B (V' \setminus V)|$와 만나지 않는다.
+$Y$를 $Y'$으로 바꾸자. 보조정리 \ref{spaces-pushouts-lemma-pushout-partial-compactification-separated}을
+$\beta : Y_0 \to W$와 $V \subset V' \subset Y$에 적용하면, 밀어내기
+$W_2 = W \coprod\nolimits_V V'$은 $B$ 위에서 분리이고 유한형이며, $\overline{C}_V \subset V'$이다.
+
+\medskip\noindent
+$Y$, $V' \subset Y$, $W_2$를 고정한 채 셋째 문단을 $(X, Y)$에 한 번 더 적용하자. 그러면 $X$를 어떤 $X_0$-허용가능
+블로업으로 바꾼 뒤에 $Z \subset X \times_B Y$, $Z_0$-허용가능 블로업 $Z' \to Z$, 그리고
+$\overline{C}_{Z'}$을 포함하는 열린 부분공간 $M \subset Z'$을 얻는다. 이때 $M \to X$는 에탈이고,
+$M \times_X \overline{C}_X = \overline{C}_{Z'}$이며,
+$\overline{C}_{Z'} \to \overline{C}_X$는 동형이다.
+$U' = X \setminus \overline{C}_X \subset X$로 두면 $U' \cap X_0 = X_0 \setminus C_X = U$이다.
+$U \subset W$가 열린 몰입이므로 (따라서 $(U \times_W U) \setminus \Delta_{U/W}(U) = \emptyset$이다),
+보조정리 \ref{spaces-pushouts-lemma-pushout-partial-compactification-separated}을
+$\alpha : X_0 \to W$와 $U \subset U' \subset X$에 적용하면 밀어내기
+$W_1 = W \coprod\nolimits_U U'$이 $B$ 위에서 분리이고 유한형임을 알 수 있다.
+
+\medskip\noindent
+분수체가 $K$인 $B$ 위의 임의의 값매김환 $A$와 $B$ 위의 임의의 사상
+$\gamma : \Spec(K) \to \Im(U \times_W V \to W)$에 대하여 다음을 주장한다. $A$를 어떤 값매김환의 확대로 바꾼 뒤에는
+어떤 $i \in \{1, 2\}$와 $\gamma$의 연장 $h_i : \Spec(A) \to W_i$가 존재한다.
+실제로 먼저 $X \to B$가 고유임을 사용하여 (『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-characterize-universally-closed-quasi-separated}), 필요할 경우
+$A$를 값매김환의 확대로 바꾼 뒤에 $\gamma$를 $g_1 : \Spec(A) \to X$로 연장하자.
+$g_1$의 상이 $\overline{C}_X$와 만나지 않으면, $g_1$은 $U' = X \setminus \overline{C}_X$를 통해 분해되고
+$h_1 : \Spec(A) \to W_1$을 준다.
+그렇지 않으면 $\Spec(A)$의 닫힌점은 $|\overline{C}_X|$ 안으로 사상되며, $|\overline{C}_X|$는 에탈 사상
+$M \to X$ 아래에서 $|\overline{C}_{Z'}| \subset |M|$의 상과 같다.
+『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-lift-valuation-ring-through-flat-morphism}에 의해, $A$를 어떤
+값매김환의 확대로 바꾼 뒤에는 $g_1$을 $\tilde{g} : \Spec(A) \to M \subset Z'$으로 올릴 수 있다.
+$M \times_X \overline{C}_X = \overline{C}_{Z'}$이므로, $\Spec(A)$의 닫힌점은 $\tilde{g}$ 아래에서
+$|\overline{C}_{Z'}|$ 안으로 사상된다.
+$\tilde{g}$와 $Z' \to Z \to Y$의 합성을 $g_2 : \Spec(A) \to Y$라 하자.
+$\overline{C}_{Z'}$은 $\overline{C}_V \subset V'$ 안으로 사상되므로, $\Spec(A)$의 닫힌점은 $|V'|$ 안으로
+사상되고, 따라서 $g_2$는 $V'$을 통해 분해된다.
+더욱이 $g_1|_{\Spec(K)} = \gamma$는 $U \subset X_0$ 안으로 사상되므로 $\tilde{g}|_{\Spec(K)}$는 $Z_0$
+안으로 사상된다. 따라서 $g_2|_{\Spec(K)}$는 $V' \cap Y_0 = V$ 안으로 사상되며
+$f \circ g_2|_{\Spec(K)} = \gamma$이다.
+$g_2 : \Spec(A) \to V'$과 $V' \to W_2$를 합성하면 $h_2 : \Spec(A) \to W_2$를 얻는다.
+\medskip\noindent
+『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-find-common-blowups}에서와 같은 도식
+$$
+\xymatrix{
+W'_1 \ar[d] \ar[r] & \overline{W} & W'_2 \ar[l] \ar[d] \\
+W_1 & W \ar[l] \ar[lu] \ar[u] \ar[ru] \ar[r] & W_2
+}
+$$
+을 생각하자. $\overline{W}$를 $W'_1 \cup W'_2$로 바꾸면 $|W| \subset |\overline{W}|$가 조밀하게 된다.
+앞 문단에 의해, 모든 실선 도식
+$$
+\xymatrix{
+\Spec(K) \ar[r]_\gamma \ar[d] & \overline{W} \ar[d] \\
+\Spec(A) \ar@{..>}[ru] \ar[r] & B
+}
+$$
+에 대하여 $\Im(\gamma) \subset \Im(U \times_W V \to W)$이면, 필요할 경우 $A$를 값매김환의 확대로 바꾼 뒤에 어떤
+$i$와 $\gamma$의 연장 $h_i : \Spec(A) \to W_i$가 존재한다.
+$W'_i \to W_i$에 고유성의 값매김 판정법을 사용하면 $h_i$를 $h'_i : \Spec(A) \to W'_i$로 올릴 수 있다. 따라서 필요할
+경우 $A$를 확대하면 점선 화살표가 존재한다.
+$\overline{W}$가 $B$ 위에서 분리이므로 확대를 택할 필요가 없고 화살표는 유일하다. 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-usual-enough} 및
+\ref{spaces-morphisms-lemma-separated-implies-valuative}를 보라.
+따라서 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-refined-valuative-criterion-universally-closed}에 의해
+$\overline{W} \to B$는 보편 닫힌 사상이다.
+$\overline{W} \to B$는 이미 유한형이고 분리이므로 결론을 얻는다.
+\end{proof}
+
+\begin{lemma}
+\label{spaces-pushouts-lemma-filter-Noetherian-space}
+$S$를 스킴이라 하자. $X$를 $S$ 위 뇌터 대수공간이라 하자.
+$U \subset X$를 전체와 같지 않은 조밀 열린 부분공간이라 하자.
+그러면 아핀 스킴 $V$와 에탈 사상 $V \to X$가 존재하여 다음을
+만족한다.
+\begin{enumerate}
+\item 열린 부분공간 $W = U \cup \Im(V \to X)$는 $U$보다
+엄밀히 크다.
+\item $(U \subset W, V \to W)$는 구별 정사각형이다.
+\item $U \times_W V \to U$의 상은 조밀하다.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+『양호한 대수공간』의 보조정리 \ref{decent-spaces-lemma-filter-quasi-compact-quasi-separated}에서와 같은
+층화
+$$
+\emptyset = U_{n + 1} \subset
+U_n \subset U_{n - 1} \subset \ldots \subset U_1 = X
+$$
+와 사상 $f_p : V_p \to U_p$를 택하자.
+$U_p \not \subset U$인 최소 정수를 $p$라 하자
+($U \not = X$이므로 가능하다).
+에탈 사상 $f_p|_V : V \to X$가 $U$를 통해 분해되지 않게 하는
+아핀 열린부분 $V \subset V_p$를 택하자.
+열린집합 $W = U \cup \Im(V \to X)$와
+$|Z| = |W| \setminus |U|$인 축약 닫힌 부분공간 $Z \subset W$를
+생각하자.
+% P10-E0034
+위에서 인용한 보조정리에 의해 사상 $f_p$에 대응하는 성질이
+성립하므로 $f^{-1}Z \to Z$는 동형이다.
+따라서 $(U \subset W, f : V \to W)$는 구별 정사각형이다.
+열린집합 $I = \Im(U \times_W V \to U)$가 $U$에서 조밀하지 않을
+수도 있다. 바탕 집합이 $|U| \setminus \overline{|I|}$인
+대수공간 $U' \subset U$는 뇌터이므로, 그 안에서 조밀한 열린
+부분스킴 $U'' \subset U'$를 찾을 수 있다. 예를 들어 『대수공간의 성질』의 명제 \ref{spaces-properties-proposition-locally-quasi-separated-open-dense-scheme}을
+보라. 이어서 조밀한 아핀 열린부분 $U''' \subset U''$를 찾을 수 있다.
+『스킴의 성질』의 보조정리 \ref{properties-lemma-Noetherian-irreducible-components} 및
+\ref{properties-lemma-maximal-points-affine}을 보라.
+$f$를 $V \amalg U''' \to X$로 바꾸면 모든 것이 분명하다.
+\end{proof}
+
+\begin{theorem}
+\label{spaces-pushouts-theorem-nagata}
+\begin{reference}
+\cite{CLO}
+\end{reference}
+$S$를 스킴이라 하자. $B$를 $S$ 위의 준콤팩트 준분리 대수공간이라
+하자. $X \to B$를 분리인 유한형 사상이라 하자.
+그러면 $X$는 $B$ 위에서 콤팩트화를 갖는다.
+\end{theorem}
+
+\begin{proof}
+먼저 뇌터인 경우로 환원하자. 독자에게 이 문단은 건너뛸 것을
+강력히 권한다. 우선 $S$를 $\Spec(\mathbf{Z})$로 바꾸어도 된다.
+『대수공간』의 절 \ref{spaces-section-change-base-scheme} 및
+『대수공간의 성질』의 정의 \ref{spaces-properties-definition-separated}를 보라.
+닫힌 몰입 $X \to X'$가 존재하여 $X' \to B$는 유한 표시이고
+분리이다. 『대수공간의 극한』의 명제 \ref{spaces-limits-proposition-separated-closed-in-finite-presentation}을
+보라. $X'$의 $B$ 위 콤팩트화를 찾으면 그 안에서 $X$의 스킴론적
+폐포를 취하여 $X$의 $B$ 위 콤팩트화를 얻는다. 따라서
+$X \to B$가 분리이고 유한 표시라고 가정해도 된다.
+$B = \lim B_i$를 $\Spec(\mathbf{Z})$ 위 유한형 뇌터 대수공간들의
+계의 유향 극한으로 나타낼 수 있으며, 전이 사상들은 아핀이다.
+『대수공간의 극한』의 명제 \ref{spaces-limits-proposition-approximate}를 보라.
+어떤 $i$와 유한 표시 사상 $X_i \to B_i$를 택하여 $B$로
+밑변환하면 $X \to B$가 되게 할 수 있다. 『대수공간의 극한』의 보조정리 \ref{spaces-limits-lemma-descend-finite-presentation}을 보라.
+$i$를 키우고 나면 $X_i \to B_i$가 분리라고 가정할 수 있다.
+『대수공간의 극한』의 보조정리 \ref{spaces-limits-lemma-descend-separated-morphism}을 보라.
+$X_i$의 $B_i$ 위 콤팩트화를 찾을 수 있으면 이를 $B$로 밑변환하여
+$X$의 $B$ 위 콤팩트화를 얻는다. 이로써 다음 문단에서 다루는
+경우로 환원된다.
+
+\medskip\noindent
+$B$가 준콤팩트 준분리인 데 더하여 $\mathbf{Z}$ 위 유한형이라고
+가정하자. $U$가 $\Spec(\mathbf{Z})$ 위에서 콤팩트화 $Y$를 갖도록
+하는 대수공간의 에탈 사상 $U \to X$를 택하자. 사상
+$$
+U \longrightarrow B \times_{\Spec(\mathbf{Z})} Y
+$$
+은 『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-monomorphism-loc-finite-type-loc-quasi-finite}에
+의해 분리이고 준유한이다(표시된 사상은 몰입을 통해 분해되므로
+단사사상이다). 따라서 Zariski 주정리에 의해(『대수공간의 사상 심화』의 보조정리 \ref{spaces-more-morphisms-lemma-quasi-finite-separated-pass-through-finite})
+$U$에서 $B \times_{\Spec(\mathbf{Z})} Y$ 위 유한인 대수공간 $Y'$로
+가는 열린 몰입이 존재한다. 그러면 $Y' \to B$는 두 고유 사상
+$Y' \to B \times_{\Spec(\mathbf{Z})} Y \to B$의 합성이므로 고유이다
+(『대수공간의 사상』의 보조정리 \ref{spaces-morphisms-lemma-finite-proper}, \ref{spaces-morphisms-lemma-composition-proper} 및 \ref{spaces-morphisms-lemma-base-change-proper}을 사용한다).
+따라서 $U$는 $B$ 위에서 콤팩트화를 갖는다.
+
+\medskip\noindent
+스킴인 조밀 열린 부분공간 $U \subset X$가 있다
+(『대수공간의 성질』의 명제 \ref{spaces-properties-proposition-locally-quasi-separated-open-dense-scheme}).
+실제로 $U$를 아핀 스킴으로 택할 수 있다(『스킴의 성질』의 보조정리 \ref{properties-lemma-Noetherian-irreducible-components} 및
+\ref{properties-lemma-maximal-points-affine}).
+따라서 $U$는 $\Spec(\mathbf{Z})$ 위에서 콤팩트화를 갖는다.
+이는 직접 쉽게 보일 수도 있고, 스킴에 대한 정리인 『평탄성 심화』의 정리 \ref{flat-theorem-nagata}에서도 따라온다.
+앞 문단에 의해 $U$는 $B$ 위에서 콤팩트화를 갖는다.
+뇌터 귀납법으로 $B$ 위에서 콤팩트화를 갖는 최대 조밀 열린
+부분공간 $U \subset X$를 찾을 수 있다. $U \not = X$라는 가정이
+모순을 낳음을 보이겠다. 실제로 보조정리 \ref{spaces-pushouts-lemma-filter-Noetherian-space}에 의해 엄밀히 더 큰 열린부분
+$U \subset W \subset X$와 구별 정사각형
+$(U \subset W, f : V \to W)$를 찾을 수 있는데, 여기서 $V$는
+아핀이고 $U \times_W V$의 $U$에서의 상은 조밀하다.
+$V$가 아핀이므로 앞에서와 같이 $B$ 위에서 콤팩트화를 갖는다.
+따라서 보조정리 \ref{spaces-pushouts-lemma-two-compactifications}을 적용하면 $W$가
+$B$ 위에서 콤팩트화를 갖고, 이는 원하는 모순이다.
+\end{proof}

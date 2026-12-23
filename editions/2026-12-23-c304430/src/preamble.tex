@@ -1,0 +1,202 @@
+\documentclass[11pt,a4paper,oneside,openany]{stacks-project-book}
+
+% Non-rendering source-note environments retained from the Stacks sources.
+\usepackage{verbatim}
+\newenvironment{reference}{\comment}{\endcomment}
+\newenvironment{slogan}{\comment}{\endcomment}
+\newenvironment{history}{\comment}{\endcomment}
+
+% Diagrams and chapter-support packages.
+\usepackage[all]{xy}
+\xyoption{2cell}
+\UseAllTwocells
+\usepackage{multicol}
+\usepackage{graphicx}
+
+% Korean mathematical-book typography, inherited from the frozen P12 witness.
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf
+]
+\setsansfont{texgyreheros-regular.otf}
+\setmonofont{lmmono10-regular.otf}[ItalicFont=lmmono10-italic.otf]
+\setCJKmainfont{UnBatang.ttf}[Scale=1.054,BoldFont=UnBatangBold.ttf,ItalicFont=UnBatang.ttf,BoldItalicFont=UnBatangBold.ttf]
+\setCJKsansfont{UnDotum.ttf}[Scale=1.054,BoldFont=UnDotumBold.ttf]
+\setCJKmonofont{UnDotum.ttf}[Scale=1.054]
+% A particle follows a formula or a Latin word without a space; the spaces of the source are kept.
+\xeCJKsetup{CJKspace=true,PunctStyle=plain,CheckSingle=true,CJKecglue={}}
+% xeCJK 3.9 would drop the blank of the source between Hangul and a Latin word, a number or a link when CJKecglue is empty.
+\ExplSyntaxOn
+\cs_if_exist:NT \__xeCJK_check_for_ecglue_aux:
+  {
+    \cs_new_eq:NN \stacks_ecglue_original: \__xeCJK_check_for_ecglue_aux:
+    \cs_set_protected:Npn \__xeCJK_check_for_ecglue_aux:
+      {
+        \xeCJK_if_last_node:nTF { CJK-space }
+          { \xeCJK_remove_node: \xeCJK_space_glue: }
+          { \stacks_ecglue_original: }
+      }
+  }
+\cs_if_exist:NT \__xeCJK_boundary_use_ecglue:n
+  {
+    \cs_new_eq:NN \stacks_boundary_ecglue_original:n \__xeCJK_boundary_use_ecglue:n
+    \cs_set_protected:Npn \__xeCJK_boundary_use_ecglue:n #1
+      {
+        \tl_if_eq:cnTF { g__xeCJK_boundary_capture_#1_space_flag_tl } { true }
+          { \__xeCJK_boundary_restore_space:n {#1} }
+          { \stacks_boundary_ecglue_original:n {#1} }
+      }
+  }
+\ExplSyntaxOff
+\XeTeXlinebreaklocale "ko"
+\XeTeXlinebreakskip=0pt plus 1pt
+\usepackage[
+  a4paper,
+  inner=26mm,
+  outer=24mm,
+  top=24mm,
+  bottom=24mm,
+  headheight=14pt,
+  headsep=8mm,
+  footskip=12mm
+]{geometry}
+\AtBeginDocument{\fontsize{10.95pt}{16.5pt}\selectfont}
+\setlength{\emergencystretch}{1em}
+% Lines: a line inside a paragraph may break after a comma of a formula, where TeX finds nothing better.
+\mathchardef\stackscomma="613B
+\begingroup\lccode`\~=`\,\lowercase{\endgroup\def~}{\stackscomma\penalty600 }
+\AtBeginDocument{\mathcode`\,="8000 \setlength{\emergencystretch}{3em}}
+
+% A running head that is too long is scaled down, so that it does not run into the page number.
+\makeatletter
+\newcommand{\fittedmark}[1]{\setbox\z@\hbox{#1}\dimen@\textwidth \advance\dimen@-6em\relax
+  \ifdim\wd\z@>\dimen@ \resizebox{\dimen@}{!}{\box\z@}\else\box\z@\fi}
+\g@addto@macro\ps@headings{%
+  \def\@evenhead{\setTrue{runhead}\normalfont\scriptsize\rlap{\thepage}\hfil
+    \def\thanks{\protect\thanks@warning}\fittedmark{\leftmark{}{}}\hfil}%
+  \def\@oddhead{\setTrue{runhead}\normalfont\scriptsize\hfil
+    \def\thanks{\protect\thanks@warning}\fittedmark{\rightmark{}{}}\hfil\llap{\thepage}}}
+\pagestyle{headings}
+\makeatother
+
+% Preserve the two frozen legacy tokens using \'etale in math mode while
+% rendering their acute accent.  This is a build-only compatibility shim,
+% inherited from the bounded P05 precedent; no chapter source is rewritten.
+% The LaTeX format rebinds text accents at document start, so install this
+% narrow compatibility override after those format hooks have run.
+\AtBeginDocument{%
+  \let\stacksJaTextAcute\'
+  % The final log proves that exactly these two math-mode uses have argument e.
+  \renewcommand{\'}[1]{\ifmmode\text{é}\else\stacksJaTextAcute{#1}\fi}%
+}
+
+% Korean structural names.
+\renewcommand{\contentsname}{목차}
+\renewcommand{\bibname}{참고문헌}
+\renewcommand{\proofname}{증명}
+\renewcommand{\figurename}{그림}
+\renewcommand{\tablename}{표}
+\renewcommand{\appendixname}{부록}
+
+% Korean numbered chapter heads while retaining the canonical chapter numbers.
+\makeatletter
+\def\@makechapterhead#1{\global\topskip 7.5pc\relax
+  \begingroup
+  \fontsize{17}{22}\bfseries\centering
+    \ifnum\c@secnumdepth>\m@ne
+      \leavevmode \hskip-\leftskip
+      \rlap{\vbox to\z@{\vss
+          \ifx\chaptername\appendixname
+            \centerline{\normalsize\mdseries 부록\enspace\thechapter}
+          \else
+            \centerline{\normalsize\mdseries 제\thechapter 장}
+          \fi
+          \vskip 3pc}}\hskip\leftskip\fi
+     #1\par \endgroup
+  \skip@34\p@ \advance\skip@-\normalbaselineskip
+  \vskip\skip@ }
+\makeatother
+
+% Current-volume labels resolve locally; absent chapters use permanent tags.
+\usepackage{hyperref}
+\hypersetup{
+  unicode=true,
+  pdflang={ko-KR},
+  hidelinks,
+  pdfborder={0 0 0},
+  pdftitle={Stacks Project 한국어판, 2026년 12월 23일},
+  pdfauthor={Aise Johan de Jong and the contributors to the Stacks Project; translation published by KokunoYumeto},
+  pdfsubject={Korean translation, by AI, of all 116 chapters of the Stacks Project at revision c304430680 of 17 December 2026}
+}
+% the bookmarks of the PDF name the chapters in the language of the book
+\makeatletter
+\pdfstringdefDisableCommands{\def\tocchapter#1#2#3{\if @#2@\else 제#2장 \fi #3}\def\tocappendix#1#2#3{\if @#2@\else #1 #2 \fi #3}}
+\makeatother
+\urlstyle{same}
+\input{tagrefs}
+
+% Theorem environments.
+\theoremstyle{plain}
+\newtheorem{theorem}[subsection]{정리}
+\newtheorem{proposition}[subsection]{명제}
+\newtheorem{lemma}[subsection]{보조정리}
+
+\theoremstyle{definition}
+\newtheorem{definition}[subsection]{정의}
+\newtheorem{example}[subsection]{예}
+\newtheorem{exercise}[subsection]{연습문제}
+\newtheorem{situation}[subsection]{상황}
+
+\theoremstyle{remark}
+\newtheorem{remark}[subsection]{주}
+\newtheorem{remarks}[subsection]{주}
+
+\renewcommand{\contentsname}{목차}
+\renewcommand{\proofname}{증명}
+\renewcommand{\refname}{참고문헌}
+\renewcommand{\figurename}{그림}
+\renewcommand{\tablename}{표}
+
+\numberwithin{equation}{subsection}
+
+% Macros
+\def\lim{\mathop{\mathrm{lim}}\nolimits}
+\def\colim{\mathop{\mathrm{colim}}\nolimits}
+\def\Spec{\mathop{\mathrm{Spec}}}
+\def\Hom{\mathop{\mathrm{Hom}}\nolimits}
+\def\Ext{\mathop{\mathrm{Ext}}\nolimits}
+\def\SheafHom{\mathop{\mathcal{H}\!\mathit{om}}\nolimits}
+\def\SheafExt{\mathop{\mathcal{E}\!\mathit{xt}}\nolimits}
+\def\Sch{\mathit{Sch}}
+\def\Mor{\mathop{\mathrm{Mor}}\nolimits}
+\def\Ob{\mathop{\mathrm{Ob}}\nolimits}
+\def\Sh{\mathop{\mathit{Sh}}\nolimits}
+\def\NL{\mathop{N\!L}\nolimits}
+\def\CH{\mathop{\mathrm{CH}}\nolimits}
+\def\proetale{{pro\text{-}\acute{e}tale}}
+\def\etale{{\acute{e}tale}}
+\def\QCoh{\mathit{QCoh}}
+\def\Ker{\mathop{\mathrm{Ker}}}
+\def\Im{\mathop{\mathrm{Im}}}
+\def\Coker{\mathop{\mathrm{Coker}}}
+\def\Coim{\mathop{\mathrm{Coim}}}
+
+% Boxtimes
+\DeclareMathSymbol{\boxtimes}{\mathbin}{AMSa}{"02}
+
+% Macros for moduli stacks/spaces
+\def\QCohstack{\mathcal{QC}\!\mathit{oh}}
+\def\Cohstack{\mathcal{C}\!\mathit{oh}}
+\def\Spacesstack{\mathcal{S}\!\mathit{paces}}
+\def\Quotfunctor{\mathrm{Quot}}
+\def\Hilbfunctor{\mathrm{Hilb}}
+\def\Curvesstack{\mathcal{C}\!\mathit{urves}}
+\def\Polarizedstack{\mathcal{P}\!\mathit{olarized}}
+\def\Complexesstack{\mathcal{C}\!\mathit{omplexes}}
+\def\Pic{\mathop{\mathrm{Pic}}\nolimits}
+\def\Picardstack{\mathcal{P}\!\mathit{ic}}
+\def\Picardfunctor{\mathrm{Pic}}
+\def\Deformationcategory{\mathcal{D}\!\mathit{ef}}

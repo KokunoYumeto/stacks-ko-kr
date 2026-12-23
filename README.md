@@ -1,67 +1,60 @@
 # Stacks Project 한국어 번역
 
-영어 Stacks Project(고정 판본 `a04446e57ec1fbc252a871afcec7752fb2807b14`) 전 116장의 한국어 번역입니다.
-7,211쪽 PDF, 본문 전체가 포함된 누적 LaTeX, 편집 가능한 전체 소스와 온라인 웹판이 있습니다. Stacks Project는
-대수적 스택과 그 정의에 필요한 대수기하학을 다루는 공개 교재이자 참고서입니다.
+[Stacks Project](https://stacks.math.columbia.edu/)는 대수 스택과, 대수 스택을 정의하는 데 필요한 대수기하를 다루는 공개 참고서이다. 여기 있는 것은 그 완전한 한국어
+번역으로, 116장과 용어 색인과 참고문헌을 합해 7279쪽이며, 영어 원서의 2026년 12월 17일 개정 [`c304430680`](https://github.com/stacks/stacks-project/tree/c304430680067bbf297f5de395d173e0d2e42e3a)을 따른다.
 
-[전체 116장 온라인으로 읽기](https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/index.html) · [언어와 판본 선택](https://kokunoyumeto.github.io/stacks-zh-hans-cn/)
+**[책 전체 읽기(PDF)](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.12.23-c304430-r1/Stacks_Project_ko-KR_116_Chapters_2026-12-23.pdf)** · [2026년 12월 23일판](https://github.com/KokunoYumeto/stacks-ko-kr/releases/tag/ko-kr-2026.12.23-c304430-r1) · [각 장의 소스](editions/2026-12-23-c304430/src/)
 
-## 만든 방법
+번역은 AI가 했다. 번역문이 원서와 다르면 영어 원서가 옳다. 잘못을 발견하면 [issues](https://github.com/KokunoYumeto/stacks-ko-kr/issues)에 알려 주기
+바란다.
 
-번역은 AI가 했습니다. 최초 번역: OpenAI Codex — GPT-5.6 Sol, Ultra effort.
-2026년 10월 8일 수정판의 열두 문구 현지화, 검증된 수정의 통합·빌드·공개 및 안내문: OpenAI Codex — GPT-6 Astra,
-Ultra effort. 기존 번역과 수정의 제작 기록은 각 판본에 보존되어 있습니다.
+## 2026년 12월 23일판의 내용
 
-[번역 선택 색인](review/translation-choices/README.md)은 원문·번역문의 정확한 위치,
-실제로 참조한 용어 사용례, 선택 이유, 대안 및 불확실성을 연결합니다.
-직접적인 사용례, 간접 근거 및 모델에 따른 잠정 판단을 구분합니다.
-공개 색인의 범위는 한정되어 있으며 전 장의 모든 표현이 검토되었다는 주장은 아닙니다.
-영어 원문의 수학적 정정 제안과 독자적인 추가 내용은 번역 선택과 별도로 기록합니다.
-2026년 10월 8일 수정판의 수정 색인(아래)은 이번 판의 변경 근거를 별도로 보존합니다.
+- 12월 8일부터 17일까지 Stacks Project는 74개 장을 바로잡았고, 그 대부분은 수학적인 정정이다. 그 정정을 모두 해당하는 자리에 옮겨
+  넣었다. 바뀐 곳 854곳, 새로 들어온 곳 202곳, 빠진 곳 89곳([목록](editions/2026-12-23-c304430/CHANGES_2026-12.tsv)).
+- 제59장 에탈 코호몰로지를 새로 번역하였다.
+- 한 용어에는 책 전체에서 한 가지 번역어를 쓴다. 이 책에서 정의하는 1431개 용어를 책 전체의 본문과 대조하였다.
+- 다른 장을 인용할 때에는 그 장이 이 책에서 갖는 제목을 적는다. 본문과 수식에 남아 있던 영어 낱말을 옮겼다. 영어 원서에서 장 이름과
+  번호가 맞지 않는 참조 열세 곳은 올바른 자리를 가리키게 하였다([목록](editions/2026-12-23-c304430/REFERENCES_CORRECTED.tsv)).
+- 책 끝에 부록 둘을 더했다. 용어집은 주요 용어 333개를 Stacks Project의 태그와 한국어 문헌과 함께 싣고, 「표기와 규약」은 이 책의 표기와
+  번역에서 정한 것을 모았다. 색인은 정의가 있는 용어를 영어와 나란히 놓았다.
 
-## 현황
+PDF는 오류 없이 조판되었고, 참조는 모두 풀렸으며, 빠진 글자가 없다.
 
-모든 장의 번역문이 있지만, 모든 표현의 용어 정규화나 전문가의 전면적인 인간 검토는 완료되지 않았으며 오류가 남아
-있을 수 있습니다. 대수기하학 전문가의 정정과 검토를 환영합니다.
+## 내려받기
 
-### 2026년 10월 8일 수정판
+| 파일 | 내용 |
+|---|---|
+| [Stacks_Project_ko-KR_116_Chapters_2026-12-23.pdf](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.12.23-c304430-r1/Stacks_Project_ko-KR_116_Chapters_2026-12-23.pdf) | 책 전체 |
+| [Stacks_Project_ko-KR_116_Chapters_2026-12-23.tex](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.12.23-c304430-r1/Stacks_Project_ko-KR_116_Chapters_2026-12-23.tex) | 책 전체를 담은 LaTeX 파일 하나 |
+| [Stacks_Project_ko-KR_116_Chapters_2026-12-23_source.zip](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.12.23-c304430-r1/Stacks_Project_ko-KR_116_Chapters_2026-12-23_source.zip) | 각 장의 소스, 책의 틀, 조판 방법 |
+| [CHANGES_2026-12.tsv](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.12.23-c304430-r1/CHANGES_2026-12.tsv) | 2026년 12월에 바뀐 곳의 목록(장, 명제, 태그, 바뀌기 전과 후의 영어) |
 
-제53장 곡선의 원문 읽기 복원 2곳, 번역 논리 수정 2곳, 수식 안의 독자용 문구 12곳과
-제59장 에탈 코호몰로지의 원문 대조 문맥 65곳을 반영했다. 나머지 114개 장의 본문은
-이전 공개판과 바이트 단위로 같다. 공식 원문의 수학을 고치는 AI 통합판과는 구별한다.
-[수정 근거와 원문·번역 선택 색인](editions/2026-10-08-source-fidelity/review/README.ko.md),
-[빌드·검토 범위와 한계](editions/2026-10-08-source-fidelity/RELEASE.ko.md)를 함께 공개한다.
-전 장의 새 언어 감사나 인간 전문가 인증을 주장하지 않는다.
+조판 방법은 [이 판의 안내](editions/2026-12-23-c304430/README.md)에 있다.
 
-[공개 다운로드 검증 기록](receipts/2026-10-08-source-fidelity/PUBLIC_RECEIPT.json):
-GitHub의 6개 공개 파일의 크기·SHA-256이 일치하고, 두 소스 ZIP의 215개 항목도
-다시 열어 모두 확인했다. 이전 공개판의 파일과 공개 접근은 그대로 보존한다.
+## 온라인으로 읽기
 
-온라인 장별 웹판에도 이번 제53장·제59장 수정본을 반영했다. 나머지 114장의 웹 본문은
-그대로 보존했다. [웹판 공개 검증 기록](receipts/2026-10-08-source-fidelity/HTML_PUBLIC_RECEIPT.json)은
-GitHub의 130개 파일과 실제 웹사이트의 120개 파일에 대한 익명 다운로드의 크기·SHA-256 일치를 기록한다.
-[웹판의 전체 편집 가능 소스](https://kokunoyumeto.github.io/stacks-zh-hans-cn/ko/reader-ko-source-20261008.zip)에서
-118개 HTML 파일을 다시 생성하여 모두 바이트 단위로 일치함을 확인했다.
+[다섯 언어의 온라인판](https://kokunoyumeto.github.io/stacks-reader/)에는 영어, 프랑스어, 중국어, 일본어, 한국어가 있고 원서의 태그가 붙어 있다. 지금은 아직 2026년 7월 28일의 본문이며
+갱신을 준비하고 있다.
 
-## 내용
+## 이전 판
 
-1. [전체 PDF（7,211쪽）](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/00_Stacks_Project_ko-KR_Cumulative_116_Chapters.pdf)
-2. [본문 전체가 포함된 누적 LaTeX 직접 다운로드](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/01_Stacks_Project_ko-KR_Cumulative_116_Chapters.tex)
-3. [완전한 편집 가능 소스와 빌드 자료](https://github.com/KokunoYumeto/stacks-ko-kr/releases/download/ko-kr-2026.10.08-source-fidelity-r1/02_Stacks_Project_ko-KR_Complete_116_Chapter_Source.zip)
-4. [이번 판의 장별 LaTeX](editions/2026-10-08-source-fidelity/src/)
-5. [이전 공개 판본](https://github.com/KokunoYumeto/stacks-ko-kr/releases)
+- [2026년 10월 8일판](https://github.com/KokunoYumeto/stacks-ko-kr/releases/tag/ko-kr-2026.10.08-source-fidelity-r1), 2026년 7월 28일의 개정 `a04446e57e`에 따름
+  ([소스](editions/2026-10-08-source-fidelity/)).
+- [2026년 9월 19일판](https://github.com/KokunoYumeto/stacks-ko-kr/releases/tag/ko-kr-2026.09.19-full116-r1) ([소스](editions/2026-09-19-full116/)).
+- `cumulative`, `successor-r5`, `successor-r9` 폴더는 2026년 9월 5일의 부분 누적판에 속한다.
 
-웹판은 장 목록, 상호 참조 및 대응 위치의 언어 전환을 제공합니다.
-AI 통합 영어판과 번역판은 서로 다른 수학적 판본이므로 장의 대응이 내용의 동일성을
-보장하지 않습니다. 수식 표시에 필요한 고정 버전 구성 요소는 네트워크에서 불러옵니다.
-지원하지 않는 일부 TeX는 코드로 보존합니다. 원래 PDF와 LaTeX도 함께 확인할 수 있습니다.
+## 출처와 감사
 
-## 출처와 크레디트
+- 원서: [Stacks Project](https://stacks.math.columbia.edu/), Aise Johan de Jong 및 [CONTRIBUTORS](editions/2026-12-23-c304430/CONTRIBUTORS)에 실린 사람들.
+- 첫 번역(2026년 9월): OpenAI Codex, GPT-5.6 Sol, 추론 강도 ultra. 2026년 10월 8일의 수정: OpenAI Codex, GPT-6 Astra, 추론 강도 ultra.
+- 2026년 12월 23일판: 바뀐 곳의 번역과 다시 읽기, 제59장의 새 번역, 용어집과 표기 부록은 Claude Opus 5.6(Anthropic), 추론 강도 high. 방법, 용어 통일, 조판,
+  검사는 Claude Opus 5.6, 추론 강도 max.
+- 다른 언어의 번역: [프랑스어](https://github.com/KokunoYumeto/stacks-fr), [중국어](https://github.com/KokunoYumeto/stacks-zh-hans-cn), [일본어](https://github.com/KokunoYumeto/stacks-ja-jp).
 
-- The Stacks project authors, [The Stacks Project](https://stacks.math.columbia.edu/)([고정 판본 `a04446e5`](https://github.com/stacks/stacks-project/tree/a04446e57ec1fbc252a871afcec7752fb2807b14)).
-- 이 번역은 공식 판본이 아니며 Stacks Project의 승인을 뜻하지 않습니다.
-- [이전 영어 안내（역사 기록）](README.before-reader-20260922.en.md).
+이 번역은 독립적으로 만든 것으로, Stacks Project의 공식 출판물이 아니며 그 승인을 받지도 않았다.
 
-## 라이선스
+## 이용 허락
 
-원저작물의 GNU Free Documentation License 1.2 이상 조건을 계승합니다.
+원서와 같이 GNU 자유 문서 사용 허가서(GNU Free Documentation License) 1.2판 또는 그 이후의 판. 변경 불가 부분과 앞표지 문구, 뒤표지 문구는 없다.
+전문은 [COPYING](editions/2026-12-23-c304430/COPYING)에 있다.

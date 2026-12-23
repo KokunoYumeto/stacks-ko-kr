@@ -1,0 +1,65 @@
+% 한국어판 부록: 표기와 규약. 용어집 다음, 참고문헌 앞에 둔다. \usepackage{longtable}이 필요하다.
+\chapter*{한국어판 부록: 표기와 규약}
+\phantomsection
+\label{appendix-notation}
+
+\noindent
+이 부록은 Stacks Project의 본문이 아니다. 책 전체에서 전제하는 것, 번역에서 정한 것, 그리고 EGA와 SGA에서 달리 쓰는 것을 모았다.
+
+\bigskip\noindent
+\textbf{Stacks Project에서 온 것.}
+
+\smallskip\noindent
+기본 틀은 『\hyperref[conventions-section-phantom]{규약}』 장에서 정한다. 선택 공리를 포함한 Zermelo--Fraenkel 집합론을 쓰고 우주는 쓰지 않는다(절 \ref{conventions-section-sets}). 범주의 대상들은 집합을 이루며, 예외로 허용하는 ``큰'' 범주는 『범주』의 주석 \ref{categories-remark-big-categories}에 열거되어 있다. 환은 단위원을 갖는 가환환이고, 가군에서 단위원은 항등적으로 작용한다(절 \ref{conventions-section-algebra}). 수의 집합은 굵은 글씨로 쓰며, $\mathbf{N} = \{1, 2, 3, \ldots\}$에는 $0$이 들어 있지 않다(절 \ref{conventions-section-notation}).
+
+\smallskip\noindent
+스킴이 분리라고 가정하지 않는다(『스킴』의 정의 \ref{schemes-definition-scheme}). 다양체는 체 위의 분리이고 유한형인 정역 스킴이며, 그 체가 대수적으로 닫혔다고 가정하지 않는다(『다양체』의 정의 \ref{varieties-definition-variety}). 대수공간과 대수 스택은 fppf 위상을 써서, 분리 조건 없이 정의한다(『대수공간』의 정의 \ref{spaces-definition-algebraic-space}, 『대수 스택』의 정의 \ref{algebraic-definition-algebraic-stack}).
+
+\bigskip\noindent
+\textbf{번역에서 정한 것.}
+
+\begin{itemize}
+\item \emph{수식.} 수식은 원문 그대로이고, 그 안의 낱말만 옮겼다(``그리고'', ``또는'', ``일 때'', ``여기서'').
+\item \emph{연산자.} $\Hom$, $\Ext$, $\text{Tor}$, $\Spec$, $\text{Proj}$, $\Ker$, $\Coker$, $\lim$, $\colim$, $\text{Supp}$, $\text{Ass}$ 등은 원문대로 쓴다. $\text{length}$(길이), $\text{depth}$(깊이), $\text{height}$(높이), $\text{rank}$(계수), $\text{codim}$(여차원), $\text{trdeg}$(초월차수)도 그렇다. $\text{Equalizer}$는 $\text{등화자}$로 쓴다.
+\item \emph{범주의 이름.} $\textit{Sets}$, $\Sch$, $\textit{Mod}$, $\textit{Ab}$, $\QCoh$, $\textit{Coh}$, $\Sh$, $\textit{PSh}$ 등은 원문대로 쓴다.
+\item \emph{극한.} $\lim$은 극한, $\colim$은 여극한이라고 한다. EGA의 사영극한과 귀납극한이다.
+\item \emph{정역과 정수적.} 영어의 \emph{integral}에는 두 뜻이 있다. 환 준동형이나 사상이 \emph{integral}이면 ``정수적''이라 하고, 스킴이나 대수공간이 \emph{integral}, 곧 기약이고 축약이면 ``정역 스킴''처럼 ``정역''이라 한다.
+\item \emph{단사와 전사.} \emph{monomorphism}은 ``단사사상'', \emph{epimorphism}은 ``전사사상''이고, \emph{injective}와 \emph{surjective}는 ``단사''와 ``전사''이다. \emph{injective} 가군은 ``단사 가군''이라고 한다.
+\item \emph{완전과 완비.} \emph{exact}(완전열), \emph{perfect}(완전체, 완전 복합체), \emph{distinguished}(완전 삼각형), \emph{complete intersection}(완전 교차)을 모두 ``완전''으로 옮긴다. 위상에서의 \emph{complete}는 ``완비''이다.
+\item \emph{층화.} 준층의 \emph{sheafification}과 위상공간의 \emph{stratification}을 둘 다 ``층화''라고 옮긴다.
+\item \emph{준.} \emph{quasi-}는 ``준''(준콤팩트, 준연접)이다. ``준층''은 \emph{presheaf}, ``준군''은 \emph{groupoid}이다. \emph{quasi-isomorphism}은 ``유사동형''이고, \emph{pseudo-coherent}는 ``유사연접''이다.
+\item \emph{분리.} \emph{separated}(스킴, 사상)는 ``분리'', \emph{separable}(체의 확대, 다항식)은 ``분리 가능''이다. \emph{separably closed} 체는 ``분리적으로 닫힌'' 체라고 한다.
+\item \emph{직상, 밂, 밀어내기.} 층의 \emph{direct image}는 ``직상'', 사이클의 \emph{pushforward}는 대개 ``밂'', \emph{pushout}은 ``밀어내기''이다. ``당김''은 \emph{pullback}이다.
+\item \emph{참조와 번호.} 장, 절, 명제의 순서와 번호는 영어 원문과 같다. 다른 장을 가리킬 때에는 『가환대수』의 보조정리 \ldots 처럼 장의 이름을 먼저 쓴다. Stacks Project의 태그는 본문에 인쇄하지 않았다. 주요 정의의 태그는 \hyperref[appendix-glossary]{용어집}에 있다.
+\item \emph{생략된 증명.} ``생략한다'', ``증명은 생략한다''는 원문의 \emph{Omitted}를 옮긴 것이다. 증명을 생략한 것은 원문이다.
+\item \emph{사람 이름.} 이름과 이름에서 온 말은 한글(뇌터, 헨젤, 갈루아, 데데킨트, 체흐, 드람, 브라우어, 프로베니우스)이나 로마자(Cartier, Koszul, Weil, Zariski)로 쓴다. Artin은 환, 스킴, 스택을 꾸밀 때에는 ``아르틴'', 사람을 가리킬 때에는 ``Artin''이다.
+\end{itemize}
+
+\bigskip\noindent
+\textbf{EGA와 SGA에서 달리 쓰는 것.}
+
+\smallskip\noindent
+오른쪽은 EGA와 SGA에서 쓰는 방식이다. 한국어 낱말은 같은 발행자의 EGA 한국어 번역에서 쓴 것이고, 기울임꼴은 프랑스어 원어이다.
+
+{\small
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt plus 1fill}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.40\textwidth}p{0.52\textwidth}@{}}
+\textbf{이 책} & \textbf{EGA, SGA}\\[2pt]\hline\endhead
+\raggedright 스킴; 분리 스킴 & \raggedright 준스킴(\emph{préschéma}); 스킴(EGA I, 2.1.2, 5.4.1)\tabularnewline
+\raggedright 극한 $\lim$; 여극한 $\colim$ & \raggedright 사영극한 $\varprojlim$; 귀납극한 $\varinjlim$\rule[-1.4ex]{0pt}{0pt}\tabularnewline
+\raggedright 역계 & \raggedright 사영계(\emph{système projectif})\tabularnewline
+\raggedright 밑변환 & \raggedright 밑준스킴의 변경(\emph{changement du préschéma de base}, EGA I, 3.3)\tabularnewline
+\raggedright 당김 $f^*\mathcal{F}$ & \raggedright 역상(\emph{image réciproque})\tabularnewline
+\raggedright $\text{depth}(M)$, $\text{length}(M)$ & \raggedright $\mathrm{prof}(M)$, $\mathrm{long}(M)$(EGA $0_{\mathrm{IV}}$, 16.4.5, 16.1.3)\tabularnewline
+\raggedright $\text{height}(\mathfrak p)$, $\text{trdeg}_k(K)$ & \raggedright $\mathrm{ht}(\mathfrak p)$, $\mathrm{deg.tr}_k K$(EGA $0_{\mathrm{IV}}$, 16.1.3; IV, 3.4.9)\tabularnewline
+\raggedright $\kappa(x)$ & \raggedright $k(x)$(EGA $0_{\mathrm{I}}$, 5.5.1)\tabularnewline
+\raggedright Nagata 환 & \raggedright \emph{anneau universellement japonais}(EGA IV, 7.7.2)\tabularnewline
+\raggedright 유효 Cartier 인자(닫힌 부분스킴) & \raggedright \emph{diviseur positif}(EGA IV, 21.1.6)\tabularnewline
+\raggedright 스킴론적 상 & \raggedright 준스킴의 닫힌 상(\emph{image fermée}, EGA I, 9.5.3)\tabularnewline
+\raggedright 보편 단사 & \raggedright 라디시엘(\emph{radiciel}, EGA I, 3.5.4)\tabularnewline
+\raggedright 엄밀 변환 & \raggedright \emph{transformé pur}(SGA 7, X, 2.6)\tabularnewline
+\raggedright 사이트: 범주와 덮개들의 집합의 쌍(『사이트와 층』의 정의 \ref{sites-definition-site}) & \raggedright 사이트: 체(\emph{crible})로 주어진 위상을 갖춘 범주(SGA 4, II, 1.1.5)\tabularnewline
+\end{longtable}}
+
+\noindent
+{\small 작성과 확인: Claude Opus 5.6(Anthropic), effort high, 2026년 12월 23일. 마지막에 본문에 맞추어 고침: Claude Opus 5.6, effort max.\par}
